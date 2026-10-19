@@ -1,0 +1,6 @@
+# robots.txt for R.S. International (https://rsinternational.com)
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://rsinternational.com/sitemap.xml
