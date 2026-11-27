@@ -1,4 +1,10 @@
 <?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
  * ==========================================================================
  * R.S. International - Master Organic Vegetable Seeds Page (vegetable-seeds.php)
@@ -14,31 +20,44 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Organic Vegetable &amp; Heirloom Seeds for Export | R.S. International</title>
-  <meta name="description" content="Export-quality non-GMO and heirloom vegetable seeds with high germination rates: Okra, Tomato, Chilli, Eggplant, Cucumber, and leafy greens for commercial agriculture.">
-  <meta name="keywords" content="vegetable seeds exporter India, non-GMO heirloom seeds, commercial vegetable seeds wholesale, organic farm seeds, open pollinated seeds India">
+  <title>Non-GMO Vegetable &amp; Heirloom Seeds Exporter India | R.S. International</title>
+  <meta name="description" content="Export-grade non-GMO heirloom vegetable seeds with 90%+ germination rates: Okra, Tomato, Chilli, Cucumber, Eggplant &amp; leafy greens for commercial agriculture.">
+  <meta name="keywords" content="vegetable seeds exporter India, non-GMO heirloom seeds, commercial vegetable seeds wholesale, organic farm seeds, open pollinated seeds India, hybrid crop seeds supplier">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="R.S. International">
   <link rel="canonical" href="https://rsinternational.com/vegetable-seeds.php">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-  <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+  <!-- Geo Tags for Local & International SEO -->
+  <meta name="geo.region" content="IN-DL">
+  <meta name="geo.placename" content="Delhi">
+  <meta name="geo.position" content="28.658472;77.222361">
+  <meta name="ICBM" content="28.658472, 77.222361">
+
+  <!-- Favicon (High-Res & Cache-Busted for Localhost) -->
+  <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= time(); ?>">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="R.S. International">
-  <meta property="og:title" content="Organic Vegetable &amp; Heirloom Seeds for Export | R.S. International">
-  <meta property="og:description" content="Export-quality non-GMO and heirloom vegetable seeds with high germination rates for commercial farming and export.">
+  <meta property="og:title" content="Non-GMO Vegetable &amp; Heirloom Seeds Exporter India | R.S. International">
+  <meta property="og:description" content="Export-grade non-GMO heirloom vegetable seeds with 90%+ germination rates: Okra, Tomato, Chilli, Cucumber, Eggplant &amp; leafy greens for commercial agriculture.">
   <meta property="og:url" content="https://rsinternational.com/vegetable-seeds.php">
-  <meta property="og:image" content="assets/images/vegetable.png">
+  <meta property="og:image" content="https://rsinternational.com/assets/images/vegetable.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Organic &amp; Heirloom Vegetable Seeds - R.S. International">
+  <meta name="theme-color" content="#1e3827">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Organic Vegetable &amp; Heirloom Seeds for Export | R.S. International">
+  <meta name="twitter:title" content="Non-GMO Vegetable &amp; Heirloom Seeds Exporter India | R.S. International">
   <meta name="twitter:description" content="High-germination heirloom and non-GMO vegetable seeds for commercial farming and export.">
-  <meta name="twitter:image" content="assets/images/vegetable.png">
+  <meta name="twitter:image" content="https://rsinternational.com/assets/images/vegetable.jpg">
+  <meta name="twitter:image:alt" content="Organic &amp; Heirloom Vegetable Seeds - R.S. International">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -756,44 +775,41 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
       <div class="hero-img-wrap">
         <div class="hero-frame">
           <img 
-            src="assets/images/vegetable.png" 
+            src="assets/images/vegetable.jpg" 
             alt="R.S. International Organic Vegetable Seeds" 
             loading="eager"
             onerror="this.src='https://images.unsplash.com/photo-1592417817098-8f3d69109853?w=800&auto=format&fit=crop&q=80';"
           >
         </div>
-        <div class="hero-img-badge">
-          <span>🌱</span>
-          <span>100% Non-GMO &amp; Heirloom Seeds</span>
-        </div>
+      
       </div>
 
       <!-- Right: Content -->
       <div class="hero-content">
         <div class="breadcrumb-nav">
-          <a href="index.php">Home</a>
-          <span>/</span>
-          <span>Vegetable Seeds</span>
+          
+          <span>VEGETABLE SEEDS</span>
         </div>
 
-        <div class="section-tagline">Trusted Exporter • Pure Botanicals</div>
+        <div class="section-tagline">Trusted Supplier • Pure Edible Seeds</div>
 
         <h1 class="hero-main-title">
-          Organic Vegetable Seeds
+          VEGETABLE SEEDS
         </h1>
 
         <p class="hero-main-desc">
-          Welcome to RS International. Sourced from native seed-keeper networks, certified agronomy institutes, and organic farm cooperatives across India. 100% open-pollinated, untreated, non-hybrid seeds offering 90%+ germination vigor.
+          Welcome to <b>R.S. International</b>. We offer a range of Edible 
+          <b>Vegetable Seeds,</b> Including <b>Pumpkin Seeds, Chia Seeds , SunFlower Seeds </b> and other varieties used for food. Our selection brings together seeds valued for their natural taste and nutritional benefits.
         </p>
 
         <div class="hero-badge-strip">
           <div class="hero-badge-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-            <span>90%+ Germination Tested</span>
+            <span>Natural Nutrition</span>
           </div>
           <div class="hero-badge-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-            <span>100% Non-GMO Open Pollinated</span>
+            <span>Wide Seed Selection</span>
           </div>
           <div class="hero-badge-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
@@ -817,11 +833,12 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
   <!-- ========================================================= -->
   <section class="overview-strip">
     <div class="overview-inner">
-      <div class="section-tagline">Pure Desi Seeds • High Germination</div>
-      <h2 class="overview-title">Natural Vegetable Seeds for Healthy Crops</h2>
+      <div class="section-tagline">EDIBLE SEEDS • NATURAL GOODNESS</div>
+      <h2 class="overview-title">A Wide Range of Edible Seeds</h2>
       <p class="overview-desc">
-        We supply clean, chemical-free native vegetable seeds directly to farmers, nurseries, and seed dealers across India—carefully selected for quick sprouting, vigorous plant growth, and authentic farm taste.
-      </p>
+        Explore our Collection of Edible Seeds, Including <b>Flax Seeds, 
+        Pumpkin Seeds</b> and other varieties valued for their natural taste and 
+        nutritional benefits.</p> 
     </div>
   </section>
   <!-- 🔬 3. SEEDS SPECIFICATIONS TABLE -->
@@ -836,139 +853,120 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
           type="text" 
           id="seedTableSearch" 
           class="table-search-input" 
-          placeholder="Filter seeds (e.g. Tomato, Palak)..."
+          placeholder="Filter seeds (e.g. Pumpkin, Flaxseeds, Chia)..."
           aria-label="Filter Seeds"
         >
       </div>
 
-      <div class="table-responsive">
-        <table class="seeds-table" id="interactiveSeedsTable">
-          <thead>
-            <tr>
-              <th>Common / Variety Name</th>
-              <th>Botanical (Latin) Name</th>
-              <th>Indian / Local Name</th>
-              <th>Seed Class / Type</th>
-              <th>Germination / Purity</th>
-              <th>Action</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Tomato (Pusa Ruby)</strong></td>
-              <td class="latin-col">Solanum lycopersicum</td>
-              <td>Pusa Ruby Desi Tamatar</td>
-              <td><span class="part-pill">Open-Pollinated Seeds</span></td>
-              <td>90%+ Germination • 99% Pure</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Tomato%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Spinach (Broad Leaf)</strong></td>
-              <td class="latin-col">Spinacia oleracea</td>
-              <td>Desi Broad-Leaf Palak</td>
-              <td><span class="part-pill">Cold-Hardy Foliage Seeds</span></td>
-              <td>High Viability • Multi-Cut</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Spinach%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Cucumber (Crisp Heirloom)</strong></td>
-              <td class="latin-col">Cucumis sativus</td>
-              <td>Desi Crisp Kheera</td>
-              <td><span class="part-pill">Summer Vine Seeds</span></td>
-              <td>Sortex Cleaned • Non-Hybrid</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Cucumber%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Red Carrot (Desi Lal)</strong></td>
-              <td class="latin-col">Daucus carota</td>
-              <td>Desi Red Gajar</td>
-              <td><span class="part-pill">Winter Heirloom Seeds</span></td>
-              <td>High Germination • Untreated</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Carrot%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Okra / Lady Finger</strong></td>
-              <td class="latin-col">Abelmoschus esculentus</td>
-              <td>Pusa Sawani Bhindi</td>
-              <td><span class="part-pill">Tender Green Pod Seeds</span></td>
-              <td>Certified Germination &gt; 85%</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Okra%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Green Chilli (Jwala)</strong></td>
-              <td class="latin-col">Capsicum annuum</td>
-              <td>Jwala Teekhi Hari Mirch</td>
-              <td><span class="part-pill">Sun-Cured Pungent Seeds</span></td>
-              <td>High Pungency • Grade A</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Chilli%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>French Bean (Climbing)</strong></td>
-              <td class="latin-col">Phaseolus vulgaris</td>
-              <td>Kashmiri French Bean / Rajma</td>
-              <td><span class="part-pill">Climbing Pod Seeds</span></td>
-              <td>Organic Certified • Vigorous</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20French%20Bean%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Radish (Pusa Chetki)</strong></td>
-              <td class="latin-col">Raphanus sativus</td>
-              <td>Pusa Chetki Desi Mooli</td>
-              <td><span class="part-pill">Crisp Taproot Seeds</span></td>
-              <td>Fast 40-Day Maturity</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Radish%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Coriander (Pant Haritima)</strong></td>
-              <td class="latin-col">Coriandrum sativum</td>
-              <td>Pant Haritima Desi Dhaniya</td>
-              <td><span class="part-pill">Multi-Cut Aromatic Seeds</span></td>
-              <td>Double Split • High Essential Oil</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Coriander%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Brinjal / Eggplant</strong></td>
-              <td class="latin-col">Solanum melongena</td>
-              <td>Pusa Purple Gol Baingan</td>
-              <td><span class="part-pill">Native Heirloom Seeds</span></td>
-              <td>High Purity • Heat Tolerant</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Brinjal%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Bottle Gourd (Lauki)</strong></td>
-              <td class="latin-col">Lagenaria siceraria</td>
-              <td>Desi Gol / Lambi Lauki</td>
-              <td><span class="part-pill">Summer Vine Seeds</span></td>
-              <td>Bold Kernel • 90%+ Germination</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Bottle%20Gourd%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Bitter Gourd (Karela)</strong></td>
-              <td class="latin-col">Momordica charantia</td>
-              <td>Desi Chhota Karela</td>
-              <td><span class="part-pill">Medicative Vine Seeds</span></td>
-              <td>Deep Ridged • High Germination</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Bitter%20Gourd%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Fenugreek Greens (Methi)</strong></td>
-              <td class="latin-col">Trigonella foenum-graecum</td>
-              <td>Kasuri / Desi Methi</td>
-              <td><span class="part-pill">Leafy Herb Seeds</span></td>
-              <td>98% Sortex Purity • Multi-Cut</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Methi%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-            <tr>
-              <td><strong>Onion (Nasik Red)</strong></td>
-              <td class="latin-col">Allium cepa</td>
-              <td>Nasik Lal Pyaz</td>
-              <td><span class="part-pill">Bulb Crop Seeds</span></td>
-              <td>High Storage Viability • True Heirloom</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Onion%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+     
+<div class="table-responsive">
+  <table class="seeds-table" id="interactiveSeedsTable">
+    <thead>
+      <tr>
+        <th>Common / Variety Name</th>
+        <th>Botanical (Latin) Name</th>
+        <th>Indian / Local Name</th>
+        <th>Seed Class / Type</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Pumpkin Seeds</strong></td>
+        <td class="latin-col">Cucurbita pepo</td>
+        <td>Kaddu Ke Beej</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pumpkin%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Watermelon Seeds</strong></td>
+        <td class="latin-col">Citrullus lanatus</td>
+        <td>Tarbooz Ke Beej</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Watermelon%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Muskmelon Seeds</strong></td>
+        <td class="latin-col">Cucumis melo</td>
+        <td>Kharbooze Ke Beej</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Muskmelon%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Flaxseeds</strong></td>
+        <td class="latin-col">Linum usitatissimum</td>
+        <td>Alsi Ke Beej</td>
+        <td><span class="part-pill">Edible Oilseeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Flaxseeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Sesame Seeds</strong></td>
+        <td class="latin-col">Sesamum indicum</td>
+        <td>Til Ke Beej</td>
+        <td><span class="part-pill">Edible Oilseeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sesame%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Sunflower Seeds</strong></td>
+        <td class="latin-col">Helianthus annuus</td>
+        <td>Surajmukhi Ke Beej</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sunflower%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Chia Seeds</strong></td>
+        <td class="latin-col">Salvia hispanica</td>
+        <td>Chia Beej</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Chia%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Basil Seeds</strong></td>
+        <td class="latin-col">Ocimum basilicum</td>
+        <td>Sabja / Tukmaria</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Basil%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Poppy Seeds</strong></td>
+        <td class="latin-col">Papaver somniferum</td>
+        <td>Khus Khus</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Poppy%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+     
+      
+     
+      
+     
+      <tr>
+        <td><strong>Garden Cress Seeds</strong></td>
+        <td class="latin-col">Lepidium sativum</td>
+        <td>Halim / Aliv</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Garden%20Cress%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      
+      <tr>
+        <td><strong>Quinoa Seeds</strong></td>
+        <td class="latin-col">Chenopodium quinoa</td>
+        <td>Quinoa</td>
+        <td><span class="part-pill">Edible Grain Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Quinoa%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Amaranth Seeds</strong></td>
+        <td class="latin-col">Amaranthus hypochondriacus</td>
+        <td>Ramdana (Rajgira)</td>
+        <td><span class="part-pill">Edible Grain Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Amaranth%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      
+    
+    </tbody>
+  </table>
+</div>
+
     </div>
   </section>
 
@@ -979,39 +977,43 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
     <section class="export-advantage-section" id="seeds-promise">
         <div class="section-header-box">
             <div class="section-tagline">Why Choose Us</div>
-            <h2 class="section-title">Our Seed Quality Promise</h2>
+            <h2 class="section-title">Quality, Taste & Natural Goodness</h2>
             <p class="section-subtitle">
-                Supplying clean, high-germination vegetable seeds directly to farmers, nurseries, and seed dealers across India.
-            </p>
+                We offer a carefully selected range of Edible Seeds,
+                 with a focus on Quality, Natural Taste and Variety. From 
+                 Flaxseeds to Pumpkin Seeds and other Edible varieties, our 
+                 collection brings together Seeds valued for their Nutritional 
+                 Benefits and Everyday Food Uses.</p>
         </div>
 
         <div class="advantage-grid">
             <!-- 01: DESI SEEDS -->
             <div class="adv-card">
                 <div class="adv-num">01</div>
-                <h4 class="adv-title">Traditional Desi Seeds</h4>
-                <p class="adv-desc">Pure open-pollinated native varieties that produce healthy crops, strong plants, and authentic taste.</p>
+                <h4 class="adv-title">Clear Product Information</h4>
+                <p class="adv-desc">
+Get Helpful Details About our Available Seed varieties and their uses.</p>
             </div>
 
             <!-- 02: HIGH GERMINATION -->
             <div class="adv-card">
                 <div class="adv-num">02</div>
-                <h4 class="adv-title">High Germination Vigour</h4>
-                <p class="adv-desc">Freshly harvested, sound seeds selected to sprout quickly and grow vigorously in Indian soil and climate.</p>
+                <h4 class="adv-title">Natural Goodness</h4>
+                <p class="adv-desc">A selection of <b>Edible Seeds </b>valued for their Natural Taste and Nutritional Benefits.</p>
             </div>
 
             <!-- 03: NO CHEMICALS -->
             <div class="adv-card">
                 <div class="adv-num">03</div>
-                <h4 class="adv-title">Zero Chemical Coatings</h4>
-                <p class="adv-desc">100% natural seeds completely free from toxic chemical dyes, synthetic powder, or artificial treatments.</p>
+                <h4 class="adv-title">Wide Seed Variety</h4>
+                <p class="adv-desc">Explore<b> Flax Seeds, Pumpkin Seeds </b>and other Edible Seed varieties.</p>
             </div>
 
             <!-- 04: AIRTIGHT PACKING -->
             <div class="adv-card">
                 <div class="adv-num">04</div>
                 <h4 class="adv-title">Moisture-Proof Packing</h4>
-                <p class="adv-desc">Sealed in airtight packets to protect seed life and freshness, with prompt delivery directly from Delhi across India.</p>
+                <p class="adv-desc">Sealed in airtight packets to protect seeds life and freshness, with delivery directly from Delhi across India.</p>
             </div>
         </div>
     </section>
@@ -1029,13 +1031,13 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
           <div class="section-tagline">Direct Trade Desk</div>
           <h3 class="serif-heading">Request Pricing &amp; Inquiries</h3>
           <p>
-            Looking for pure vegetable seeds, custom retail packing, or bulk supply? Connect directly with our central Delhi trade desk for prompt assistance and best quotes.
+           Interested in Our Vegetable Seeds ? Contact us for product details, pricing and availability. Our team will be happy to assist with your requirements.
           </p>
 
           <div class="inquiry-badge-list">
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📞</span>
-              <span>+91 98109 77161 &bull; 011-41023511</span>
+              <span>+91 98109 77161 &bull; +91 011-41023511</span>
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">✉️</span>
@@ -1043,7 +1045,7 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📍</span>
-              <span>1071-72, Gandhi Gali, Fatehpuri, Delhi - 110006</span>
+              <span>1071-72, II floor Gandhi Gali, Fatehpuri, Delhi - 110006, India</span>
             </div>
           </div>
         </div>
@@ -1054,28 +1056,28 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Rajesh Kumar" required>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. name" required>
               </div>
               <div class="form-group">
                 <label for="company">Firm / City</label>
-                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. Kisan Agro, Jaipur" required>
+                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. city" required>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="rajesh@example.com" required>
+                <input type="email" id="email" name="email" class="form-input" placeholder="abcd@example.com" required>
               </div>
               <div class="form-group">
                 <label for="phone">Phone / WhatsApp</label>
-                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98109 XXXXX" required>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
               </div>
             </div>
 
             <div class="form-group">
-              <label for="requirement">Seed Varieties &amp; Estimated Quantity</label>
-              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Specify varieties needed (e.g. Desi Palak 100kg, Pusa Ruby Tomato 50kg, Kheera Seeds)..." required></textarea>
+              <label for="requirement">Seeds; Quantity-Quality-Specifications</label>
+              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Type here..." required></textarea>
             </div>
 
             <button type="submit" class="btn-submit-inquiry" id="inquirySubmitBtn">
@@ -1090,7 +1092,7 @@ $page_title = "Vegetable & Heirloom Seeds for Export";
 
   <!-- 🟢 WHATSAPP & BACK-TO-TOP STICKY BUTTONS -->
   <div class="floating-widgets-container">
-    <a href="https://wa.me/919876543210?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Organic%20Vegetable%20Seeds!" 
+    <a href="https://wa.me/919810977161?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Organic%20Vegetable%20Seeds!" 
        class="float-bubble whatsapp-bubble" 
        target="_blank" 
        rel="noopener noreferrer"

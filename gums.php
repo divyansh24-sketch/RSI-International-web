@@ -1,44 +1,63 @@
 <?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
  * ==========================================================================
- * R.S. International - Master Herbal Gums & Natural Resins Page (herbal-gums.php)
+ * R.S. International - Master Natural Gums & Natural Resins Page (gums.php)
  * Premium Wild-Harvested Tree Exudates, Oleo-Resins & Natural Hydrocolloids
  * Design & Layout identical to medicinal-herbs.php, spices.php, dry-fruits.php, etc.
  * ==========================================================================
  */
 
-$page_title = "Herbal Gums & Natural Resins for Export";
+$page_title = "Natural Gums & Natural Resins for Export";
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pure Herbal Gums &amp; Natural Resins for Export | R.S. International</title>
-  <meta name="description" content="Exporter of wild-harvested natural tree exudates, oleo-resins, and pharmaceutical-grade botanical gums: Guggal, Boswellia (Shallaki), Gum Acacia, and Tragacanth.">
-  <meta name="keywords" content="herbal gums exporter, natural resins wholesale, gum acacia supplier, guggal resin export, boswellia serrata India, tragacanth gum bulk, tree exudates">
+  <title>Natural Botanical Gums &amp; Resins Wholesale Exporter | R.S. International</title>
+  <meta name="description" content="Exporter of wild-harvested natural tree exudates &amp; resins: Pure Guggal, Boswellia (Shallaki), Gum Acacia, and Tragacanth with lab certification &amp; bulk supply.">
+  <meta name="keywords" content="natural gums exporter, botanical resins wholesale, gum acacia bulk, pure guggal resin, boswellia serrata India, tragacanth gum bulk, tree exudates supplier Delhi">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="R.S. International">
-  <link rel="canonical" href="https://rsinternational.com/essential-oils.php">
+  <link rel="canonical" href="https://rsinternational.com/gums.php">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-  <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+  <!-- Geo Tags for Local & International SEO -->
+  <meta name="geo.region" content="IN-DL">
+  <meta name="geo.placename" content="Delhi">
+  <meta name="geo.position" content="28.658472;77.222361">
+  <meta name="ICBM" content="28.658472, 77.222361">
+
+  <!-- Favicon (High-Res & Cache-Busted for Localhost) -->
+  <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= time(); ?>">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="R.S. International">
-  <meta property="og:title" content="Pure Herbal Gums &amp; Natural Resins for Export | R.S. International">
-  <meta property="og:description" content="Source herbal gums and natural resins from R.S. International. Explore botanical exudates and resins for wholesale supply and global export.">
-  <meta property="og:url" content="https://rsinternational.com/essential-oils.php">
+  <meta property="og:title" content="Natural Botanical Gums &amp; Resins Wholesale Exporter | R.S. International">
+  <meta property="og:description" content="Exporter of wild-harvested natural tree exudates &amp; resins: Pure Guggal, Boswellia (Shallaki), Gum Acacia, and Tragacanth with lab certification &amp; bulk supply.">
+  <meta property="og:url" content="https://rsinternational.com/gums.php">
   <meta property="og:image" content="https://rsinternational.com/assets/images/gum.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Natural Botanical Gums &amp; Resins - R.S. International">
+  <meta name="theme-color" content="#1e3827">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pure Herbal Gums &amp; Natural Resins for Export | R.S. International">
+  <meta name="twitter:title" content="Natural Botanical Gums &amp; Resins Wholesale Exporter | R.S. International">
   <meta name="twitter:description" content="Wild-harvested natural tree exudates, oleo-resins, and pharmaceutical-grade gums exported with laboratory certification.">
   <meta name="twitter:image" content="https://rsinternational.com/assets/images/gum.jpg">
+  <meta name="twitter:image:alt" content="Natural Botanical Gums &amp; Resins - R.S. International">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -47,14 +66,14 @@ $page_title = "Herbal Gums & Natural Resins for Export";
     "@graph": [
       {
         "@type": "CollectionPage",
-        "@id": "https://rsinternational.com/essential-oils.php#webpage",
-        "url": "https://rsinternational.com/essential-oils.php",
-        "name": "Pure Herbal Gums & Natural Resins Collection | R.S. International",
+        "@id": "https://rsinternational.com/gums.php#webpage",
+        "url": "https://rsinternational.com/gums.php",
+        "name": "Pure Natural Gums & Natural Resins Collection | R.S. International",
         "description": "Exporter of wild-harvested natural tree exudates, oleo-resins, and pharmaceutical-grade botanical gums: Guggal, Boswellia (Shallaki), Gum Acacia, and Tragacanth."
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://rsinternational.com/essential-oils.php#breadcrumb",
+        "@id": "https://rsinternational.com/gums.php#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -66,20 +85,20 @@ $page_title = "Herbal Gums & Natural Resins for Export";
             "@type": "ListItem",
             "position": 2,
             "name": "Products",
-            "item": "https://rsinternational.com/essential-oils.php"
+            "item": "https://rsinternational.com/gums.php"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Herbal Gums & Resins",
-            "item": "https://rsinternational.com/essential-oils.php"
+            "name": "Natural Gums & Resins",
+            "item": "https://rsinternational.com/gums.php"
           }
         ]
       },
       {
         "@type": "ItemList",
-        "@id": "https://rsinternational.com/essential-oils.php#itemlist",
-        "name": "Pure Herbal Gums & Natural Resins for Export",
+        "@id": "https://rsinternational.com/gums.php#itemlist",
+        "name": "Pure Natural Gums & Natural Resins for Export",
         "itemListElement": [
           {
             "@type": "Product",
@@ -114,7 +133,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
   <!-- Google Fonts: Hind (Body), Playfair Display (Headings), Plus Jakarta Sans (UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -757,34 +776,30 @@ $page_title = "Herbal Gums & Natural Resins for Export";
       <div class="hero-img-wrap">
         <div class="hero-frame">
           <img 
-            src="assets/images/gum.jpg" 
-            alt="R.S. International Pure Herbal Gums &amp; Natural Resins" 
+            src="assets/images/ghero.png" 
+            alt="R.S. International Pure Natural Gums &amp; Natural Resins"
             loading="eager"
-            onerror="this.src='https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=800&auto=format&fit=crop&q=80';"
+            onerror="this.src='https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=800&amp;auto=format&amp;fit=crop&amp;q=80';"
           >
         </div>
-        <div class="hero-img-badge">
-          <span>🏺</span>
-          <span>100% Wild-Harvested Pure Resins</span>
-        </div>
+        
       </div>
 
       <!-- Right: Content -->
       <div class="hero-content">
         <div class="breadcrumb-nav">
-          <a href="index.php">Home</a>
-          <span>/</span>
-          <span>Herbal Gums &amp; Resins</span>
+         
+          <span>GUMS &amp; Resins</span>
         </div>
 
-        <div class="section-tagline">Trusted Exporter • Pure Botanicals</div>
+        <div class="section-tagline">Trusted SUPPLIER  •</div>
 
         <h1 class="hero-main-title">
-          Pure Herbal Gums &amp; Natural Resins
+          Pure GUMS &amp; Natural Resins
         </h1>
 
         <p class="hero-main-desc">
-          Welcome to RS International. Sourced from native forest reserves and sustainably tapped indigenous trees across India. 100% natural tree exudates, oleo-gum-resins, and water-soluble hydrocolloids, sun-purified and free from synthetic binders.
+          Welcome to <b>R.S. International</b>. we source from native forest reserves and sustainably tapped indigenous trees across India. Our 100% natural tree exudates and <b>Oleo-Gum-Resins</b> are water-soluble, sun-purified, and free from synthetic binders.
         </p>
 
         <div class="hero-badge-strip">
@@ -792,10 +807,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
             <span>Wild Forest Harvested</span>
           </div>
-          <div class="hero-badge-item">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-            <span>Phytosterol Tested</span>
-          </div>
+          
           <div class="hero-badge-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
             <span>Zero Chemical Fillers</span>
@@ -817,10 +829,11 @@ $page_title = "Herbal Gums & Natural Resins for Export";
   <!-- ========================================================= -->
   <section class="overview-strip">
     <div class="overview-inner">
-      <div class="section-tagline">Pure Forest Gums • 100% Natural</div>
-      <h2 class="overview-title">Authentic Tree Gums &amp; Resins</h2>
+      <div class="section-tagline">Pure Forest GUMS • 100% Natural</div>
+      <h2 class="overview-title">Authentic Tree GUMS &amp; Resins</h2>
       <p class="overview-desc">
-        We supply clean, hand-sorted edible gond and pure natural resins directly to sweet makers, Ayurvedic brands, and buyers across India—completely free from bark, dust, or artificial polish.
+        Explore our range of Edible Gums and natural  resins, including
+        Shuddh Guggulu  along with other traditional <b>Gums and Resins.</b>
       </p>
     </div>
   </section>
@@ -830,15 +843,15 @@ $page_title = "Herbal Gums & Natural Resins for Export";
     <div class="table-card-wrapper">
       <div class="table-header-flex">
         <div>
-          <div class="section-tagline">Botanical Resins Directory</div>
+          <div class="section-tagline">GUMS Directory</div>
           <h2 class="table-heading-title">Exudate Classifications &amp; Regional Nomenclature</h2>
         </div>
         <input 
           type="text" 
           id="gumTableSearch" 
           class="table-search-input" 
-          placeholder="Filter gums (e.g. Guggul, Karaya, Loban)..."
-          aria-label="Filter Gums and Resins"
+          placeholder="Filter GUMS (e.g. Guggul, Karaya, Loban)..."
+          aria-label="Filter GUMS and Resins"
         >
       </div>
 
@@ -861,7 +874,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Suddha Guggulu / Indian Bdellium</td>
               <td><span class="part-pill">Purified Oleo-Gum-Resin</span></td>
               <td>Raw Lump / Suddha Purified Slab</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Guggulu%20Resin%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Guggulu%20Resin%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Boswellia Serrata (Kondru / Salai)</strong></td>
@@ -869,7 +882,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Salai Guggal / Indian Frankincense</td>
               <td><span class="part-pill">Golden Tear Resin</span></td>
               <td>Hand-Picked Tears Grade A / Granules</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Boswellia%20Frankincense%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Boswellia%20Frankincense%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Karaya Gum (Sterculia)</strong></td>
@@ -877,7 +890,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Gond Karaya / Indian Tragacanth</td>
               <td><span class="part-pill">Natural Exudate Crystals</span></td>
               <td>Clean Crystal Flakes / Mesh Powder</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Karaya%20Gum%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Karaya%20Gum%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Edible Gum (Gond Katira / Dink)</strong></td>
@@ -885,7 +898,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Gond Katira / Dink / Edible Gum</td>
               <td><span class="part-pill">Swelling Hydrocolloid</span></td>
               <td>White Translucent Ribbons / Crystals</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Gond%20Katira%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gond%20Katira%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Hira Bol (Myrrh)</strong></td>
@@ -893,7 +906,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Pure Myrrh / Bol</td>
               <td><span class="part-pill">Aromatic Antimicrobial Resin</span></td>
               <td>Natural Dark Amber Nuggets</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Myrrh%20Bol%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Myrrh%20Bol%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Babool Gum (Acacia Nilotica)</strong></td>
@@ -901,7 +914,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Kikar Gond / Babul Gum</td>
               <td><span class="part-pill">Natural Water-Soluble Gum</span></td>
               <td>Clean Amber Tears / Coarse Powder</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Babool%20Gum%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Babool%20Gum%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Kamarkas (Butea Monosperma)</strong></td>
@@ -909,7 +922,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Palas Gond / Bengal Kino</td>
               <td><span class="part-pill">Ruby-Red Astringent Resin</span></td>
               <td>Vibrant Ruby Shards / Flakes</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Kamarkas%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kamarkas%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Loban (Benzoin Gum)</strong></td>
@@ -917,7 +930,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Pure Loban / Sambrani</td>
               <td><span class="part-pill">Sacred Purification Resin</span></td>
               <td>Natural Almond Benzoin Crystals</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Pure%20Loban%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pure%20Loban%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Asafoetida Resin (Hing)</strong></td>
@@ -925,7 +938,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Kandhari Hing / Pure Resin</td>
               <td><span class="part-pill">Natural Oleo-Gum Exudate</span></td>
               <td>Pure Raw Resin Tears / Lumps</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Asafoetida%20Resin%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Asafoetida%20Resin%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Dammar Gum (Rala / Sal)</strong></td>
@@ -933,7 +946,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
               <td>Dhuna / Rala / Dammar</td>
               <td><span class="part-pill">Hard Balsamic Resin</span></td>
               <td>White &amp; Golden Natural Stones</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Dammar%20Rala%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Dammar%20Rala%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
           </tbody>
         </table>
@@ -947,9 +960,11 @@ $page_title = "Herbal Gums & Natural Resins for Export";
     <section class="export-advantage-section" id="gums-promise">
         <div class="section-header-box">
             <div class="section-tagline">Why Choose Us</div>
-            <h2 class="section-title">Our Gum &amp; Resin Quality Promise</h2>
+            <h2 class="section-title">Quality in Every GUMS & Natural Resin</h2>
             <p class="section-subtitle">
-                Supplying pure natural tree gums, edible gond, and aromatic resins directly to Ayurvedic makers, sweet manufacturers, and buyers across India.
+                Explore Our Range of Natural Gums and  Resins,
+                 including Edible Gums and Shuddha Guggulu, 
+                 with product varieties for traditional, food and Ayurvedic markets.
             </p>
         </div>
 
@@ -957,29 +972,30 @@ $page_title = "Herbal Gums & Natural Resins for Export";
             <!-- 01: SOURCING -->
             <div class="adv-card">
                 <div class="adv-num">01</div>
-                <h4 class="adv-title">Wild Forest Harvest</h4>
-                <p class="adv-desc">Naturally tapped from wild trees in native Indian forests, ensuring authentic therapeutic strength and rich aroma.</p>
+                <h4 class="adv-title">Diverse Product Range</h4>
+                <p class="adv-desc">Explore a variety of Natural Gums and  Resins, 
+                  including Edible Gums and traditional Resins varieties.</p>
             </div>
 
             <!-- 02: CLEAN SORTING -->
             <div class="adv-card">
                 <div class="adv-num">02</div>
-                <h4 class="adv-title">Clean Hand-Sorted Crystals</h4>
-                <p class="adv-desc">Carefully cleaned and graded by hand to remove tree bark, dust, and stones for crystal-clear purity.</p>
+                <h4 class="adv-title"> Traditional Resin Varieties</h4>
+                <p class="adv-desc">Our Range includes Shuddha Guggulu  and other traditional tree Resins.</p>
             </div>
 
             <!-- 03: 100% NATURAL -->
             <div class="adv-card">
                 <div class="adv-num">03</div>
-                <h4 class="adv-title">100% Pure &amp; Unadulterated</h4>
-                <p class="adv-desc">Completely natural tears with high swelling power and original fragrance—zero synthetic gum or chemical mixing.</p>
+                <h4 class="adv-title">Traditional Applications</h4>
+                <p class="adv-desc">Our product range includes Gums and Resins associated with traditional food preparations and Ayurvedic products.</p>
             </div>
 
             <!-- 04: MOISTURE PACKING -->
             <div class="adv-card">
                 <div class="adv-num">04</div>
-                <h4 class="adv-title">Airtight Moisture Packing</h4>
-                <p class="adv-desc">Packed in heavy moisture-barrier bags to prevent sticking or melting, delivered safely from Delhi across India.</p>
+                <h4 class="adv-title">Product Information & Pricing</h4>
+                <p class="adv-desc">Contact us for details about available Gum and Resin varieties, product specifications, and pricing.</p>
             </div>
         </div>
     </section>
@@ -996,13 +1012,14 @@ $page_title = "Herbal Gums & Natural Resins for Export";
           <div class="section-tagline">Direct Trade Desk</div>
           <h3 class="serif-heading">Request Pricing &amp; Inquiries</h3>
           <p>
-            Looking for pure vegetable seeds, custom retail packing, or bulk supply? Connect directly with our central Delhi trade desk for prompt assistance and best quotes.
+           Interested in Our  Gums &amp; Natural Resins ? Contact us for product
+           details, available varieties, and pricing. Our team will be happy to assist with your requirements.
           </p>
 
           <div class="inquiry-badge-list">
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📞</span>
-              <span>+91 98109 77161 &bull; 011-41023511</span>
+              <span>+91 98109 77161 &bull; +91 011-41023511</span>
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">✉️</span>
@@ -1010,39 +1027,39 @@ $page_title = "Herbal Gums & Natural Resins for Export";
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📍</span>
-              <span>1071-72, Gandhi Gali, Fatehpuri, Delhi - 110006</span>
+              <span>1071-72,II floor Gandhi Gali, Fatehpuri, Delhi - 110006, India</span>
             </div>
           </div>
         </div>
 
         <!-- Right: Inquiry Form -->
         <div class="inquiry-form-side">
-          <form id="seedsInquiryForm" class="inquiry-form">
+          <form id="gumsInquiryForm" class="inquiry-form">
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Rajesh Kumar" required>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. name" required>
               </div>
               <div class="form-group">
                 <label for="company">Firm / City</label>
-                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. Kisan Agro, Jaipur" required>
+                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. city" required>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="rajesh@example.com" required>
+                <input type="email" id="email" name="email" class="form-input" placeholder="abcd@example.com" required>
               </div>
               <div class="form-group">
                 <label for="phone">Phone / WhatsApp</label>
-                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98109 XXXXX" required>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
               </div>
             </div>
 
             <div class="form-group">
-              <label for="requirement">Seed Varieties &amp; Estimated Quantity</label>
-              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Specify varieties needed (e.g. Desi Palak 100kg, Pusa Ruby Tomato 50kg, Kheera Seeds)..." required></textarea>
+              <label for="requirement"> Gums; Quantity-Quality-Specifications</label>
+              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Type here..." required></textarea>
             </div>
 
             <button type="submit" class="btn-submit-inquiry" id="inquirySubmitBtn">
@@ -1056,7 +1073,7 @@ $page_title = "Herbal Gums & Natural Resins for Export";
   </section>
   <!-- 🟢 WHATSAPP & BACK-TO-TOP STICKY BUTTONS -->
   <div class="floating-widgets-container">
-    <a href="https://wa.me/919876543210?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Herbal%20Gums%20and%20Resins!" 
+    <a href="https://wa.me/919810977161?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Natural%20Gums%20and%20Resins!" 
        class="float-bubble whatsapp-bubble" 
        target="_blank" 
        rel="noopener noreferrer"

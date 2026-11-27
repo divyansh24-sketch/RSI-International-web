@@ -254,14 +254,14 @@
     
    <!-- 📝 Content Column: R.S. International -->
     <div class="about-preview-content">
-        <div class="about-tagline">About RS International</div>
-        <h2 class="about-heading">Welcome to RS International</h2>
+        <div class="about-tagline">About </div>
+        <h2 class="about-heading">Welcome to R.S. International</h2>
         <div class="about-desc">
            <p>
-    At RS International, we are committed to delivering the purest gifts of nature across the globe and within the domestic market. As a trusted source for authentic medicinal herbs, premium extracts, aromatic spices, and edible seeds, we uphold the highest standards of quality and purity.
+    At <b>R.S. International</b>, we are committed to delivering the purest gifts of nature across the Globe and within the Domestic Market. As a trusted source for authentic <b>MEDICINAL HERBS, HERBAL EXTRACTS, SPICES, and VEGETABLE SEEDS,</b> we uphold the highest standards of Quality and Purity.
 </p>
 <p>
-    Sourced directly from trusted farmers and sustainable forest reserves, our natural products undergo careful grading and hygienic processing to preserve their natural aroma, original strength, and holistic healing benefits for all our clients.
+    Sourced Directly from Trusted farmers and sustainable forest reserves, our Herbal Products undergo careful grading and hygienic processing to preserve their Natural Aroma, Original Strength, and Holistic Healing Benefits for all our clients.
 </p>
         </div>
 

@@ -1,10 +1,16 @@
 <?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
- * ==========================================================================
- * R.S. International - Master Standardized Herbal Extracts Page
- * Premium Phyto-Pharmaceutical Standardized Botanical Actives for Global Export
- * Design & Layout identical to medicinal-herbs.php, spices.php, dry-fruits.php & vegetable-seeds.php
- * ==========================================================================
+- ==========================================================================
+- R.S. International - Master Standardized Herbal Extracts Page (herbal-extracts.php)
+- Premium Phyto-Pharmaceutical Standardized Botanical Actives for Global Export
+- Design & Layout identical to medicinal-herbs.php, spices.php, dry-fruits.php & vegetable-seeds.php
+- ==========================================================================
  */
 
 $page_title = "Standardized Herbal Extracts for Export";
@@ -228,31 +234,44 @@ $extracts = [
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Standardized Herbal Extracts for Export | Phyto-Pharmaceutical Actives — R.S. International</title>
-  <meta name="description" content="Source HPLC-standardized herbal extracts for nutraceutical and pharmaceutical use, including Curcumin 95%, Withanolides, Andrographolides and Boswellic Acid.">
-  <meta name="keywords" content="standardized herbal extracts, phyto-pharmaceutical extracts, curcumin 95 exporter, ashwagandha extract withanolides, boswellic acid wholesale, herbal extracts India">
+  <title>Standardized Herbal Extracts &amp; Phyto Actives Exporter | R.S. International</title>
+  <meta name="description" content="Export HPLC-standardized herbal extracts for nutraceutical &amp; pharma use: Curcumin 95%, Withanolides, Boswellic Acid, Andrographolides. Complete COA assured.">
+  <meta name="keywords" content="standardized herbal extracts, phyto-pharmaceutical extracts, curcumin 95 exporter, ashwagandha extract withanolides, boswellic acid wholesale, herbal extracts India, botanical extracts manufacturer">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="R.S. International">
   <link rel="canonical" href="https://rsinternational.com/herbal-extracts.php">
 
+  <!-- Geo Tags for Local & International SEO -->
+  <meta name="geo.region" content="IN-DL">
+  <meta name="geo.placename" content="Delhi">
+  <meta name="geo.position" content="28.658472;77.222361">
+  <meta name="ICBM" content="28.658472, 77.222361">
+
   <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-  <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+  <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= time(); ?>">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="R.S. International">
-  <meta property="og:title" content="Standardized Herbal Extracts for Export | Phyto-Pharmaceutical Actives — R.S. International">
-  <meta property="og:description" content="Explore standardized herbal extracts from R.S. International, including botanical extracts with defined active-compound specifications for wholesale buyers.">
+  <meta property="og:title" content="Standardized Herbal Extracts &amp; Phyto Actives Exporter | R.S. International">
+  <meta property="og:description" content="Export HPLC-standardized herbal extracts for nutraceutical &amp; pharma use: Curcumin 95%, Withanolides, Boswellic Acid, Andrographolides. Complete COA assured.">
   <meta property="og:url" content="https://rsinternational.com/herbal-extracts.php">
-  <meta property="og:image" content="https://rsinternational.com/assets/images/herbal.png">
+  <meta property="og:image" content="https://rsinternational.com/assets/images/extract.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Standardized Herbal Extracts - R.S. International">
+  <meta name="theme-color" content="#1e3827">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Standardized Herbal Extracts for Export | Phyto-Pharmaceutical Actives — R.S. International">
-  <meta name="twitter:description" content="HPLC-assayed standardized herbal extracts and bioactive phyto-pharmaceutical ingredients for global export.">
-  <meta name="twitter:image" content="https://rsinternational.com/assets/images/herbal.png">
+  <meta name="twitter:title" content="Standardized Herbal Extracts &amp; Phyto Actives Exporter | R.S. International">
+  <meta name="twitter:description" content="HPLC-assayed standardized herbal extracts and bioactive phyto-pharmaceutical ingredients for global export with COA.">
+  <meta name="twitter:image" content="https://rsinternational.com/assets/images/extract.jpg">
+  <meta name="twitter:image:alt" content="Standardized Herbal Extracts - R.S. International">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -973,32 +992,24 @@ $extracts = [
             onerror="this.src='https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=800&auto=format&fit=crop&q=80';"
           >
         </div>
-        <div class="hero-img-badge">
-          <span>⚗️</span>
-          <span>100% HPLC Assayed &amp; Phyto-Standardized</span>
-        </div>
+        
       </div>
 
       <!-- Right: Content -->
       <div class="hero-content">
         <div class="breadcrumb-nav">
-                 <!-- ========================================================= -->
-        <!-- 🧪 HERO HEADER: HERBAL EXTRACTS (NO BOTANICAL / DOMESTIC) -->
-        <!-- ========================================================= -->
-        
-          <a href="index.php">Home</a>
-          <span>/</span>
-          <span>Herbal Extracts</span>
+          
+          <span>HERBAL EXTRACTS</span>
         </div>
-
-        <div class="section-tagline">Pure Ayurvedic Herbs • Natural Strength</div>
+<br>
+        <div class="section-tagline">TRUSTED SUPPLIER • HERBAL EXTRACTS</div>
 
         <h1 class="hero-main-title">
-          Pure Herbal Extracts Collection
+          Pure HERBAL EXTRACTS Collection
         </h1>
 
         <p class="hero-main-desc">
-          Welcome to RS International. We supply pure, concentrated herbal extracts  prepared from authentic Indian medicinal plants and roots—delivering rich natural power, smooth mixing, and dependable quality directly to Ayurvedic pharmacies, syrup makers, and health brands across India.
+          Welcome to <b>R.S. International</b>. We supply pure, concentrated <b>Herbal Extracts </b>prepared from authentic Indian Medicinal plants and roots delivering rich natural rowder, smooth mixing, and dependable quality directly to ayurvedic pharmacies, syrup makers, and health brands across India.
         </p>
 
         <div class="hero-badge-strip">
@@ -1013,7 +1024,6 @@ $extracts = [
           <div class="hero-badge-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
             <span>Clean &amp; Fine Powder</span>
-          
           </div>
         </div>
 
@@ -1027,15 +1037,12 @@ $extracts = [
   </header>
 
   <!-- 📜 2. OVERVIEW STRIP -->
-    <!-- ========================================================= -->
-  <!-- 🌿 SIMPLE OVERVIEW STRIP (HERBAL EXTRACTS - DOMESTIC)     -->
-  <!-- ========================================================= -->
   <section class="overview-strip">
     <div class="overview-inner">
       <div class="section-tagline">Natural Strength &amp; Ayurvedic Purity</div>
       <h2 class="overview-title">Pure Concentrated Extracts for Reliable Formulations</h2>
       <p class="overview-desc">
-        At RS International, our herbal extracts are carefully prepared under controlled temperatures to preserve natural medicinal strength and purity. We supply fine, easily soluble extract powders with dependable batch consistency directly to Ayurvedic medicine makers, syrup formulators, and health brands across India.
+        At <b>R.S. International</b>, our <b>Herbal Extracts</b> are carefully prepared under controlled temperatures to preserve natural Medicinal strength and purity. We supply fine, easily soluble <b>Extract Powders</b> with dependable batch consistency directly to Ayurvedic Medicine makers, syrup formulators, and health brands across India.
       </p>
     </div>
   </section>
@@ -1074,7 +1081,7 @@ $extracts = [
               <td><span class="spec-badge"><?php echo htmlspecialchars($item['spec']); ?></span></td>
               <td><?php echo htmlspecialchars($item['use']); ?></td>
               <td>
-                <a href="https://wa.me/919876543210?text=<?php echo urlencode('Inquiry for ' . $item['product'] . ' (' . $item['spec'] . ') from R.S. International'); ?>" class="action-inquire-link" target="_blank">
+                <a href="https://wa.me/919810977161?text=<?php echo urlencode('Inquiry for ' . $item['product'] . ' (' . $item['spec'] . ') from R.S. International'); ?>" class="action-inquire-link" target="_blank">
                   Inquire &rarr;
                 </a>
               </td>
@@ -1087,53 +1094,43 @@ $extracts = [
   </section>
 
   <!-- 🤝 4. R.S. INTERNATIONAL EXPORT STANDARDS -->
-      <!-- ========================================================= -->
-    <!-- 🧪 SIMPLE QUALITY PROMISE SECTION (HERBAL EXTRACTS)        -->
-    <!-- ========================================================= -->
-    <section class="export-advantage-section" id="extracts-promise">
-        <div class="section-header-box">
-            <div class="section-tagline">Why Choose Us</div>
-            <h2 class="section-title">Our Herbal Extract Quality Promise</h2>
-            <p class="section-subtitle">
-                Supplying pure, high-potency herbal extracts directly to Ayurvedic manufacturers, syrup makers, and wellness brands across India.
-            </p>
-        </div>
+  <section class="export-advantage-section" id="extracts-promise">
+    <div class="section-header-box">
+      <div class="section-tagline">Why Choose Us</div>
+      <h2 class="section-title">Our HERBAL EXTRACTS</h2>
+      <p class="section-subtitle">
+        Explore Our Range of HERBAL EXTRACTS made from Medicinal Plants and Roots, suitable for Ayurvedic Products, Syrup Manufacturing, and Herbal Formulations.
+      </p>
+    </div>
 
-        <div class="advantage-grid">
-            <!-- 01: HIGH POTENCY -->
-            <div class="adv-card">
-                <div class="adv-num">01</div>
-                <h4 class="adv-title">High Natural Potency</h4>
-                <p class="adv-desc">Rich in authentic botanical strength and active herbal principles for consistent results in every formulation batch.</p>
-            </div>
+    <div class="advantage-grid">
+      <div class="adv-card">
+        <div class="adv-num">01</div>
+        <h4 class="adv-title">Wide Range of Herbal Extracts</h4>
+        <p class="adv-desc">Explore different <b>Herbal Extracts</b> made from a variety of plants and roots.</p>
+      </div>
 
-            <!-- 02: CLEAN EXTRACTION -->
-            <div class="adv-card">
-                <div class="adv-num">02</div>
-                <h4 class="adv-title">Clean &amp; Safe Extraction</h4>
-                <p class="adv-desc">Processed naturally using pure water and clean traditional methods—100% free from harsh chemical solvents.</p>
-            </div>
+      <div class="adv-card">
+        <div class="adv-num">02</div>
+        <h4 class="adv-title">Product Variety</h4>
+        <p class="adv-desc">Our collection includes <b>Herbal Extracts</b> from a variety of Medicinal Plants and Roots.</p>
+      </div>
 
-            <!-- 03: HYGIENIC PURITY -->
-            <div class="adv-card">
-                <div class="adv-num">03</div>
-                <h4 class="adv-title">100% Pure &amp; Fine Powder</h4>
-                <p class="adv-desc">Hygienically filtered fine extract powder with smooth solubility and zero synthetic fillers, starch, or colors.</p>
-            </div>
+      <div class="adv-card">
+        <div class="adv-num">03</div>
+        <h4 class="adv-title">100% Pure &amp; Fine Powder</h4>
+        <p class="adv-desc">Hygienically Filtered Fine <b>Extract Powder</b> with smooth solubility and zero synthetic fillers, starch, or colors.</p>
+      </div>
 
-            <!-- 04: AIRTIGHT PACKING -->
-            <div class="adv-card">
-                <div class="adv-num">04</div>
-                <h4 class="adv-title">Moisture-Proof Drum Packing</h4>
-                <p class="adv-desc">Double-sealed in airtight food-grade drums to prevent moisture and caking, delivered safely from Delhi across India.</p>
-            </div>
-        </div>
-    </section>
+      <div class="adv-card">
+        <div class="adv-num">04</div>
+        <h4 class="adv-title">Product Details &amp; Pricing</h4>
+        <p class="adv-desc">Contact us for information about available Extracts, Product specifications, and pricing.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- 📮 5. CONTACT & BULK INQUIRY FORM -->
-    <!-- ========================================================= -->
-  <!-- 📩 DOMESTIC TRADE INQUIRY & CONTACT SECTION                -->
-  <!-- ========================================================= -->
   <section class="inquiry-section" id="inquiry">
     <div class="inquiry-box">
       <div class="inquiry-grid">
@@ -1143,13 +1140,13 @@ $extracts = [
           <div class="section-tagline">Direct Trade Desk</div>
           <h3 class="serif-heading">Request Pricing &amp; Inquiries</h3>
           <p>
-            Looking for pure vegetable seeds, custom retail packing, or bulk supply? Connect directly with our central Delhi trade desk for prompt assistance and best quotes.
+            Interested in Our Herbal Extracts ? Contact us for product details, available varieties, and pricing. Our team will be happy to assist with your inquiries.
           </p>
 
           <div class="inquiry-badge-list">
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📞</span>
-              <span>+91 98109 77161 &bull; 011-41023511</span>
+              <span>+91 98109 77161 &bull; +91 011-41023511</span>
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">✉️</span>
@@ -1157,39 +1154,39 @@ $extracts = [
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📍</span>
-              <span>1071-72, Gandhi Gali, Fatehpuri, Delhi - 110006</span>
+              <span>1071-72, II floor Gandhi Gali, Fatehpuri, Delhi - 110006, India</span>
             </div>
           </div>
         </div>
 
         <!-- Right: Inquiry Form -->
         <div class="inquiry-form-side">
-          <form id="seedsInquiryForm" class="inquiry-form">
+          <form id="extractsInquiryForm" class="inquiry-form">
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Rajesh Kumar" required>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. name" required>
               </div>
               <div class="form-group">
                 <label for="company">Firm / City</label>
-                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. Kisan Agro, Jaipur" required>
+                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. city" required>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="rajesh@example.com" required>
+                <input type="email" id="email" name="email" class="form-input" placeholder="abcd@example.com" required>
               </div>
               <div class="form-group">
                 <label for="phone">Phone / WhatsApp</label>
-                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98109 XXXXX" required>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
               </div>
             </div>
 
             <div class="form-group">
-              <label for="requirement">Seed Varieties &amp; Estimated Quantity</label>
-              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Specify varieties needed (e.g. Desi Palak 100kg, Pusa Ruby Tomato 50kg, Kheera Seeds)..." required></textarea>
+              <label for="requirement">Herbal Extracts; Quantity-Quality-Specifications</label>
+              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Type here..." required></textarea>
             </div>
 
             <button type="submit" class="btn-submit-inquiry" id="inquirySubmitBtn">
@@ -1201,9 +1198,10 @@ $extracts = [
       </div>
     </div>
   </section>
+
   <!-- 🟢 WHATSAPP & BACK-TO-TOP STICKY BUTTONS -->
   <div class="floating-widgets-container">
-    <a href="https://wa.me/919876543210?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Standardized%20Herbal%20Extracts!" 
+    <a href="https://wa.me/919810977161?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Standardized%20Herbal%20Extracts!" 
        class="float-bubble whatsapp-bubble" 
        target="_blank" 
        rel="noopener noreferrer"

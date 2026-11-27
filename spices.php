@@ -1,4 +1,10 @@
 <?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
  * ==========================================================================
  * R.S. International - Indian Spices & Botanicals (spices.php)
@@ -14,31 +20,44 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pure &amp; Authentic Indian Spices | Direct Sourcing &amp; Supply — R.S. International Delhi</title>
-  <meta name="description" content="R.S. International: Trusted source for authentic, pure whole and ground Indian spices from Gandhi Gali, Fatehpuri, Delhi. Premium single-origin spices supplied across India.">
-  <meta name="keywords" content="pure Indian spices, spice merchant Delhi, authentic whole spices, Fatehpuri spice hub, turmeric supplier, black pepper, cardamom, pure spices India">
+  <title>Pure Indian Spices Wholesale Exporter &amp; Supplier | R.S. International</title>
+  <meta name="description" content="Wholesale exporter of authentic whole &amp; ground Indian spices: black pepper, turmeric, cardamom, cumin &amp; cloves from Khari Baoli, Delhi. Inquire for bulk rates.">
+  <meta name="keywords" content="pure Indian spices wholesale, spice exporter Delhi, authentic whole spices, Khari Baoli spice merchant, black pepper bulk exporter, turmeric finger India, green cardamom wholesale">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="R.S. International">
   <link rel="canonical" href="https://rsinternational.com/spices.php">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-  <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+  <!-- Geo Tags for Local & International SEO -->
+  <meta name="geo.region" content="IN-DL">
+  <meta name="geo.placename" content="Delhi">
+  <meta name="geo.position" content="28.658472;77.222361">
+  <meta name="ICBM" content="28.658472, 77.222361">
+
+   <!-- Favicon (High-Res & Cache-Busted for Localhost) -->
+    <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= time(); ?>">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="R.S. International">
-  <meta property="og:title" content="Pure &amp; Authentic Indian Spices | R.S. International Delhi">
-  <meta property="og:description" content="Direct sourcing of pure whole and ground Indian spices based in Gandhi Gali, Fatehpuri, Delhi. Servicing commercial buyers and brands across India.">
+  <meta property="og:title" content="Pure Indian Spices Wholesale Exporter &amp; Supplier | R.S. International">
+  <meta property="og:description" content="Wholesale exporter of authentic whole &amp; ground Indian spices: black pepper, turmeric, cardamom, cumin &amp; cloves from Khari Baoli, Delhi. Inquire for bulk rates.">
   <meta property="og:url" content="https://rsinternational.com/spices.php">
-  <meta property="og:image" content="https://rsinternational.com/assets/images/spices.png">
+  <meta property="og:image" content="https://rsinternational.com/assets/images/spices.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Authentic Indian Spices Collection - R.S. International">
+  <meta name="theme-color" content="#1e3827">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pure &amp; Authentic Indian Spices | R.S. International Delhi">
-  <meta name="twitter:description" content="Single-origin whole &amp; ground Indian spices supplied across India with lab-verified purity.">
-  <meta name="twitter:image" content="https://rsinternational.com/assets/images/spices.png">
+  <meta name="twitter:title" content="Pure Indian Spices Wholesale Exporter &amp; Supplier | R.S. International">
+  <meta name="twitter:description" content="Single-origin whole &amp; ground Indian spices supplied across the globe with lab-verified purity and export packaging.">
+  <meta name="twitter:image" content="https://rsinternational.com/assets/images/spices.jpg">
+  <meta name="twitter:image:alt" content="Authentic Indian Spices Collection - R.S. International">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -73,6 +92,37 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             "position": 3,
             "name": "Indian Spices",
             "item": "https://rsinternational.com/spices.php"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://rsinternational.com/spices.php#itemlist",
+        "name": "Authentic Indian Spices for Export",
+        "itemListElement": [
+          {
+            "@type": "Product",
+            "position": 1,
+            "name": "Tellicherry Bold Black Pepper (Piper nigrum)",
+            "description": "Sun-dried bold black peppercorns with high natural piperine content."
+          },
+          {
+            "@type": "Product",
+            "position": 2,
+            "name": "Alleppey Finger Turmeric (Curcuma longa)",
+            "description": "High-curcumin whole cured turmeric fingers for pharmaceutical and spice trade."
+          },
+          {
+            "@type": "Product",
+            "position": 3,
+            "name": "Extra-Bold Green Cardamom (Elettaria cardamomum)",
+            "description": "8mm+ extra bold aromatic green cardamom pods from Western Ghats."
+          },
+          {
+            "@type": "Product",
+            "position": 4,
+            "name": "Whole Zanzibar & Indian Cloves (Syzygium aromaticum)",
+            "description": "High essential oil content whole headless and headed cloves for wholesale export."
           }
         ]
       }
@@ -741,28 +791,22 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             onerror="this.src='https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=700&auto=format&fit=crop&q=80';"
           >
         </div>
-        <div class="hero-img-badge">
-          <span>🌶️</span>
-          <span>100% Shuddh &amp; Natural Spices</span>
-        </div>
+        
       </div>
 
       <!-- Right: Content -->
       <div class="hero-content">
-        <div class="breadcrumb-nav">
-          <a href="index.php">Home</a>
-          <span>/</span>
-          <span>Indian Spices</span>
-        </div>
+        
 
         <div class="section-tagline">Heritage Quality • Direct Farm Sourcing • Delhi Hub</div>
 
         <h1 class="spices-hero-title">
-          Pure &amp; Authentic Indian Spices
+          Pure &amp; Authentic INDIAN SPICES.
         </h1>
 
         <p class="spices-hero-desc">
-          Welcome to RS International. Operating from Delhi's historic spice hub (Fatehpuri, Gandhi Gali), we bring you pure, unadulterated whole and ground spices, harvested at peak maturity and delivered directly to commercial kitchens, wellness brands, and food manufacturers across India.
+          Welcome to <b>R.S. International</b>. based in Delhi, we offer a wide range of whole and ground Spices for commercial
+           kitchens, food industries and other businesses across India.
         </p>
 
         <div class="hero-badge-strip">
@@ -793,10 +837,12 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
   <section class="overview-strip">
     <div class="overview-inner">
       <div class="section-tagline">Quality &amp; Purity Assured</div>
-      <h2 class="overview-title">Finest Indian Spices for Domestic Markets &amp; Leading Brands</h2>
+      <h2 class="overview-title">Finest INDIAN SPICES for Domestic Markets &amp; Leading Brands</h2>
       <p class="overview-desc">
-        At RS International, our whole and ground spices retain their natural flavor, rich volatile oils, and authentic color. Sourced from native agricultural belts and sorted under hygienic standards to meet the most demanding culinary, Ayurvedic, and commercial standards.
-      </p>
+       At <b>R.S. International</b>, we offer a range of Whole and Ground Spices for 
+       cooking, food production and Ayurvedic products. Our selection caters to the 
+       needs of food industries,
+        commercial kitchens and other businesses across India.</p>
     </div>
   </section>
 
@@ -833,7 +879,7 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <tr>
               <td><strong>Garlic</strong></td>
               <td class="latin-col">Allium sativum</td>
-              <td>Lason / Garlic</td>
+              <td>Lahsun / Garlic</td>
               <td><span class="part-pill">Bulb</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Lason%20Garlic%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
@@ -842,7 +888,7 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <tr>
               <td><strong>Dill Seeds</strong></td>
               <td class="latin-col">Anethum graveolens</td>
-              <td>Dil Seeds / Soya</td>
+              <td>Dill Seeds / Soya</td>
               <td><span class="part-pill">Seeds</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Dil%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
@@ -860,7 +906,7 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <tr>
               <td><strong>Black Cardamom</strong></td>
               <td class="latin-col">Amomum subulatum</td>
-              <td>Bari Illachi</td>
+              <td>Badi Elaichi</td>
               <td><span class="part-pill">Fruit / Seeds</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bari%20Illachi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
@@ -923,7 +969,7 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <tr>
               <td><strong>Green Cardamom</strong></td>
               <td class="latin-col">Elettaria cardamomum</td>
-              <td>Ch.Illachi / Chhoti Elaichi</td>
+              <td>Chhoti Elaichi</td>
               <td><span class="part-pill">Fruit / Seeds</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ch.Illachi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
@@ -931,7 +977,7 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <!-- 12. Ferula Asafetida -->
             <tr>
               <td><strong>Asafoetida</strong></td>
-              <td class="latin-col">Ferula asafetida</td>
+              <td class="latin-col">Ferula assa-foetida</td>
               <td>Hing</td>
               <td><span class="part-pill">Resin</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Hing%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
@@ -950,7 +996,7 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <tr>
               <td><strong>Star Anise</strong></td>
               <td class="latin-col">Illicium anisatum / verum</td>
-              <td>Baidyan / Chakri Phool</td>
+              <td>Badiyan / Chakri Phool</td>
               <td><span class="part-pill">Flower</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Baidyan%20Star%20Anise%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
@@ -1013,7 +1059,7 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <tr>
               <td><strong>Poppy Seeds</strong></td>
               <td class="latin-col">Papaver somniferum</td>
-              <td>Khaskhas / Posta Dana</td>
+              <td>Khas-Khas / Posta Dana</td>
               <td><span class="part-pill">Seeds</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Khaskhas%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
@@ -1067,10 +1113,24 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             <tr>
               <td><strong>Dry Ginger</strong></td>
               <td class="latin-col">Zingiber officinale</td>
-              <td>Sounth / Saunth</td>
+              <td>Saunth</td>
               <td><span class="part-pill">Rhizome</span></td>
               <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sounth%20Saunth%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
+       <tr>
+        <td><strong>Nigella Seeds</strong></td>
+        <td class="latin-col">Nigella sativa</td>
+        <td>Kalonji</td>
+        <td><span class="part-pill">Edible Spice Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nigella%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
+      <tr>
+        <td><strong>Mustard Seeds</strong></td>
+        <td class="latin-col">Brassica juncea</td>
+        <td>Rai / Sarson</td>
+        <td><span class="part-pill">Edible Oilseeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Mustard%20Seeds" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
           </tbody>
         </table>
       </div>
@@ -1081,35 +1141,35 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
   <section class="export-advantage-section" id="export-standards">
     <div class="section-header-box">
       <div class="section-tagline">Why Choose RS International</div>
-      <h2 class="section-title">Heritage Quality Benchmark &amp; Reliability</h2>
+      <h2 class="section-title">Quality & Spice Selection</h2>
       <p class="section-subtitle">
-        Trusted by leading food brands, Ayurvedic pharmacies, culinary houses, and commercial partners across India.
+        We offer a Selection of Whole and Ground Spices for everyday cooking and commercial use. Our focus is on product variety and quality, with options for customers across India.
       </p>
     </div>
 
     <div class="advantage-grid">
       <div class="adv-card">
         <div class="adv-num">01</div>
-        <h4 class="adv-title">Direct Origin Procurement</h4>
-        <p class="adv-desc">Direct relationships with cultivators across premier growing regions — Kerala, Rajasthan, Gujarat, and Kashmir.</p>
+        <h4 class="adv-title">Spice Variety</h4>
+        <p class="adv-desc">A Range of Whole and Ground Spices for everyday cooking.</p>
       </div>
 
       <div class="adv-card">
         <div class="adv-num">02</div>
-        <h4 class="adv-title">Natural Aroma &amp; Oils</h4>
-        <p class="adv-desc">Hygienic sorting and temperature-controlled storage to preserve rich volatile oils, aroma, and natural pungency.</p>
+        <h4 class="adv-title">Flavour in Every Spice</h4>
+        <p class="adv-desc">A Range of Spices that adds rich flavour and Aroma to different dishes.</p>
       </div>
 
       <div class="adv-card">
         <div class="adv-num">03</div>
         <h4 class="adv-title">100% Shuddh &amp; Authentic</h4>
-        <p class="adv-desc">Strict quality controls ensuring zero artificial color polishing, chemical processing, or adulterants.</p>
+        <p class="adv-desc">Strict quality controls Ensuring to avoid artificial color polishing, chemical processing, or adulterants.</p>
       </div>
 
       <div class="adv-card">
         <div class="adv-num">04</div>
-        <h4 class="adv-title">Reliable Pan-India Supply</h4>
-        <p class="adv-desc">Dispatched directly from Delhi via dedicated cargo and transport networks to all states and trade centers.</p>
+        <h4 class="adv-title">Supply Across India</h4>
+        <p class="adv-desc">Spice products available for customers across India.</p>
       </div>
     </div>
   </section>
@@ -1127,13 +1187,15 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
           <div class="section-tagline">Direct Trade Desk</div>
           <h3 class="serif-heading">Request Pricing &amp; Inquiries</h3>
           <p>
-            Looking for pure vegetable seeds, custom retail packing, or bulk supply? Connect directly with our central Delhi trade desk for prompt assistance and best quotes.
+           Interested in Our Spices ? Contact us for product details, pricing and 
+           availability.
+            Our team will be happy to assist with your requirements.
           </p>
 
           <div class="inquiry-badge-list">
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📞</span>
-              <span>+91 98109 77161 &bull; 011-41023511</span>
+              <span>+91 98109 77161 &bull; +91 011-41023511</span>
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">✉️</span>
@@ -1141,39 +1203,39 @@ $page_title = "Pure Indian Spices & Direct Sourcing - R.S. International";
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📍</span>
-              <span>1071-72, Gandhi Gali, Fatehpuri, Delhi - 110006</span>
+              <span>1071-72,II floor Gandhi Gali, Fatehpuri, Delhi - 110006, India</span>
             </div>
           </div>
         </div>
 
         <!-- Right: Inquiry Form -->
         <div class="inquiry-form-side">
-          <form id="seedsInquiryForm" class="inquiry-form">
+          <form id="spicesInquiryForm" class="inquiry-form">
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Rajesh Kumar" required>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. name" required>
               </div>
               <div class="form-group">
                 <label for="company">Firm / City</label>
-                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. Kisan Agro, Jaipur" required>
+                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. city" required>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="rajesh@example.com" required>
+                <input type="email" id="email" name="email" class="form-input" placeholder="abcd@example.com" required>
               </div>
               <div class="form-group">
                 <label for="phone">Phone / WhatsApp</label>
-                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98109 XXXXX" required>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
               </div>
             </div>
 
             <div class="form-group">
-              <label for="requirement">Seed Varieties &amp; Estimated Quantity</label>
-              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Specify varieties needed (e.g. Desi Palak 100kg, Pusa Ruby Tomato 50kg, Kheera Seeds)..." required></textarea>
+              <label for="requirement">Spices; Quantity-Quality-Specifications</label>
+              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Type here..." required></textarea>
             </div>
 
             <button type="submit" class="btn-submit-inquiry" id="inquirySubmitBtn">

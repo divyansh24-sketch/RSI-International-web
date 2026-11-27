@@ -44,7 +44,7 @@
     {
       "@type": "ListItem",
       "position": 5,
-      "name": "Herbal Gums & Natural Resins",
+      "name": "Herbal GUMS & Natural Resins",
       "description": "Purified pharmaceutical-grade Shuddh Guggul, Boswellia serrata, Gum Acacia, and tragacanth.",
       "url": "https://www.rsinternational.com/herbal-gums.php",
       "image": "assets/images/gums.jpg"
@@ -62,7 +62,7 @@
       "position": 7,
       "name": "Pure Essential Oils",
       "description": "100% pure therapeutic grade steam-distilled essential oils and botanical aromatic extracts.",
-      "url": "https://www.rsinternational.com/essential-oils.php",
+      "url": "https://www.rsinternational.com/gums.php",
       "image": "assets/images/essential-oils.jpg"
     }
   ]
@@ -303,10 +303,10 @@
     
     <!-- Header SEO Area -->
     <div class="prod-header-box">
-        <span class="prod-tagline">PURE HERBAL HARVEST</span>
-        <h2 class="prod-heading" id="prodCollectionHeading" itemprop="name">Pure Medicinal Herbs, Spices &amp; Dry Fruits</h2>
+        <span class="prod-tagline">NATURAL HERBAL PRODUCTS</span>
+        <h2 class="prod-heading" id="prodCollectionHeading" itemprop="name">Pure MEDICINAL HERBS, HERBAL EXTRACTS, SPICES &amp; DRY FRUITS</h2>
        <p class="prod-desc" itemprop="description">
-    Explore RS International's quality product range: pure Ayurvedic herbs, natural extracts, authentic spices, sun-dried dry fruits, and rare natural resins.
+    Explore R.S. International's quality product range: pure Ayurvedic Herbs, Herbal Extracts, Spices, Dry Fruits, Vegetable Seeds and Natural Resins.
 </p>
     </div>
 
@@ -331,8 +331,8 @@
                     <span class="card-badge">Wild Harvest</span>
                 </div>
                 <div class="prod-details">
-                    <h3 itemprop="name">Medicinal Herbs</h3>
-                    <p itemprop="description">Nagori Ashwagandha, Krishna Tulsi, Neem-grown Giloy, Shatavari roots &amp; whole raw botanicals.</p>
+                    <h3 itemprop="name">MEDICINAL HERBS</h3>
+                    <p itemprop="description"> Ashwagandha, Krishna Tulsi, Neem , Shatavari Roots &amp; whole raw Botanicals.</p>
                     <span class="prod-view-link">Explore Collection <span aria-hidden="true">→</span></span>
                 </div>
             </a>
@@ -356,8 +356,8 @@
                     <span class="card-badge">Concentrates</span>
                 </div>
                 <div class="prod-details">
-                    <h3 itemprop="name">Herbal Extracts</h3>
-                    <p itemprop="description">Pure and natural herbal extracts in powder form, made for wellness and daily use.</p>
+                    <h3 itemprop="name">HERBAL EXTRACTS</h3>
+                    <p itemprop="description">Pure and Natural Herbal Extracts in Powder form, made for wellness and daily use.</p>
                     <span class="prod-view-link">Explore Collection <span aria-hidden="true">→</span></span>
                 </div>
             </a>
@@ -381,8 +381,8 @@
                     <span class="card-badge">Aromatic</span>
                 </div>
                 <div class="prod-details">
-                    <h3 itemprop="name">Pure Spices</h3>
-                    <p itemprop="description">High-curcumin Lakadong turmeric, Alleppey green cardamom, cloves &amp; machine-cleaned seeds.</p>
+                    <h3 itemprop="name">PURE SPICES</h3>
+                    <p itemprop="description">Turmeric, Green Cardamom, Cloves, Black Pepper & Cumin Seeds.</p>
                     <span class="prod-view-link">Explore Collection <span aria-hidden="true">→</span></span>
                 </div>
             </a>
@@ -406,8 +406,8 @@
                     <span class="card-badge">Sun-Dried</span>
                 </div>
                 <div class="prod-details">
-                    <h3 itemprop="name">Dry Fruits &amp; Nuts</h3>
-                    <p itemprop="description">Premium quality dry fruits, nuts, and naturally delicious dried fruits.</p>
+                    <h3 itemprop="name">DRY FRUITS &amp; NUTS</h3>
+                    <p itemprop="description">Premium Quality Dry Fruits, Nuts, and Naturally Delicious Dried Fruits.</p>
                     <span class="prod-view-link">Explore Collection <span aria-hidden="true">→</span></span>
                 </div>
             </a>
@@ -431,8 +431,8 @@
                     <span class="card-badge">Natural Resins</span>
                 </div>
                 <div class="prod-details">
-                    <h3 itemprop="name">Herbal Gums</h3>
-                    <p itemprop="description">Natural plant gums, Gond Katira, Gum Acacia, Guggul, and traditional herbal resins</p>
+                    <h3 itemprop="name">HERBAL GUMS</h3>
+                    <p itemprop="description">Natural Plant Gums, Gond Katira, Gum Acacia, Guggul, and Traditional Natural Resins</p>
                     <span class="prod-view-link">Explore Collection <span aria-hidden="true">→</span></span>
                 </div>
             </a>
@@ -456,8 +456,8 @@
                     <span class="card-badge">Heirloom</span>
                 </div>
                 <div class="prod-details">
-                    <h3 itemprop="name">Vegetable Seeds</h3>
-                    <p itemprop="description">Nutritious pumpkin, sunflower, chia, flax, sesame, and vegetable seeds</p>
+                    <h3 itemprop="name">VEGETABLE SEEDS</h3>
+                    <p itemprop="description">Nutritious Pumpkin, Sunflower, Chia, Flax, Sesame, and Vegetable Seeds</p>
                     <span class="prod-view-link">Explore Collection <span aria-hidden="true">→</span></span>
                 </div>
             </a>

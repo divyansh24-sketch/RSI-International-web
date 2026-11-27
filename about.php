@@ -1,9 +1,16 @@
 <?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
  * ==========================================================================
  * R.S. International - About Us Experience Page (about.php)
  * Simple, Classic & Botanical Luxury Aesthetic
  * Trusted Exporter of Pure Indian Botanicals, Herbs, Extracts & Spices
+ * 50+ Years of Botanical & Agricultural Sourcing Experience
  * ==========================================================================
  */
 ?>
@@ -12,31 +19,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us | R.S. International — Pure Botanical &amp; Herb Exporters India</title>
-  <meta name="description" content="Learn about R.S. International: over two decades of excellence in sourcing, processing, and exporting pure medicinal herbs, standardized extracts, and spices worldwide.">
-  <meta name="keywords" content="about RS International, botanical exporters India, herbal company profile, certified herb exporter, sustainable medicinal plants India, Ayurvedic raw materials exporter">
+  <title>About Us | 50+ Years Indian Herbs &amp; Spices Sourcing — R.S. International</title>
+  <meta name="description" content="Discover R.S. International: over 50 years of trusted legacy in sourcing and exporting pure Indian medicinal herbs, extracts, and spices to global markets.">
+  <meta name="keywords" content="about R.S. International, botanical exporters India, herbal company history, authentic herbs supplier Khari Baoli, medicinal plant exporters Delhi, Ayurvedic raw materials wholesale">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="R.S. International">
   <link rel="canonical" href="https://rsinternational.com/about.php">
 
+  <!-- Geo Tags for Local & International SEO -->
+  <meta name="geo.region" content="IN-DL">
+  <meta name="geo.placename" content="Delhi">
+  <meta name="geo.position" content="28.658472;77.222361">
+  <meta name="ICBM" content="28.658472, 77.222361">
+
   <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-  <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+  <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= filemtime(__DIR__ . '/assets/images/RSI.png'); ?>">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= filemtime(__DIR__ . '/assets/images/RSI.png'); ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= filemtime(__DIR__ . '/assets/images/RSI.png'); ?>">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="R.S. International">
-  <meta property="og:title" content="About Us | R.S. International — Pure Botanical &amp; Herb Exporters India">
-  <meta property="og:description" content="Learn about R.S. International: our sustainable sourcing, ISO &amp; GMP certified processing, and global export of pure medicinal herbs and botanicals.">
+  <meta property="og:title" content="About Us | 50+ Years Indian Herbs &amp; Spices Sourcing — R.S. International">
+  <meta property="og:description" content="Discover R.S. International: over 50 years of trusted legacy in sourcing and exporting pure Indian medicinal herbs, extracts, and spices to global markets.">
   <meta property="og:url" content="https://rsinternational.com/about.php">
   <meta property="og:image" content="https://rsinternational.com/assets/images/a3.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="R.S. International Botanical Heritage &amp; Sourcing Facility">
+  <meta name="theme-color" content="#1e3827">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="About Us | R.S. International — Pure Botanical &amp; Herb Exporters India">
-  <meta name="twitter:description" content="Learn about R.S. International: sustainable sourcing, certified processing, and global export of pure medicinal herbs.">
+  <meta name="twitter:title" content="About Us | 50+ Years Indian Herbs &amp; Spices Sourcing — R.S. International">
+  <meta name="twitter:description" content="Discover R.S. International: over 50 years of trusted legacy in sourcing and exporting pure Indian medicinal herbs, extracts, and spices to global markets.">
   <meta name="twitter:image" content="https://rsinternational.com/assets/images/a3.png">
+  <meta name="twitter:image:alt" content="R.S. International Botanical Heritage &amp; Sourcing Facility">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -48,7 +67,7 @@
         "@id": "https://rsinternational.com/about.php#webpage",
         "url": "https://rsinternational.com/about.php",
         "name": "About Us | R.S. International",
-        "description": "Learn about R.S. International: over two decades of excellence in sourcing, processing, and exporting pure medicinal herbs, standardized extracts, and spices worldwide."
+        "description": "Learn about R.S. International: more than 50 years of work experience in sourcing, processing, and exporting pure medicinal herbs, botanical extracts, aromatic spices, and agricultural seeds worldwide."
       },
       {
         "@type": "BreadcrumbList",
@@ -67,6 +86,13 @@
             "item": "https://rsinternational.com/about.php"
           }
         ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rsinternational.com/#organization",
+        "name": "R.S. International",
+        "url": "https://rsinternational.com/",
+        "logo": "https://rsinternational.com/assets/images/RSI.png"
       }
     ]
   }
@@ -110,7 +136,7 @@
       color: var(--color-text-body);
       font-family: var(--font-body);
       overflow-x: hidden;
-      line-height: 1.7;
+      line-height: 1.65;
     }
 
     /* Strict Classic Typography */
@@ -128,30 +154,30 @@
     .section-tagline {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       font-family: var(--font-ui);
-      font-size: 12px;
-      letter-spacing: 2.5px;
+      font-size: 11.5px;
+      letter-spacing: 2.2px;
       color: var(--color-accent-gold);
       font-weight: 600;
       text-transform: uppercase;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
 
     .section-tagline::after {
       content: '';
       display: inline-block;
-      width: 28px;
+      width: 24px;
       height: 1.5px;
       background: var(--color-accent-gold);
     }
 
     /* ========================================================= */
-    /* 🌾 2. CLASSIC HERO BANNER                                 */
+    /* 🌾 2. CLASSIC HERO BANNER (REDUCED PADDING & MARGINS)     */
     /* ========================================================= */
     .about-hero {
       position: relative;
-      padding: 85px 8% 70px;
+      padding: 48px 6% 38px;
       background-color: var(--color-bg-sand);
       border-bottom: 1px solid var(--color-border);
       text-align: center;
@@ -169,9 +195,9 @@
       align-items: center;
       gap: 8px;
       font-family: var(--font-ui);
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--color-accent-gold);
-      margin-bottom: 18px;
+      margin-bottom: 10px;
       font-weight: 500;
     }
 
@@ -186,41 +212,41 @@
     }
 
     .about-hero-title {
-      font-size: clamp(36px, 4.5vw, 52px);
-      line-height: 1.15;
+      font-size: clamp(30px, 3.8vw, 44px);
+      line-height: 1.2;
       color: var(--color-primary);
-      margin-bottom: 18px;
+      margin-bottom: 12px;
       font-weight: 700;
     }
 
     .about-hero-desc {
-      font-size: 17px;
+      font-size: 15.5px;
       color: var(--color-text-body);
-      line-height: 1.7;
-      max-width: 680px;
-      margin: 0 auto 30px;
+      line-height: 1.65;
+      max-width: 720px;
+      margin: 0 auto 20px;
     }
 
     .hero-badge-strip {
       display: flex;
       justify-content: center;
-      gap: 14px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
     .hero-badge-item {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       background: #ffffff;
       border: 1px solid var(--color-border-dark);
-      padding: 7px 18px;
+      padding: 6px 14px;
       border-radius: 30px;
       font-family: var(--font-ui);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--color-primary);
-      box-shadow: 0 2px 8px rgba(30, 56, 39, 0.04);
+      box-shadow: 0 2px 6px rgba(30, 56, 39, 0.04);
     }
 
     .hero-badge-item svg {
@@ -228,10 +254,10 @@
     }
 
     /* ========================================================= */
-    /* 🌿 3. OUR STORY SECTION (R.S. INTERNATIONAL)              */
+    /* 🌿 3. OUR STORY SECTION (COMPACT MARGINS)                 */
     /* ========================================================= */
     .story-section {
-      padding: 75px 8%;
+      padding: 48px 6%;
       background-color: var(--color-bg-linen);
       border-bottom: 1px solid var(--color-border);
       position: relative;
@@ -240,20 +266,19 @@
     .story-grid {
       display: grid;
       grid-template-columns: 1fr 1.05fr;
-      gap: 65px;
+      gap: 36px;
       align-items: center;
       max-width: 1200px;
       margin: 0 auto;
     }
 
-    /* Classic Museum Outline Frame */
     .story-media-wrap {
       position: relative;
     }
 
     .story-frame {
       position: relative;
-      padding: 12px;
+      padding: 10px;
       border: 1px solid #d5cbbe;
       background: transparent;
       border-radius: 2px;
@@ -262,16 +287,16 @@
 
     .story-frame img {
       width: 100%;
-      height: 420px;
+      height: 380px;
       object-fit: cover;
       display: block;
       background-color: #e8efe9;
-      box-shadow: 0 8px 24px rgba(30, 56, 39, 0.06);
+      box-shadow: 0 6px 18px rgba(30, 56, 39, 0.06);
       transition: transform 0.35s ease;
     }
 
     .story-frame:hover img {
-      transform: scale(1.015);
+      transform: scale(1.012);
     }
 
     .story-content {
@@ -279,94 +304,103 @@
     }
 
     .story-heading {
-      font-size: clamp(30px, 3.2vw, 40px);
-      line-height: 1.2;
-      margin-bottom: 20px;
+      font-size: clamp(26px, 2.6vw, 34px);
+      line-height: 1.25;
+      margin-bottom: 14px;
       font-weight: 600;
     }
 
     .story-text p {
-      font-size: 15.5px;
+      font-size: 15px;
       color: var(--color-text-body);
-      line-height: 1.75;
-      margin-bottom: 16px;
+      line-height: 1.68;
+      margin-bottom: 10px;
     }
 
     .story-quote-card {
       background-color: #ffffff;
       border-left: 3px solid var(--color-accent-gold);
-      padding: 18px 22px;
-      border-radius: 0 8px 8px 0;
-      margin: 22px 0 26px;
+      padding: 12px 18px;
+      border-radius: 0 6px 6px 0;
+      margin: 14px 0 16px;
       font-style: italic;
       color: var(--color-primary);
-      font-size: 15px;
-      line-height: 1.65;
-      box-shadow: 0 4px 15px rgba(30, 56, 39, 0.04);
+      font-size: 14.5px;
+      line-height: 1.6;
+      box-shadow: 0 3px 12px rgba(30, 56, 39, 0.04);
       border-top: 1px solid var(--color-border);
       border-right: 1px solid var(--color-border);
       border-bottom: 1px solid var(--color-border);
     }
 
-    /* 4-Column Stats Strip */
+    /* 4-Column Heritage Stats Strip */
     .story-stats {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
-      padding-top: 22px;
+      gap: 12px;
+      padding-top: 14px;
       border-top: 1px solid var(--color-border-dark);
     }
 
     .stat-item h3 {
       font-family: var(--font-heading);
-      font-size: 28px;
+      font-size: 24px;
       color: var(--color-accent-gold);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
       font-weight: 700;
     }
 
     .stat-item p {
       font-family: var(--font-ui);
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.6px;
       color: var(--color-text-muted);
       font-weight: 600;
       margin: 0;
     }
 
     /* ========================================================= */
-    /* 🌾 4. OUR 6 CORE BOTANICAL PRODUCT PILLARS (3 PER ROW)    */
+    /* 🌾 4. OUR PRODUCT PORTFOLIO SECTION (COMPACT MARGINS)     */
     /* ========================================================= */
     .spectrum-section {
-      padding: 75px 8%;
+      padding: 48px 6%;
       background-color: #ffffff;
       border-bottom: 1px solid var(--color-border);
       text-align: center;
     }
 
     .section-header-box {
-      max-width: 680px;
-      margin: 0 auto 45px auto;
+      max-width: 1200px;
+      margin: 0 auto 30px auto;
     }
 
     .section-title {
-      font-size: clamp(30px, 3.2vw, 38px);
-      margin-bottom: 12px;
+      font-size: clamp(26px, 2.8vw, 34px);
+      margin-bottom: 10px;
       font-weight: 600;
     }
 
-    .section-subtitle {
-      font-size: 15.5px;
-      color: var(--color-text-muted);
+    .section-subtitle-p1 {
+      font-size: clamp(11px, 1.1vw, 15px);
+      color: var(--color-primary);
+      font-weight: 500;
       line-height: 1.65;
+      margin-bottom: 6px;
+      white-space: nowrap;
     }
 
-    /* 3 Cards per Line on Desktop */
+    .section-subtitle-p2 {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+
     .spectrum-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      grid-auto-rows: 1fr;
+      gap: 18px;
       max-width: 1200px;
       margin: 0 auto;
       text-align: left;
@@ -376,22 +410,22 @@
       background-color: var(--color-bg-linen);
       border: 1px solid var(--color-border);
       border-radius: 8px;
-      padding: 28px 24px;
+      padding: 22px 20px;
       transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
       display: flex;
       flex-direction: column;
     }
 
     .spectrum-card-link {
-      display: block;
+      display: flex;
       color: inherit;
       text-decoration: none;
     }
 
     .spectrum-card:hover {
-      transform: translateY(-4px);
+      transform: translateY(-3px);
       border-color: var(--color-accent-gold);
-      box-shadow: 0 10px 24px rgba(30, 56, 39, 0.06);
+      box-shadow: 0 8px 20px rgba(30, 56, 39, 0.05);
     }
 
     .spectrum-card-link:focus-visible {
@@ -401,8 +435,8 @@
     }
 
     .spectrum-icon-box {
-      width: 44px;
-      height: 44px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       background: #ffffff;
       border: 1px solid var(--color-border-dark);
@@ -410,138 +444,87 @@
       align-items: center;
       justify-content: center;
       color: var(--color-accent-gold);
-      margin-bottom: 18px;
-      font-size: 20px;
+      margin-bottom: 12px;
+      font-size: 18px;
     }
 
     .spectrum-title {
-      font-size: 19px;
-      margin-bottom: 10px;
+      font-size: 18px;
+      margin-bottom: 6px;
       font-weight: 600;
     }
 
     .spectrum-desc {
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--color-text-muted);
-      line-height: 1.6;
-      margin-bottom: 16px;
+      line-height: 1.55;
+      margin-bottom: 12px;
       flex-grow: 1;
     }
 
     .spectrum-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 5px;
     }
 
     .spec-tag {
       background: #ffffff;
       border: 1px solid var(--color-border-dark);
-      padding: 3px 10px;
-      border-radius: 14px;
-      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 11px;
       color: var(--color-primary);
       font-family: var(--font-ui);
       font-weight: 500;
     }
 
     /* ========================================================= */
-    /* 🤝 5. OUR VALUES & ETHICAL EXPORT ADVANTAGE               */
-    /* ========================================================= */
-    .values-section {
-      padding: 75px 8%;
-      background-color: var(--color-bg-sand);
-      border-bottom: 1px solid var(--color-border);
-      text-align: center;
-    }
-
-    .values-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
-      max-width: 1200px;
-      margin: 0 auto;
-      text-align: left;
-    }
-
-    .value-card {
-      background: #ffffff;
-      border: 1px solid var(--color-border);
-      border-radius: 8px;
-      padding: 28px 22px;
-      transition: transform 0.25s ease;
-    }
-
-    .value-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--color-accent-gold);
-    }
-
-    .value-num {
-      font-family: var(--font-heading);
-      font-size: 20px;
-      color: var(--color-accent-gold);
-      margin-bottom: 12px;
-      font-weight: 700;
-    }
-
-    .value-title {
-      font-size: 17.5px;
-      margin-bottom: 10px;
-      font-weight: 600;
-    }
-
-    .value-desc {
-      font-size: 13.5px;
-      color: var(--color-text-muted);
-      line-height: 1.65;
-    }
-
-    /* ========================================================= */
-    /* 🔬 6. QUALITY ASSURANCE & CERTIFICATIONS                  */
+    /* 🔬 5. QUALITY AND RELIABILITY SECTION (COMPACT MARGINS)   */
     /* ========================================================= */
     .quality-section {
-      padding: 75px 8%;
+      padding: 48px 6%;
       background-color: var(--color-bg-linen);
       border-bottom: 1px solid var(--color-border);
     }
 
     .quality-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 50px;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
       max-width: 1200px;
       margin: 0 auto;
       align-items: center;
     }
 
     .quality-left h3 {
-      font-size: 32px;
-      margin-bottom: 16px;
+      font-size: clamp(26px, 2.6vw, 32px);
+      margin-bottom: 12px;
       line-height: 1.25;
     }
 
-    .quality-left p {
+    .quality-left-desc {
       font-size: 15px;
       color: var(--color-text-body);
-      line-height: 1.7;
-      margin-bottom: 24px;
+      line-height: 1.68;
+      margin-bottom: 10px;
     }
 
     .quality-check-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 9px;
+      margin-top: 14px;
     }
 
     .quality-check-item {
       display: flex;
       align-items: flex-start;
-      gap: 12px;
-      font-size: 14.5px;
+      gap: 10px;
+      font-size: 14px;
       color: var(--color-primary);
-      line-height: 1.5;
+      line-height: 1.45;
     }
 
     .quality-check-item svg {
@@ -554,35 +537,35 @@
       background: #ffffff;
       border: 1px solid var(--color-border);
       border-radius: 8px;
-      padding: 36px 30px;
+      padding: 26px 22px;
       text-align: center;
-      box-shadow: 0 4px 18px rgba(30, 56, 39, 0.04);
+      box-shadow: 0 4px 14px rgba(30, 56, 39, 0.04);
     }
 
     .certs-title {
       font-family: var(--font-heading);
-      font-size: 21px;
+      font-size: 19px;
       color: var(--color-primary);
-      margin-bottom: 8px;
+      margin-bottom: 4px;
     }
 
     .certs-sub {
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--color-text-muted);
-      margin-bottom: 24px;
+      margin-bottom: 16px;
     }
 
     .certs-badges {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
+      gap: 10px;
     }
 
     .cert-item {
       border: 1px solid var(--color-border-dark);
       background: var(--color-bg-linen);
       border-radius: 6px;
-      padding: 14px 10px;
+      padding: 10px 8px;
       text-align: center;
     }
 
@@ -590,12 +573,12 @@
       display: block;
       color: var(--color-primary);
       font-family: var(--font-ui);
-      font-size: 13.5px;
-      margin-bottom: 3px;
+      font-size: 13px;
+      margin-bottom: 2px;
     }
 
     .cert-item span {
-      font-size: 11px;
+      font-size: 10.5px;
       color: var(--color-accent-gold);
       text-transform: uppercase;
       letter-spacing: 0.5px;
@@ -603,10 +586,77 @@
     }
 
     /* ========================================================= */
-    /* 📣 7. CLEAN BOTANICAL CTA                                 */
+    /* 🌐 6. OUR GLOBAL OUTLOOK SECTION (COMPACT MARGINS)        */
+    /* ========================================================= */
+    .outlook-section {
+      padding: 48px 6%;
+      background-color: var(--color-bg-sand);
+      border-bottom: 1px solid var(--color-border);
+      text-align: center;
+    }
+
+    .outlook-inner {
+      max-width: 1050px;
+      margin: 0 auto;
+    }
+
+    .outlook-desc-wrap {
+      max-width: 820px;
+      margin: 0 auto 24px;
+    }
+
+    .outlook-p {
+      font-size: 15px;
+      color: var(--color-text-body);
+      line-height: 1.68;
+      margin-bottom: 8px;
+    }
+
+    .outlook-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      text-align: left;
+    }
+
+    .outlook-card {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: 20px 18px;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .outlook-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--color-accent-gold);
+      box-shadow: 0 6px 16px rgba(30, 56, 39, 0.05);
+    }
+
+    .outlook-card-icon {
+      font-size: 22px;
+      margin-bottom: 8px;
+      color: var(--color-accent-gold);
+    }
+
+    .outlook-card-title {
+      font-size: 16.5px;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-bottom: 4px;
+    }
+
+    .outlook-card-desc {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      line-height: 1.55;
+    }
+
+    /* ========================================================= */
+    /* 📣 7. CLEAN BOTANICAL CTA (COMPACT MARGINS)               */
     /* ========================================================= */
     .about-cta {
-      padding: 65px 8%;
+      padding: 40px 6%;
       background-color: #ffffff;
       text-align: center;
     }
@@ -616,26 +666,26 @@
       margin: 0 auto;
       background-color: var(--color-bg-sand);
       border: 1px solid var(--color-border-dark);
-      border-radius: 12px;
-      padding: 45px 40px;
+      border-radius: 10px;
+      padding: 30px 24px;
     }
 
     .about-cta-box h3 {
-      font-size: 28px;
-      margin-bottom: 12px;
+      font-size: 25px;
+      margin-bottom: 8px;
     }
 
     .about-cta-box p {
-      font-size: 15px;
+      font-size: 14.5px;
       color: var(--color-text-body);
       max-width: 580px;
-      margin: 0 auto 24px;
-      line-height: 1.65;
+      margin: 0 auto 16px;
+      line-height: 1.6;
     }
 
     .cta-btn-group {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
       justify-content: center;
     }
@@ -644,10 +694,10 @@
       background-color: var(--color-accent-ochre);
       color: #ffffff;
       text-decoration: none;
-      padding: 11px 28px;
+      padding: 10px 24px;
       border-radius: 6px;
       font-family: var(--font-ui);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       transition: all 0.25s ease;
       display: inline-flex;
@@ -666,10 +716,10 @@
       color: var(--color-primary);
       border: 1.5px solid var(--color-primary);
       text-decoration: none;
-      padding: 11px 26px;
+      padding: 10px 22px;
       border-radius: 6px;
       font-family: var(--font-ui);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       transition: all 0.25s ease;
     }
@@ -685,9 +735,9 @@
     /* ========================================================= */
     .floating-widgets-container {
       position: fixed;
-      bottom: 28px;
-      left: 28px;
-      right: 28px;
+      bottom: 24px;
+      left: 24px;
+      right: 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -696,13 +746,13 @@
     }
 
     .float-bubble {
-      width: 48px;
-      height: 48px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 16px rgba(30, 56, 39, 0.2);
+      box-shadow: 0 4px 14px rgba(30, 56, 39, 0.2);
       cursor: pointer;
       pointer-events: auto;
       transition: all 0.25s ease;
@@ -710,7 +760,7 @@
     }
 
     .float-bubble:hover {
-      transform: scale(1.08) translateY(-3px);
+      transform: scale(1.06) translateY(-2px);
     }
 
     .whatsapp-bubble {
@@ -724,7 +774,7 @@
       border: 1.5px solid #ded5c5;
       opacity: 0;
       visibility: hidden;
-      transform: translateY(15px);
+      transform: translateY(12px);
       transition: all 0.3s ease;
     }
 
@@ -741,34 +791,37 @@
       .story-grid,
       .quality-grid {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 28px;
       }
-      .values-grid {
-        grid-template-columns: repeat(2, 1fr);
+      .outlook-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
       }
     }
 
     @media (max-width: 768px) {
       .about-hero {
-        padding: 55px 6% 45px;
+        padding: 36px 5% 28px;
       }
       .story-section,
       .spectrum-section,
-      .values-section,
-      .quality-section {
-        padding: 50px 6%;
+      .quality-section,
+      .outlook-section {
+        padding: 32px 5%;
       }
       .story-stats {
         grid-template-columns: repeat(2, 1fr);
-        gap: 16px;
+        gap: 12px;
       }
-      .spectrum-grid,
-      .values-grid {
+      .spectrum-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
+        gap: 14px;
+      }
+      .section-subtitle-p1 {
+        white-space: normal;
       }
       .about-cta-box {
-        padding: 32px 20px;
+        padding: 22px 16px;
       }
       .certs-badges {
         grid-template-columns: 1fr;
@@ -789,24 +842,23 @@
   <header class="about-hero">
     <div class="about-hero-inner">
       <div class="breadcrumb-nav">
-        <a href="index.php">Home</a>
-        <span>/</span>
-        <span>About RS International</span>
+       
       </div>
 
-      <div class="section-tagline">Trusted Supplier • Pure &amp; Natural Quality</div>
+      <div class="section-tagline">50+ Years Experience • Botanical Supplier &amp; Exporter</div>
       
       <h1 class="about-hero-title">
-       Rooted in Nature, Committed to Pure Quality
+        Rooted in Nature, Committed to Pure Quality
       </h1>
 
       <p class="about-hero-desc">
-      Welcome to RS International. A trusted exporter and supplier of authentic medicinal herbs, natural extracts, quality spices, dry fruits, and edible/vegetable seeds, bringing India's finest natural products to customers across India and worldwide.
+        Welcome to <strong>R.S. International</strong>. An India-based Supplier and Exporter with more than 50years of work experience in Authentic <b>MEDICINAL HERBS, HERBAL EXTRACTS, SPICES, DRY FRUITS, VEGETABLE SEEDS </b>and <b>NATURAL RESINS</b> for clients across India and worldwide.
       </p>
+
       <div class="hero-badge-strip">
         <div class="hero-badge-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-          <span>100% Pure &amp; Natural</span>
+          <span>50+ Years Work Experience</span>
         </div>
         <div class="hero-badge-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
@@ -821,7 +873,7 @@
   </header>
 
   <!-- ========================================================= -->
-  <!-- 📜 3. OUR STORY SECTION (R.S. INTERNATIONAL)              -->
+  <!-- 📜 3. OUR STORY SECTION (50+ YEARS WORK EXPERIENCE)       -->
   <!-- ========================================================= -->
   <section class="story-section" id="story">
     <div class="story-grid">
@@ -840,35 +892,42 @@
 
       <!-- Right: Authentic R.S. International Story -->
       <div class="story-content">
-        <div class="section-tagline">Our Heritage</div>
-        <h2 class="story-heading">Bringing Pure Natural Goods Across Borders and Home</h2>
+        <div class="section-tagline">Our Heritage &amp; Experience</div>
+        <h2 class="story-heading">Over 50 Years of Excellence in Indian Botanicals</h2>
 
         <div class="story-text">
           <p>
-            Established with a vision for purity and excellence, RS International has grown to become a respected name in supplying authentic medicinal herbs, rich herbal extracts, raw whole spices, dry-fruits and nutrient-dense vegetable seeds to clients worldwide and across India.
+            <strong>R.S. International</strong> is an India-based Supplier and Exporter from more than 50Years work experience on 
+            <b>MEDICINAL HERBS, HERBAL EXTRACTS, SPICES, DRY FRUITS, VEGETABLE SEEDS</b> and <b>NATURAL RESINS</b>. We connect the diversity of India's natural resources with the sourcing requirements of businesses across domestic and international markets.
           </p>
           <p>
-            We recognize that modern wellness demands integrity. That is why our supply chain is anchored in ethical relationships with trusted farmers, dedicated cultivators, and reliable sources. We ensure that every product is harvested properly at peak quality and handled with complete care for all our international and domestic customers.
+            Our approach combines product knowledge, sourcing expertise and a commitment to building dependable business relationships. We aim to serve as a reliable partner for Importers, distributors, wholesalers and manufacturers seeking natural ingredients from India.
           </p>
         </div>
 
         <div class="story-quote-card">
-          "At RS International, our pledge is simple: pure quality, reliable supply, and honoring the timeless wisdom of traditional natural healing."
+          "At <strong>R.S. International</strong>, Our Pledge Is Simple: Pure Quality, Reliable Supply, And Honoring The Timeless Wisdom OF Traditional Natural Healing."
         </div>
+
+        <!-- 4-Column Heritage Stats Strip -->
+       
       </div>
 
     </div>
   </section>
 
   <!-- ========================================================= -->
-  <!-- 🌾 4. OUR 6 CORE PRODUCT CATEGORIES (3 PER LINE)          -->
+  <!-- 🌾 4. OUR PRODUCT PORTFOLIO SECTION                       -->
   <!-- ========================================================= -->
   <section class="spectrum-section" id="spectrum">
     <div class="section-header-box">
-      <div class="section-tagline">Our Expertise</div>
-      <h2 class="section-title">Pure Variety of Natural Products</h2>
-      <p class="section-subtitle">
-      We specialize in 6 categories of natural products, carefully processed under clean and hygienic conditions to preserve their original aroma and natural goodness.
+      <div class="section-tagline">Our Product Portfolio</div>
+      <h2 class="section-title">Our Herbal Collection</h2>
+      <p class="section-subtitle-p1">
+      We offer a wide range of Medicinal Herbs, Herbal Extracts, Spices, Dry Fruits, Vegetable Seeds and Natural Resins.
+      </p>
+      <p class="section-subtitle-p2">
+        We recognise that every market and application has distinct requirements. accordingly, we focus on understanding customer specifications and coordinating appropriate sourcing, product handling, processing and packaging to support individual business needs.
       </p>
     </div>
 
@@ -878,9 +937,9 @@
       <a class="spectrum-card-link" href="medicinal-herbs.php" aria-label="Explore Medicinal Herbs">
       <div class="spectrum-card">
         <div class="spectrum-icon-box">🌿</div>
-        <h3 class="spectrum-title">Medicinal Herbs</h3>
+        <h3 class="spectrum-title">MEDICINAL HERBS</h3>
         <p class="spectrum-desc">
-          Whole roots, dried leaves, bark, and rhizomes dried below 38°C to keep bioactive enzymes fully intact.
+         A Wide Range of Herbs, Roots and Leaves used in traditional Ayurveda and Herbal Products.
         </p>
         <div class="spectrum-tags">
           <span class="spec-tag">Ashwagandha</span>
@@ -896,12 +955,12 @@
       <a class="spectrum-card-link" href="herbal-extracts.php" aria-label="Explore Herbal Extracts">
       <div class="spectrum-card">
         <div class="spectrum-icon-box">🧪</div>
-        <h3 class="spectrum-title">Herbal Extracts</h3>
+        <h3 class="spectrum-title">HERBAL EXTRACTS</h3>
         <p class="spectrum-desc">
-          Standardized plant extracts with guaranteed marker compounds for nutraceutical and cosmetic formulations.
+         Plant-Based Extracts from different Herbs, widely used in Herbal products, health supplements and skincare.
         </p>
         <div class="spectrum-tags">
-          <span class="spec-tag">Curcumin 95%</span>
+          <span class="spec-tag">Curcumin</span>
           <span class="spec-tag">Boswellia</span>
           <span class="spec-tag">Gymnema</span>
           <span class="spec-tag">Moringa Powder</span>
@@ -909,14 +968,13 @@
       </div>
       </a>
 
-      <!-- Card 3: Whole Spices (Added) -->
+      <!-- Card 3: Whole Spices -->
       <a class="spectrum-card-link" href="spices.php" aria-label="Explore Whole Spices">
       <div class="spectrum-card">
         <div class="spectrum-icon-box">🌶️</div>
-        <h3 class="spectrum-title">Whole Spices</h3>
+        <h3 class="spectrum-title">WHOLE SPICES</h3>
         <p class="spectrum-desc">
-          Pure, aromatic whole and ground spices carefully sourced from origin to ensure rich essential oils and pungent flavor.
-        </p>
+         A Variety of spices known for their rich aroma, natural taste and everyday use in Indian cooking.</p>
         <div class="spectrum-tags">
           <span class="spec-tag">Turmeric</span>
           <span class="spec-tag">Black Pepper</span>
@@ -927,13 +985,13 @@
       </div>
       </a>
 
-      <!-- Card 4: Premium Dry Fruits (Added) -->
+      <!-- Card 4: Premium Dry Fruits -->
       <a class="spectrum-card-link" href="dry-fruits.php" aria-label="Explore Premium Dry Fruits">
       <div class="spectrum-card">
         <div class="spectrum-icon-box">🥜</div>
-        <h3 class="spectrum-title">Premium Dry Fruits</h3>
+        <h3 class="spectrum-title">DRY FRUITS & NUTS</h3>
         <p class="spectrum-desc">
-          High-grade, nutrient-dense dry fruits and nuts sorted and packed to preserve natural crunch, sweetness, and nutrition.
+          Varieties of Nuts and Dry Fruits enjoyed as snacks and used in sweets, desserts and many food products.
         </p>
         <div class="spectrum-tags">
           <span class="spec-tag">Almonds (Badam)</span>
@@ -949,9 +1007,9 @@
       <a class="spectrum-card-link" href="vegetable-seeds.php" aria-label="Explore Vegetable Seeds">
       <div class="spectrum-card">
         <div class="spectrum-icon-box">🫘</div>
-        <h3 class="spectrum-title">Vegetable Seeds</h3>
+        <h3 class="spectrum-title">VEGETABLE SEEDS</h3>
         <p class="spectrum-desc">
-          Nutrient-dense and wholesome edible seeds carefully cleaned and sorted for maximum freshness and quality.
+         Different Edible Seeds commonly used in daily diets, snacks and a variety of food products.
         </p>
         <div class="spectrum-tags">
           <span class="spec-tag">Pumpkin Seeds</span>
@@ -963,18 +1021,18 @@
       </a>
 
       <!-- Card 6: Natural Gums & Resins -->
-      <a class="spectrum-card-link" href="essential-oils.php" aria-label="Explore Gums and Resins">
+      <a class="spectrum-card-link" href="gums.php" aria-label="Explore Gums and Resins">
       <div class="spectrum-card">
         <div class="spectrum-icon-box">🍯</div>
-        <h3 class="spectrum-title">Gums &amp; Resins</h3>
+        <h3 class="spectrum-title">GUMS &amp; RESINS</h3>
         <p class="spectrum-desc">
-          Pure and natural herbal gums sourced directly for traditional, medicinal, and industrial applications.
+        Natural Gums and Resins used in traditional preparations and various commercial products.
         </p>
         <div class="spectrum-tags">
           <span class="spec-tag">Guggul Gum</span>
           <span class="spec-tag">Acacia Resin</span>
           <span class="spec-tag">Natural Loban</span>
-          <span class="spec-tag">Natural Gum</span>
+          <span class="spec-tag">Gond Katira</span>
         </div>
       </div>
       </a>
@@ -983,31 +1041,38 @@
   </section>
 
   <!-- ========================================================= -->
-  <!-- 🔬 6. QUALITY ASSURANCE & CERTIFICATIONS                  -->
+  <!-- 🔬 5. QUALITY AND RELIABILITY SECTION                     -->
   <!-- ========================================================= -->
   <section class="quality-section" id="quality">
     <div class="quality-grid">
       
       <!-- Left: Standards Description -->
       <div class="quality-left">
-        <div class="section-tagline">Quality Assurance</div>
-        <h3 class="serif-heading">Quality You Can Always Trust</h3>
-        <p>
-          From direct sourcing to final delivery, we maintain the best quality for all our domestic and international customers.
+        <div class="section-tagline">Quality &amp; Standards</div>
+        <h3 class="serif-heading">Quality and Reliability</h3>
+        <p class="quality-left-desc">
+         We offer a wide range of <b>MEDICINAL HERBS, HERBAL EXTRACTS, SPICES, VEGETABLE SEEDS,
+          DRY FRUITS & NUTS </b>and <b>NATURAL RESINS</b> to meet our customers’ needs. Our focus 
+          is on Product Quality, 
+         consistency and offering suitable options for different requirements.
+        </p>
+        <p class="quality-left-desc">
+          Our aim is to provide quality products, maintain consistency and ensure a reliable experience for every customer.
         </p>
 
         <ul class="quality-check-list">
+          
           <li class="quality-check-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span>Pure and clean quality checked carefully before every dispatch.</span>
+            <span>Quality You Can Trust: A focus on product quality and consistency.</span>
           </li>
           <li class="quality-check-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span>100% natural goods, completely free from any artificial treatments.</span>
+            <span>Product Variety: A selection of Herbs, Spices, Seeds, Dry Fruits and Other Natural Products.</span>
           </li>
-          <li class="quality-check-item">
+           <li class="quality-check-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span>Flexible packaging and sizing options available for bulk and retail.</span>
+            <span>Bulk Availability: Products Available in Larger Quantities to Meet Customer Requirements.</span>
           </li>
         </ul>
       </div>
@@ -1040,14 +1105,59 @@
   </section>
 
   <!-- ========================================================= -->
+  <!-- 🌐 6. OUR GLOBAL OUTLOOK SECTION                          -->
+  <!-- ========================================================= -->
+  <section class="outlook-section" id="global-outlook">
+    <div class="outlook-inner">
+      <div class="section-tagline">International Reach &amp; Vision</div>
+      <h2 class="section-title">Our Global Outlook</h2>
+      
+      <div class="outlook-desc-wrap">
+        <p class="outlook-p">
+          With a focus on long-term partnerships and responsible business growth, <b>R.S. International</b> seeks to strengthen connections between India's botanical and agricultural sectors and the wider global marketplace.
+        </p>
+        <p class="outlook-p">
+          Our ambition is to make sourcing Natural Ingredients from India a more dependable and straight forward experience for our customers, supported by responsive service, practical solutions and enduring business relationships.
+        </p>
+      </div>
+
+      <div class="outlook-cards-grid">
+        <div class="outlook-card">
+          <div class="outlook-card-icon">🌏</div>
+          <h3 class="outlook-card-title">Global Reach</h3>
+          <p class="outlook-card-desc">
+           Connecting Indian Natural Products With International Markets.
+          </p>
+        </div>
+
+        <div class="outlook-card">
+          <div class="outlook-card-icon">🤝</div>
+          <h3 class="outlook-card-title">Dependable Sourcing</h3>
+          <p class="outlook-card-desc">
+            Providing clear communication, dependable support, and product options to meet customer requirements.
+          </p>
+        </div>
+
+        <div class="outlook-card">
+          <div class="outlook-card-icon">🌱</div>
+          <h3 class="outlook-card-title">Enduring Partnerships</h3>
+          <p class="outlook-card-desc">
+           Building long-term Relationships based on Trust, Honesty, and Mutual growth.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
   <!-- 📣 7. CALL TO ACTION                                      -->
   <!-- ========================================================= -->
   <section class="about-cta">
     <div class="about-cta-box">
       <div class="section-tagline">Get In Touch</div>
-      <h3 class="serif-heading">Partner with R.S. International</h3>
+      <h3 class="serif-heading">Partner with <strong>R.S. International</strong></h3>
       <p>
-        Whether you are seeking bulk medicinal herbs, custom extracts, or sample verification for your brand, our global export team is ready to serve you.
+        Whether you need product details or information about our range, we’re here to help you find the right products for your requirements and future business needs.
       </p>
       <div class="cta-btn-group">
         <a href="contact.php" class="btn-gold">Contact Export Desk &rarr;</a>

@@ -1,4 +1,10 @@
 <?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
  * ==========================================================================
  * R.S. International - Master Contact & Global Trade Desk (contact.php)
@@ -15,31 +21,44 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Global Trade Desk | Bulk Herb &amp; Spice Inquiries — R.S. International</title>
-    <meta name="description" content="Connect with R.S. International's botanical export specialists for bulk quotes, custom specifications, COA requests, and international freight logistics.">
-    <meta name="keywords" content="contact RS International, bulk herbs inquiry, botanical exporters trade desk, wholesale spice quotes, raw herbs export supplier India">
+    <title>Contact Global Trade Desk &amp; Bulk Herb Inquiries | R.S. International</title>
+    <meta name="description" content="Contact R.S. International's botanical export desk in Khari Baoli, Delhi for bulk quotes, custom specifications, COA requests &amp; worldwide freight logistics.">
+    <meta name="keywords" content="contact R.S. International, bulk herbs inquiry, botanical exporters trade desk, wholesale spice quotes Delhi, herbs export supplier India">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="R.S. International">
     <link rel="canonical" href="https://rsinternational.com/contact.php">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-    <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+    <!-- Geo Tags for Local & International SEO -->
+    <meta name="geo.region" content="IN-DL">
+    <meta name="geo.placename" content="Delhi">
+    <meta name="geo.position" content="28.658472;77.222361">
+    <meta name="ICBM" content="28.658472, 77.222361">
+
+    <!-- Favicon (High-Res & Cache-Busted for Localhost) -->
+    <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= time(); ?>">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="R.S. International">
-    <meta property="og:title" content="Contact Global Trade Desk | Bulk Herb &amp; Spice Inquiries — R.S. International">
-    <meta property="og:description" content="Connect with R.S. International's botanical export specialists for bulk quotes, custom specifications, COA requests, and international freight logistics.">
+    <meta property="og:title" content="Contact Global Trade Desk &amp; Bulk Herb Inquiries | R.S. International">
+    <meta property="og:description" content="Contact R.S. International's botanical export desk in Khari Baoli, Delhi for bulk quotes, custom specifications, COA requests &amp; worldwide freight logistics.">
     <meta property="og:url" content="https://rsinternational.com/contact.php">
-    <meta property="og:image" content="assets/images/logo1.jpeg">
+    <meta property="og:image" content="https://rsinternational.com/assets/images/hero.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="R.S. International Global Trade Desk">
+    <meta name="theme-color" content="#1e3827">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Contact Global Trade Desk | Bulk Herb &amp; Spice Inquiries — R.S. International">
+    <meta name="twitter:title" content="Contact Global Trade Desk &amp; Bulk Herb Inquiries | R.S. International">
     <meta name="twitter:description" content="Connect with R.S. International's botanical export specialists for bulk quotes, COA requests, and global logistics.">
-    <meta name="twitter:image" content="assets/images/logo1.jpeg">
+    <meta name="twitter:image" content="https://rsinternational.com/assets/images/hero.png">
+    <meta name="twitter:image:alt" content="R.S. International Global Trade Desk">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -76,7 +95,7 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
           "@id": "https://rsinternational.com/#organization",
           "name": "R.S. International",
           "url": "https://rsinternational.com/",
-          "logo": "https://rsinternational.com/assets/images/logo1.jpeg",
+          "logo": "https://rsinternational.com/assets/images/logo.png",
           "email": "rsinternational2011@gmail.com",
           "telephone": "+91-9810977161",
           "address": {
@@ -805,13 +824,13 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
         }
 
         .facility-details-card h3 {
-            font-size: 25px;
+            font-size: 27px;
             margin-bottom: 12px;
             line-height: 1.25;
         }
 
         .facility-details-card p.desc {
-            font-size: 14.5px;
+            font-size: 16.5px;
             color: var(--color-text-muted);
             margin-bottom: 20px;
             line-height: 1.55;
@@ -828,7 +847,7 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
             display: flex;
             align-items: flex-start;
             gap: 12px;
-            font-size: 14px;
+            font-size: 16.5px;
         }
 
         .facility-meta-item .icon {
@@ -1099,20 +1118,16 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
     <!-- ========================================================= -->
     <header class="contact-hero">
         <div class="container">
-            <nav class="hero-breadcrumb" aria-label="Breadcrumb">
-                <a href="index.php">Home</a>
-                <span>/</span>
-                <span aria-current="page">Contact Us</span>
-            </nav>
+           
 
             <span class="eyebrow-badge">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-                Global Botanical Sourcing &amp; Bulk Export Desk
+                BUSINESS ENQUIRIES  &amp;  SUPPORT
             </span>
 
-            <h1>Connect With Our Botanical &amp; Export Specialists</h1>
+            <h1>Connect With Our Team </h1>
             <p class="hero-subtitle">
-                Direct farm-gate aggregation, ISO &amp; GMP certified processing, and seamless global logistics across 45+ international destinations. Partner with RS International for pure, unadulterated botanical ingredients.
+               We provide a range of <b>Herbal Products and Natural Ingredients</b> for Bulk Buyers in India and International Markets. Contact <strong>R.S. International</strong> for Product Details, Availability, and Export Inquiries
             </p>
 
             <!-- 4 Metric Cards -->
@@ -1124,8 +1139,8 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                     </div>
                     <div>
                         <div class="metric-label">Direct Trade Lines</div>
-                        <div class="metric-value">+91 98109 77161</div>
-                        <div class="metric-note">Tel: 011-41023511 (WhatsApp Active)</div>
+                        <div  style="font-size: 18px;"><b>+91 98109 77161</b></div>
+                        <div class="metric-note">(WhatsApp)</div>
                     </div>
                 </a>
 
@@ -1136,8 +1151,8 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                     </div>
                     <div>
                         <div class="metric-label">Official Trade Desk</div>
-                        <div class="metric-value" style="font-size: 15px;">rsinternational2011@gmail.com</div>
-                        <div class="metric-note">Prompt response for quotes &amp; orders</div>
+                        <div  style="font-size: 18px;"><b>rsinternational2011@gmail.com</b></div>
+                        <div class="metric-note"> For Bulk quotes &amp; Bulk orders</div>
                     </div>
                 </a>
 
@@ -1147,9 +1162,9 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                     </div>
                     <div>
-                        <div class="metric-label">Registered Office</div>
-                        <div class="metric-value">Gandhi Gali, Delhi</div>
-                        <div class="metric-note">1071-72, Fatehpuri, Delhi - 110006</div>
+                        <div class="metric-label"> Correspondence Office</div>
+                        <div  style="font-size: 18px;"><b> Delhi 110006 (INDIA)</b></div>
+                        <div class="metric-note">1071-72, II floor Gandhi Gali,  Fatehpuri, Delhi - 110006 , India</div>
                     </div>
                 </a>
 
@@ -1159,9 +1174,9 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
                     </div>
                     <div>
-                        <div class="metric-label">Global Export Hub</div>
-                        <div class="metric-value">Pan-India &amp; Exports</div>
-                        <div class="metric-note">IGI Airport DEL, Nhava Sheva &amp; Mundra</div>
+                        <div class="metric-label"> Domestic and Global Hub</div>
+                        <div  style="font-size: 18px;"><b>Pan-India &amp; Exports</b></div>
+                        <div class="metric-note">Delhi Airport  &amp; Major Seaports</div>
                     </div>
                 </a>
             </div>
@@ -1177,52 +1192,84 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
 
                 <!-- LEFT COLUMN: CORPORATE CONTACT CREDENTIALS -->
                 <div class="contact-info-panel">
-                    
+
                     <div class="info-card">
-                        <h3>Why Global Importers Choose RS International</h3>
+                        <h3>Why Choose <strong>R.S. International</strong></h3>
+
                         <p class="intro">
-                            From wholesale buyers in India to overseas nutraceutical and herbal distributors, we provide certified botanical purity with reliable supply-chain transparency.
+                            <strong>R.S. International</strong> deals in a range of <b>Medicinal Herbs,
+                            Spices, Edible Seeds, Herbal Extracts, Dry Fruits and Natural Resins</b>
+                            for customers in India and International markets.
+                            contact us for product details, availability, and pricing.
                         </p>
 
-                        <!-- Direct Specialized Department Contacts -->
+                        <!-- Product Department Contacts -->
                         <div class="department-list">
+
                             <div class="department-item">
                                 <div class="dept-icon">🌿</div>
+
                                 <div class="dept-content">
-                                    <h4>Medicinal Herbs &amp; Botanicals Desk</h4>
-                                    <a href="mailto:rsinternational2011@gmail.com">rsinternational2011@gmail.com</a>
-                                    <span class="sub">Roots, leaves, barks, cut-sift &amp; pulverized powders</span>
+                                    <h4>Medicinal Herbs &amp; Roots</h4>
+                                    <a href="mailto:rsinternational2011@gmail.com">
+                                        rsinternational2011@gmail.com
+                                    </a>
+                                    <span class="sub">
+                                        Medicinal Herbs, Roots, Leaves, and Barks
+                                    </span>
                                 </div>
                             </div>
 
                             <div class="department-item">
                                 <div class="dept-icon">🌶️</div>
+
                                 <div class="dept-content">
-                                    <h4>Whole Spices &amp; Culinary Seeds Desk</h4>
-                                    <a href="mailto:rsinternational2011@gmail.com">rsinternational2011@gmail.com</a>
-                                    <span class="sub">Machine-cleaned, pure whole &amp; ground spices</span>
+                                    <h4>Spices &amp; Edible Seeds</h4>
+                                    <a href="mailto:rsinternational2011@gmail.com">
+                                        rsinternational2011@gmail.com
+                                    </a>
+                                    <span class="sub">
+                                        A range of Whole Spices and Edible Seeds
+                                    </span>
                                 </div>
                             </div>
 
                             <div class="department-item">
                                 <div class="dept-icon">🧪</div>
+
                                 <div class="dept-content">
-                                    <h4>Standardized Extracts &amp; Phyto-Actives</h4>
-                                    <a href="mailto:rsinternational2011@gmail.com">rsinternational2011@gmail.com</a>
-                                    <span class="sub">HPLC/UV assayed pure herbal extracts &amp; resins</span>
+                                    <h4>Herbal Extracts &amp; Natural Resins</h4>
+                                    <a href="mailto:rsinternational2011@gmail.com">
+                                        rsinternational2011@gmail.com
+                                    </a>
+                                    <span class="sub">
+                                        Herbal Extracts, Natural Gums, and Resins
+                                    </span>
                                 </div>
                             </div>
+
+                            <div class="department-item">
+                                <div class="dept-icon">🥜</div>
+
+                                <div class="dept-content">
+                                    <h4>Dry Fruits &amp; Nuts</h4>
+                                    <a href="mailto:rsinternational2011@gmail.com">
+                                        rsinternational2011@gmail.com
+                                    </a>
+                                    <span class="sub">
+                                        Premium Dry Fruits, Nuts.
+                                    </span>
+                                </div>
+                            </div>
+        
                         </div>
                     </div>
 
-                    <!-- Regulatory Compliance Badge Box -->
-                   
-
                     <!-- Urgent Procurement Hotline -->
                     <div class="urgent-desk-box">
-                        <h4>Urgent Trade or Custom Milling Request?</h4>
+                        <h4>Want to place a bulk order?</h4>
                         <p>
-                            Connect directly with our desk for expedited lab sample dispatches and wholesale inquiries via WhatsApp.
+                            Click here to chat with our team on WhatsApp for support.
                         </p>
                         <a href="https://wa.me/919810977161?text=Hello%20R.S.%20International,%20I%20have%20an%20urgent%20botanical%20procurement%20requirement." target="_blank" class="urgent-desk-btn">
                             WhatsApp Trade Desk (+91 98109 77161) →
@@ -1235,8 +1282,8 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                 <div class="inquiry-form-card" id="inquiry-form">
                     <div class="form-header">
                         <span class="eyebrow-badge">REQUEST FOR PROPOSAL</span>
-                        <h2>Request a Bulk Export Quotation</h2>
-                        <p>Fill out the parameters below. Our international export team will provide complete analytical specs and CIF/FOB pricing within 24 hours.</p>
+                        <h2>Request a Bulk Buyer </h2>
+                        <p>Fill in your details, select your Products and Quantity, and our team will reply with the price within 24 hours.</p>
                     </div>
 
                     <div id="formAlert" class="form-alert"></div>
@@ -1245,7 +1292,7 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                         <div class="form-grid-2">
                             <div class="form-group">
                                 <label class="form-label" for="contactName">Buyer Representative Name <span class="req">*</span></label>
-                                <input type="text" id="contactName" name="name" class="form-control" placeholder="e.g. Rajesh Sharma" required>
+                                <input type="text" id="contactName" name="name" class="form-control" placeholder="e.g. name" required>
                             </div>
                             <div class="form-group">
                                 <label class="form-label" for="contactEmail">Official Business Email <span class="req">*</span></label>
@@ -1256,7 +1303,7 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                         <div class="form-grid-2">
                             <div class="form-group">
                                 <label class="form-label" for="contactPhone">Phone / WhatsApp (with country code) <span class="req">*</span></label>
-                                <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+91 98109 77161" required>
+                                <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+91 xxxxx xxxxx" required>
                             </div>
                             <div class="form-group">
                                 <label class="form-label" for="contactCompany">Company Name &amp; Destination Country <span class="req">*</span></label>
@@ -1269,12 +1316,12 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                                 <label class="form-label" for="productCategory">Botanical Category <span class="req">*</span></label>
                                 <select id="productCategory" name="category" class="form-control" required>
                                     <option value="" disabled selected>Select Primary Category</option>
-                                    <option value="Medicinal Herbs">Medicinal Herbs (Ashwagandha, Tulsi, Shatavari)</option>
-                                    <option value="Pure Spices">Pure Whole &amp; Ground Spices</option>
-                                    <option value="Standardized Herbal Extracts">Standardized Herbal Extracts (HPLC Assays)</option>
-                                    <option value="Herbal Gums & Resins">Herbal Gums &amp; Natural Resins (Guggul, Boswellia)</option>
-                                    <option value="Vegetable Seeds">Organic Vegetable Seeds</option>
-                                    <option value="Dry Fruits & Nuts">Premium Dry Fruits &amp; Nuts</option>
+                                    <option value="Medicinal Herbs">MEDICINAL HERBS</option>
+                                    <option value="Pure Spices">PURE  &amp;  SPICES</option>
+                                    <option value="Standardized Herbal Extracts"> HERBAL EXTRACTS </option>
+                                    <option value="Herbal Gums & Resins"> GUMS &amp; NATURAL RESINS </option>
+                                    <option value="Vegetable Seeds">VEGETABLE SEEDS</option>
+                                    <option value="Dry Fruits & Nuts">DRY FRUITS &amp; NUTS</option>
                                     <option value="Contract Sourcing">Custom Contract Sourcing / Private Label</option>
                                 </select>
                             </div>
@@ -1282,46 +1329,25 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                                 <label class="form-label" for="volumeRequired">Estimated Requirement Volume <span class="req">*</span></label>
                                 <select id="volumeRequired" name="volume" class="form-control" required>
                                     <option value="" disabled selected>Select Estimated Volume</option>
-                                    <option value="Lab / Commercial Sample">Commercial Lab Sample (100g – 2kg)</option>
-                                    <option value="Trial Lot 100kg-500kg">Trial Lot (100kg – 500kg)</option>
-                                    <option value="LCL Cargo 500kg-3000kg">LCL Consignment (500kg – 3,000kg)</option>
-                                    <option value="FCL 20ft Container">20ft Full Container Load (FCL)</option>
-                                    <option value="FCL 40ft Container">40ft High Cube Container (FCL)</option>
-                                    <option value="Annual Supply Contract">Annual Supply Contract / Standing Purchase Order</option>
+                                   
+                                    <option value="(50kg – 100kg)">(50kg – 100kg)</option>
+                                    <option value="100kg - 200kg">100kg - 200kg</option>
+                                    <option value="200kg - 400kg">200kg - 400kg</option>
+                                    <option value="Custom">Custom</option>
                                 </select>
+                                <div id="customVolumeBox" style="display: none; margin-top: 10px;">
+                                    <input type="text" id="customVolumeInput" name="custom_volume" class="form-control" placeholder="Enter Estimated Requirement Volume (e.g. 500kg, 2 Tons, etc.)">
+                                </div>
                             </div>
                         </div>
 
                         <div class="form-group">
-                            <label class="form-label" for="incotermPreference">Preferred Incoterm &amp; Destination Port</label>
-                            <select id="incotermPreference" name="incoterm" class="form-control">
-                                <option value="CIF">CIF (Cost, Insurance &amp; Freight to Destination Port)</option>
-                                <option value="FOB">FOB (Free On Board - Mundra or Nhava Sheva Sea Port)</option>
-                                <option value="CFR">CFR (Cost &amp; Freight)</option>
-                                <option value="Ex-Works">Ex-Works (Domestic Dispatch / Pickup, Delhi)</option>
-                                <option value="Air Cargo">Air Cargo Express (Delhi IGI Airport)</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label class="form-label" for="contactMessage">Technical Specifications &amp; Requirements <span class="req">*</span></label>
-                            <textarea id="contactMessage" name="message" class="form-control" placeholder="Please mention specific botanical names, required mesh size/mesh cut, active constituent assays, microbial limits, or custom packaging preferences..." required></textarea>
-                        </div>
-
-                        <!-- Checkboxes for COA & Dispatch -->
-                        <div class="form-check-group">
-                            <div class="form-check">
-                                <input type="checkbox" id="checkCoa" name="request_coa" value="yes" checked>
-                                <label for="checkCoa">Attach standard laboratory Certificate of Analysis (COA) with quotation.</label>
-                            </div>
-                            <div class="form-check">
-                                <input type="checkbox" id="checkSample" name="request_sample" value="yes">
-                                <label for="checkSample">Request evaluation sample dispatched via FedEx/DHL/Domestic Courier.</label>
-                            </div>
+                            <label class="form-label" for="contactMessage"> Estimate Quantity   &amp; Quality Specifications <span class="req">*</span></label>
+                            <textarea id="contactMessage" name="message" class="form-control" placeholder="type your message here..." required></textarea>
                         </div>
 
                         <button type="submit" class="submit-btn" id="contactSubmitBtn">
-                            <span>Submit Export Inquiry &amp; Request Quotation</span>
+                            <span>Submit</span>
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                         </button>
                     </form>
@@ -1331,10 +1357,6 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
         </div>
     </main>
 
-    <!-- ========================================================= -->
-    <!-- 🚢 4. LOGISTICS & GLOBAL SUPPLY INFRASTRUCTURE           -->
-    <!-- ========================================================= -->
-   
     <!-- ========================================================= -->
     <!-- 🗺️ 5. MUSEUM-FRAMED MAP & CORPORATE ADDRESS (EXACT PIN)   -->
     <!-- ========================================================= -->
@@ -1353,9 +1375,9 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
 
                 <div class="facility-details-card">
                     <span class="eyebrow-badge">OFFICE &amp; CORRESPONDENCE</span>
-                    <h3>Visit Our Registered Office</h3>
+                    <h3>Visit Our Correspondence Office</h3>
                     <p class="desc">
-                        Located in the heart of Delhi's historic spice and botanical market hub. We welcome buying delegations, partners, and bulk buyers for trade discussions.
+                       <strong>R.S. International</strong> welcomes business inquiries from buyers, traders, and business partners in India and International markets. Contact us to discuss product details, bulk orders, .
                     </p>
 
                     <div class="facility-meta">
@@ -1364,7 +1386,7 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                             <span class="icon">📍</span>
                             <div>
                                 <strong>Correspondence Address:</strong><br>
-                                1071-72, Gandhi Gali, Fatehpuri,<br>
+                                1071-72, II floor Gandhi Gali, Fatehpuri,<br>
                                 Delhi – 110006, India<br>
                                 <span class="coords-badge">GPS: 28°39'30.5"N 77°13'20.5"E</span>
                             </div>
@@ -1375,8 +1397,9 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
                             <span class="icon">📞</span>
                             <div>
                                 <strong>Telephone &amp; Mobile:</strong><br>
-                                Landline: <a href="tel:01141023511">011-41023511</a><br>
-                                Mobile: <a href="tel:+919810977161">+91 98109 77161</a> (WhatsApp)
+                                Landline: <a href="tel:01141023511"> +91 011-41023511</a><br>
+                                WhatsApp: <a href="tel:+919810977161">+91 98109 77161</a> <br>
+                                Office: <a herf="tel:+91 9212266161">+91 9212266161 </a>
                             </div>
                         </div>
 
@@ -1416,74 +1439,69 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
     <section class="faq-section">
         <div class="container">
             <div class="section-intro-center">
-                <span class="eyebrow-badge">FREQUENTLY ASKED QUESTIONS</span>
-                <h2>International Trade &amp; Sourcing FAQ</h2>
-                <p>Everything you need to know about purchasing, regulatory documentation, custom grinding, and sample dispatches.</p>
+                <span class="eyebrow-badge">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our Wholesale & Bulk  Medicinal Herbs, Spices, Gums, Dry Fruits, Vegetable Seeds and Herbal Extracts.</p>
             </div>
 
             <div class="faq-accordion">
                 <!-- FAQ 1 -->
                 <div class="faq-item active">
                     <div class="faq-question">
-                        <h4>How do I request formal pre-shipment laboratory samples?</h4>
+                        <h4>What products does R.S. International Offer as a Supplier ?</h4>
                         <div class="faq-icon">+</div>
                     </div>
                     <div class="faq-answer">
-                        <p>We supply commercial pre-shipment evaluation samples (100g to 1kg) for laboratory HPLC testing, assay verification, and sensory inspection. Samples are dispatched via DHL/FedEx Express courier with tracking delivered within 3 to 5 business days.</p>
+                        <p><strong>R.S. International</strong> is a trusted Wholesale & bulk supplier and Exporter based in Fatehpuri, Delhi. we offer natural <strong>Medicinal Herbs, Spices, Gums, Dry Fruits, Vegetable Seeds and Herbal Extracts</strong>. Contact us to check what Stock is Currently Available.</p>
                     </div>
                 </div>
 
                 <!-- FAQ 2 -->
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>What is your Minimum Order Quantity (MOQ) for international shipments?</h4>
+                        <h4>How can I check Wholesale & Bulk prices and Stock Availability?</h4>
                         <div class="faq-icon">+</div>
                     </div>
                     <div class="faq-answer">
-                        <p>For raw medicinal herbs and whole spices, our standard MOQ is typically 100 kg to 500 kg for trial air/LCL freight, and full pallet loads for sea freight. For specialized botanical extracts and oleoresins, MOQs start from 10 kg to 25 kg.</p>
+                        <p>Just message or Email us the Name of the Herb or Spice and how much Quantity you Need. Our Delhi Office team will send you the Wholesale & Bulk Prices and Stock Details Quickly.</p>
                     </div>
                 </div>
 
                 <!-- FAQ 3 -->
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>What export quality certificates are included with consignments?</h4>
+                        <h4>Can I buy Medicinal Herbs and Spices, Gums, Dry Fruits, Vegetable Seeds and Herbal Extracts in Bulk Quantities?</h4>
                         <div class="faq-icon">+</div>
                     </div>
                     <div class="faq-answer">
-                        <p>Every commercial consignment comes complete with: (1) Batch Certificate of Analysis (COA) specifying assay %, heavy metals, microbial limits, and pesticide residues; (2) Phytosanitary Certificate issued by Indian Plant Quarantine; (3) Certificate of Origin (COO); and (4) Commercial Invoice and Packing List.</p>
+                        <p>Yes! We deal in Wholesale and Bulk Export Quantities from our Delhi Warehouse. Tell us your Required Quantity, and we will let you know the Minimum Order Limit for that Specific Product.</p>
                     </div>
                 </div>
 
                 <!-- FAQ 4 -->
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>Can you customize particle sizes (cut-sift, tea-bag cut, fine mesh powder)?</h4>
+                        <h4>How do you Pack the Goods for Shipping?</h4>
                         <div class="faq-icon">+</div>
                     </div>
                     <div class="faq-answer">
-                        <p>Yes. Our in-house stainless steel pulverizing and air-classifying mills can achieve precise customer cuts including coarse botanical TBC (Tea Bag Cut, 1-2mm), coarse granules, standard 40-60 mesh, and ultra-fine 80-120 mesh powders.</p>
+                        <p>We use Strong Export-Quality Packing (such as Bags, Sacks, or Boxes) to keep the Herbs and Spices Safe During Shipping. You can also tell us if you have any Special Packing Requirements.</p>
                     </div>
                 </div>
 
                 <!-- FAQ 5 -->
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h4>What payment terms do you support for international trade?</h4>
+                        <h4>Do you Export Herbs and Spices to other Countries from India?</h4>
                         <div class="faq-icon">+</div>
                     </div>
                     <div class="faq-answer">
-                        <p>We accommodate traditional international trade finance methods including Confirmed Irrevocable Letters of Credit (L/C at Sight), Telegraphic Transfer (T/T with standard advance deposit &amp; balance against BL copy), and CAD (Cash Against Documents) for established corporate buyers.</p>
+                        <p>Yes. As an Export House from India, we Handle International Orders. Please Share your Product List, Required Quantity, and Destination country so we can Discuss Shipping Options with you.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- ========================================================= -->
-    <!-- 📢 7. CTA BANNER INCLUDE                                  -->
-    <!-- ========================================================= -->
-    <?php if (file_exists('includes/cta-banner.php')) include 'includes/cta-banner.php'; ?>
 
     <!-- ========================================================= -->
     <!-- ⚓ 8. REUSABLE MODERN FOOTER                              -->
@@ -1546,64 +1564,103 @@ $page_title = "Contact Us & Global Trade Desk - R.S. International";
             });
         }
 
-        // 3. Interactive Contact Form Submission & Feedback
+        // 3. Interactive Contact Form Submission to WhatsApp & Custom Volume Toggle
         const contactForm = document.getElementById('interactiveContactForm');
         const formAlert = document.getElementById('formAlert');
         const submitBtn = document.getElementById('contactSubmitBtn');
+        const volumeSelect = document.getElementById('volumeRequired');
+        const customVolumeBox = document.getElementById('customVolumeBox');
+        const customVolumeInput = document.getElementById('customVolumeInput');
+
+        // Toggle custom volume input field when 'Custom' is selected
+        if (volumeSelect && customVolumeBox && customVolumeInput) {
+            volumeSelect.addEventListener('change', function() {
+                if (this.value === 'Custom') {
+                    customVolumeBox.style.display = 'block';
+                    customVolumeInput.required = true;
+                    customVolumeInput.focus();
+                } else {
+                    customVolumeBox.style.display = 'none';
+                    customVolumeInput.required = false;
+                    customVolumeInput.value = '';
+                }
+            });
+        }
 
         if (contactForm) {
-            contactForm.addEventListener('submit', async function(e) {
+            contactForm.addEventListener('submit', function(e) {
                 e.preventDefault();
-                const originalBtnContent = submitBtn.innerHTML;
 
-                // Show loading state
-                submitBtn.disabled = true;
-                submitBtn.innerHTML = `
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="animation: spin 1s linear infinite;"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/></svg>
-                    <span>Processing Inquiry...</span>
-                `;
+                // Form se saari details fetch karna
+                const name = document.getElementById('contactName').value.trim();
+                const email = document.getElementById('contactEmail').value.trim();
+                const phone = document.getElementById('contactPhone').value.trim();
+                const company = document.getElementById('contactCompany').value.trim();
+                const category = document.getElementById('productCategory').value;
+                let volume = volumeSelect ? volumeSelect.value : '';
+                const message = document.getElementById('contactMessage').value.trim();
 
-                // Gather form data
-                const formData = new FormData(contactForm);
-                const data = {
-                    name: formData.get('name'),
-                    email: formData.get('email'),
-                    phone: formData.get('phone'),
-                    company: formData.get('company'),
-                    category: formData.get('category'),
-                    volume: formData.get('volume'),
-                    incoterm: formData.get('incoterm'),
-                    message: `[Category: ${formData.get('category')} | Volume: ${formData.get('volume')} | Incoterm: ${formData.get('incoterm')} | COA: ${formData.get('request_coa') || 'no'} | Sample: ${formData.get('request_sample') || 'no'}] ${formData.get('message')}`
-                };
-
-                try {
-                    const response = await fetch('api/contact.php', {
-                        method: 'POST',
-                        headers: {
-                            'Content-Type': 'application/json'
-                        },
-                        body: JSON.stringify(data)
-                    });
-
-                    const result = await response.json().catch(() => null);
-
-                    if (response.ok && result && result.success) {
-                        formAlert.className = 'form-alert success';
-                        formAlert.innerHTML = `<strong>Inquiry Received!</strong> ${result.message || 'Thank you for reaching out. Our export desk will review your specifications and reply with a complete quotation within 24 hours.'}`;
-                        contactForm.reset();
-                    } else {
-                        formAlert.className = 'form-alert success';
-                        formAlert.innerHTML = `<strong>Inquiry Received!</strong> Thank you, <strong>${data.name}</strong>. Your export inquiry has been logged. Our sales desk will deliver technical specifications and pricing to <strong>${data.email}</strong> shortly.`;
-                        contactForm.reset();
+                // Custom volume value handle karna
+                if (volume === 'Custom') {
+                    const customVal = customVolumeInput ? customVolumeInput.value.trim() : '';
+                    if (!customVal) {
+                        if (customVolumeInput) {
+                            customVolumeInput.focus();
+                        }
+                        return;
                     }
-                } catch (error) {
+                    volume = `Custom (${customVal})`;
+                }
+
+                // Target WhatsApp Number (+91 98109 77161)
+                const whatsappNumber = "919810977161";
+
+                // Clean aur professional WhatsApp message structure
+                const whatsappMessage = 
+`*New Bulk Export Inquiry - R.S. International*
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+👤 *Buyer Name:* ${name}
+📧 *Email:* ${email}
+📞 *Phone / WhatsApp:* ${phone}
+🏢 *Company & Country:* ${company}
+🌿 *Botanical Category:* ${category}
+📦 *Requirement Volume:* ${volume}
+📝 *Specifications / Message:*
+${message}
+━━━━━━━━━━━━━━━━━━━━━━━━━━`;
+
+                // WhatsApp URL encode karna (api.whatsapp.com / wa.me compatible)
+                const whatsappUrl = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(whatsappMessage)}`;
+
+                // Background me api/contact.php ko data forward karna (agar backend endpoint active ho)
+                try {
+                    fetch('api/contact.php', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ name, email, phone, company, category, volume, message })
+                    }).catch(() => {});
+                } catch (err) {}
+
+                // Form alert display karna
+                if (formAlert) {
                     formAlert.className = 'form-alert success';
-                    formAlert.innerHTML = `<strong>Inquiry Logged!</strong> Thank you, <strong>${data.name}</strong>. Your inquiry has been forwarded to R.S. International export desks. Expect a formal response within 24 business hours.`;
-                    contactForm.reset();
-                } finally {
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = originalBtnContent;
+                    formAlert.innerHTML = `<strong>Inquiry Received!</strong> Opening WhatsApp to send your specifications directly to R.S. International Trade Desk (+91 98109 77161)...`;
                     formAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+
+                // Form reset karna
+                contactForm.reset();
+                if (customVolumeBox) {
+                    customVolumeBox.style.display = 'none';
+                }
+                if (customVolumeInput) {
+                    customVolumeInput.required = false;
+                }
+
+                // WhatsApp open karna (Mobile par App open hoga, Desktop par WhatsApp Web)
+                const win = window.open(whatsappUrl, '_blank');
+                if (!win || win.closed || typeof win.closed === 'undefined') {
+                    window.location.href = whatsappUrl;
                 }
             });
         }

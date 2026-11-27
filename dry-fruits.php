@@ -1,4 +1,10 @@
 <?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
  * ==========================================================================
  * R.S. International - Master Dry Fruits & Nuts Page (dry-fruits.php)
@@ -14,31 +20,44 @@ $page_title = "Dry Fruits & Nuts for Export";
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Premium Dry Fruits &amp; Nuts for Global Export | R.S. International</title>
-  <meta name="description" content="Wholesale exporter of sun-dried fruits, nuts and kernels, including Kashmiri walnuts, Mamra almonds, pistachios, cashews and figs. Bulk supply available.">
-  <meta name="keywords" content="dry fruits exporter India, wholesale nuts and kernels, Kashmiri walnuts bulk, Mamra almonds export, pistachios supplier, dried figs wholesale">
+  <title>Premium Indian Dry Fruits &amp; Nuts Wholesale Exporter | R.S. International</title>
+  <meta name="description" content="Wholesale exporter of sun-dried fruits &amp; nuts: Kashmiri walnuts, Mamra almonds, pistachios, cashews &amp; figs with lab-certified quality and export packing.">
+  <meta name="keywords" content="dry fruits exporter India, wholesale nuts and kernels, Kashmiri walnuts bulk, Mamra almonds export, pistachios supplier, dried figs wholesale, cashews bulk Delhi">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="R.S. International">
   <link rel="canonical" href="https://rsinternational.com/dry-fruits.php">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-  <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+  <!-- Geo Tags for Local & International SEO -->
+  <meta name="geo.region" content="IN-DL">
+  <meta name="geo.placename" content="Delhi">
+  <meta name="geo.position" content="28.658472;77.222361">
+  <meta name="ICBM" content="28.658472, 77.222361">
+
+  <!-- Favicon (High-Res & Cache-Busted for Localhost) -->
+  <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/RSI.png?v=<?= time(); ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= time(); ?>">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="R.S. International">
-  <meta property="og:title" content="Premium Dry Fruits &amp; Nuts for Global Export | R.S. International">
-  <meta property="og:description" content="Discover R.S. International's range of dry fruits, nuts and edible kernels for wholesale supply and export.">
+  <meta property="og:title" content="Premium Indian Dry Fruits &amp; Nuts Wholesale Exporter | R.S. International">
+  <meta property="og:description" content="Wholesale exporter of sun-dried fruits &amp; nuts: Kashmiri walnuts, Mamra almonds, pistachios, cashews &amp; figs with lab-certified quality and export packing.">
   <meta property="og:url" content="https://rsinternational.com/dry-fruits.php">
   <meta property="og:image" content="https://rsinternational.com/assets/images/dry.jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Premium Dry Fruits and Exotic Nuts - R.S. International">
+  <meta name="theme-color" content="#1e3827">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Premium Dry Fruits &amp; Nuts for Global Export | R.S. International">
+  <meta name="twitter:title" content="Premium Indian Dry Fruits &amp; Nuts Wholesale Exporter | R.S. International">
   <meta name="twitter:description" content="Sun-dried fruits and exotic nuts exported directly from Himalayan orchards for global bulk trade.">
   <meta name="twitter:image" content="https://rsinternational.com/assets/images/dry.jpeg">
+  <meta name="twitter:image:alt" content="Premium Dry Fruits and Exotic Nuts - R.S. International">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -762,28 +781,23 @@ $page_title = "Dry Fruits & Nuts for Export";
             onerror="this.src='https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=800&auto=format&fit=crop&q=80';"
           >
         </div>
-        <div class="hero-img-badge">
-          <span>🌰</span>
-          <span>100% Sun-Cured &amp; Grade A Harvest</span>
-        </div>
+       
       </div>
 
       <!-- Right: Content -->
       <div class="hero-content">
-        <div class="breadcrumb-nav">
-          <a href="index.php">Home</a>
-          <span>/</span>
-          <span>Dry Fruits &amp; Nuts</span>
-        </div>
+       
 
-        <div class="section-tagline">Trusted Exporter • Pure Botanicals</div>
+        <div class="section-tagline">TRUSTED SUPPLIER • PREMIUM DRY FRUITS & NUTS</div>
 
         <h1 class="hero-main-title">
-          Premium Dry Fruits &amp; Nuts
+          Premium DRY FRUITS &amp; NUTS
         </h1>
 
         <p class="hero-main-desc">
-          Welcome to RS International. Sourced from high-altitude orchards across Kashmir, Himachal, and prime international growing regions. Our dry fruits and nuts are solar-cured, hand-sorted, and free from sulphur bleaching or chemical additives.
+         Welcome to <b>R.S. International</b>. Explore our range of <b>Dry Fruits & Nuts </b>sourced from regions such as Kashmir, Himachal Pradesh, and other growing
+          regions. We offer a selection of <b>Almonds, Cashews, Walnuts, Pistachios </b>
+          and more, with a focus on taste, quality and natural goodness.
         </p>
 
         <div class="hero-badge-strip">
@@ -813,10 +827,10 @@ $page_title = "Dry Fruits & Nuts for Export";
   <!-- 📜 2. OVERVIEW STRIP -->
   <section class="overview-strip">
     <div class="overview-inner">
-      <div class="section-tagline">Nutritional Purity &amp; Orchard Freshness</div>
-      <h2 class="overview-title">Sun-Cured Nuts &amp; Himalayan Fruits for Global Trade</h2>
+      <div class="section-tagline">QUALITY, VARIETY &amp; NATURAL GOODNESS</div>
+      <h2 class="overview-title">A Fine Selection of DRY FRUITS &amp; NUTS</h2>
       <p class="overview-desc">
-        At RS International, every consignment of almonds, walnuts, apricots, and raisins undergoes rigorous cleaning, moisture verification, and size-grading. We deliver nutrient-rich goodness packed under strict phytosanitary standards.
+        <b>R.S. International</b> offers a range of <b>DRY FRUITS & NUTS,</b> Including <b>Almonds, Cashews, Walnuts, Pistachios, Apricots </b>and <b>Raisins</b>. We focus on product variety and quality, offering a selection for different needs.
       </p>
     </div>
   </section>
@@ -826,7 +840,7 @@ $page_title = "Dry Fruits & Nuts for Export";
     <div class="table-card-wrapper">
       <div class="table-header-flex">
         <div>
-          <div class="section-tagline">Dry Fruits &amp; Nuts Directory</div>
+          <div class="section-tagline">DRY FRUITS &amp; NUTS Directory</div>
           <h2 class="table-heading-title">Botanical Specifications &amp; Local Names</h2>
         </div>
         <input 
@@ -846,7 +860,6 @@ $page_title = "Dry Fruits & Nuts for Export";
               <th>Botanical (Latin) Name</th>
               <th>Indian / Local Name</th>
               <th>Part Used</th>
-              <th>Export Grade / Format</th>
               <th>Action</th>
             </tr>
           </thead>
@@ -856,113 +869,106 @@ $page_title = "Dry Fruits & Nuts for Export";
               <td class="latin-col">Prunus dulcis</td>
               <td>Badam</td>
               <td><span class="part-pill">Kernel / Whole</span></td>
-              <td>Grade 1 Bold / Mamra / Sanora</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Sweet%20Almond%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sweet%20Almond%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Bitter Almond</strong></td>
               <td class="latin-col">Prunus dulcis var. amara</td>
               <td>Kadwa Badam</td>
               <td><span class="part-pill">Kernel / Whole</span></td>
-              <td>Raw Kernels (Oil Extraction)</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Bitter%20Almond%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bitter%20Almond%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Sweet Apricot</strong></td>
               <td class="latin-col">Prunus armeniaca</td>
               <td>Khurmani</td>
               <td><span class="part-pill">Kernel / Whole</span></td>
-              <td>Sweet Edible Himalayan Kernels</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Sweet%20Apricot%20Kernels%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sweet%20Apricot%20Kernels%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Bitter Apricot</strong></td>
               <td class="latin-col">Prunus armeniaca</td>
               <td>Kadwi Khurmani</td>
               <td><span class="part-pill">Kernel / Whole</span></td>
-              <td>Cosmetic &amp; Pharma Grade Kernels</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Bitter%20Apricot%20Kernels%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bitter%20Apricot%20Kernels%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Dry Apricot</strong></td>
               <td class="latin-col">Prunus armeniaca</td>
               <td>Khurmani / Dried Apricot</td>
               <td><span class="part-pill">Fruit</span></td>
-              <td>Sun-Dried Ladakh Whole / Pitted</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Dry%20Apricot%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Dry%20Apricot%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Dried Figs</strong></td>
               <td class="latin-col">Ficus carica</td>
               <td>Anjeer</td>
               <td><span class="part-pill">Fruit</span></td>
-              <td>Garland (Mala) / Disc Grade A</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Anjeer%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Anjeer%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Pistachios</strong></td>
               <td class="latin-col">Pistacia vera</td>
               <td>Pista</td>
               <td><span class="part-pill">Kernel / Whole</span></td>
-              <td>In-Shell Roasted / Green Kernels</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Pistachios%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pistachios%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Black Currant</strong></td>
               <td class="latin-col">Ribes nigrum</td>
-              <td>Karan</td>
+              <td>Kali Kishmish / Munakka</td>
               <td><span class="part-pill">Fruit</span></td>
-              <td>Naturally Dried Whole Berries</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Black%20Currant%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Black%20Currant%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Pine Nuts (Chilgoza)</strong></td>
               <td class="latin-col">Pinus gerardiana</td>
               <td>Chilgoza</td>
               <td><span class="part-pill">Kernel / Whole</span></td>
-              <td>In-Shell Kinnauri / Shelled Kernels</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Chilgoza%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Chilgoza%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Black Morels (Gucchi)</strong></td>
               <td class="latin-col">Morchella esculenta</td>
               <td>Gucchi Mushroom</td>
               <td><span class="part-pill">Whole Mushroom</span></td>
-              <td>Wild Himalayan Sun-Dried</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Gucchi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gucchi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Walnut Kernel</strong></td>
               <td class="latin-col">Juglans regia</td>
               <td>Akhrot Giri</td>
               <td><span class="part-pill">Kernel / Whole</span></td>
-              <td>Kashmiri Extra Light Halves / Quarters</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Walnuts%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Walnuts%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Raisins (Kishmish)</strong></td>
               <td class="latin-col">Vitis vinifera</td>
               <td>Kishmish</td>
               <td><span class="part-pill">Fruit</span></td>
-              <td>Green Long / Golden Bold / Black</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Raisins%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Raisins%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Cashew Nuts</strong></td>
               <td class="latin-col">Anacardium occidentale</td>
               <td>Kaju</td>
               <td><span class="part-pill">Kernel</span></td>
-              <td>W180 (King), W240, W320 White Wholes</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Cashew%20Nuts%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Cashew%20Nuts%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
             <tr>
               <td><strong>Dried Dates (Chhuhara)</strong></td>
               <td class="latin-col">Phoenix dactylifera</td>
               <td>Chhuhara / Khajoor</td>
               <td><span class="part-pill">Fruit</span></td>
-              <td>Yellow &amp; Black Dry Chhuhara Bold</td>
-              <td><a href="https://wa.me/919876543210?text=Inquiry%20for%20Chhuhara%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+              <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Chhuhara%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
             </tr>
+            <tr>
+        <td><strong>Fox Nuts (Makhana)</strong></td>
+        <td class="latin-col">Euryale ferox</td>
+        <td>Makhana</td>
+        <td><span class="part-pill">Edible Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Makhana" class="action-inquire-link" target="_blank" rel="noopener noreferrer">Inquire &rarr;</a></td>
+      </tr>
           </tbody>
         </table>
       </div>
@@ -976,39 +982,41 @@ $page_title = "Dry Fruits & Nuts for Export";
     <section class="export-advantage-section" id="dryfruits-promise">
         <div class="section-header-box">
             <div class="section-tagline">Why Choose Us</div>
-            <h2 class="section-title">Our Dry Fruit Quality Promise</h2>
+            <h2 class="section-title">Our Commitment to Quality</h2>
             <p class="section-subtitle">
-                Supplying fresh, crisp, and naturally rich dry fruits directly to sweet makers, food brands, and retail buyers across India.
-            </p>
+               We focus on offering a quality selection of DRY FRUITS & NUTS  ,
+                including almonds, cashews, walnuts, pistachios, apricots and 
+                raisins. Our priority is product quality and variety, with
+                attention to taste and freshness.</p>
         </div>
 
         <div class="advantage-grid">
             <!-- 01: SOURCING -->
             <div class="adv-card">
                 <div class="adv-num">01</div>
-                <h4 class="adv-title">Prime Valley Sourcing</h4>
-                <p class="adv-desc">Directly sourced from Kashmir orchards and prime growing belts for rich natural crunch and authentic taste.</p>
+                <h4 class="adv-title">Focus on Quality</h4>
+                <p class="adv-desc">Attention to the quality of every<b> DRY FRUIT </b>we offer.</p>
             </div>
 
             <!-- 02: 100% NATURAL -->
             <div class="adv-card">
                 <div class="adv-num">02</div>
-                <h4 class="adv-title">100% Natural &amp; Unpolished</h4>
-                <p class="adv-desc">Naturally sun-dried with zero chemical bleaching, synthetic colors, or artificial shine coatings.</p>
+                <h4 class="adv-title">Wide Product Range</h4>
+                <p class="adv-desc">A selection of <b>Almonds, Cashews, Walnuts, Pistachios, Apricots </b>and <b>Raisins</b>.</p>
             </div>
 
             <!-- 03: CLEAN SORTING -->
             <div class="adv-card">
                 <div class="adv-num">03</div>
-                <h4 class="adv-title">Even Size &amp; Clean Sorting</h4>
-                <p class="adv-desc">Carefully sorted to ensure bold uniform size, full meaty kernels, and zero hollow or damaged nuts.</p>
+                <h4 class="adv-title">Natural Taste</h4>
+                <p class="adv-desc"><b>Dry fruits </b>and <b>Nuts</b> known for their natural taste and rich flavour.</p>
             </div>
 
             <!-- 04: AIRTIGHT PACKING -->
             <div class="adv-card">
                 <div class="adv-num">04</div>
-                <h4 class="adv-title">Fresh Airtight Packing</h4>
-                <p class="adv-desc">Packed securely in moisture-proof cartons to lock in crispness, with quick delivery directly from Delhi across India.</p>
+                <h4 class="adv-title">Variety for Every Need</h4>
+                <p class="adv-desc">Different <b>Dry fruits </b>and <b>Nuts</b> available for bulk requirements.</p>
             </div>
         </div>
     </section>
@@ -1026,13 +1034,14 @@ $page_title = "Dry Fruits & Nuts for Export";
           <div class="section-tagline">Direct Trade Desk</div>
           <h3 class="serif-heading">Request Pricing &amp; Inquiries</h3>
           <p>
-            Looking for pure vegetable seeds, custom retail packing, or bulk supply? Connect directly with our central Delhi trade desk for prompt assistance and best quotes.
+           Interested in Our Dry Fruits ? Contact us for product details, pricing and 
+           availability. Our team will be happy to assist with your requirements.
           </p>
 
           <div class="inquiry-badge-list">
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📞</span>
-              <span>+91 98109 77161 &bull; 011-41023511</span>
+              <span>+91 98109 77161 &bull; +91 011-41023511</span>
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">✉️</span>
@@ -1040,39 +1049,39 @@ $page_title = "Dry Fruits & Nuts for Export";
             </div>
             <div class="inquiry-badge-item">
               <span class="inquiry-badge-icon">📍</span>
-              <span>1071-72, Gandhi Gali, Fatehpuri, Delhi - 110006</span>
+              <span>1071-72, II floor Gandhi Gali, Fatehpuri, Delhi - 110006, India</span>
             </div>
           </div>
         </div>
 
         <!-- Right: Inquiry Form -->
         <div class="inquiry-form-side">
-          <form id="seedsInquiryForm" class="inquiry-form">
+          <form id="dryfruitsInquiryForm" class="inquiry-form">
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Rajesh Kumar" required>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. name" required>
               </div>
               <div class="form-group">
                 <label for="company">Firm / City</label>
-                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. Kisan Agro, Jaipur" required>
+                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. city" required>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="rajesh@example.com" required>
+                <input type="email" id="email" name="email" class="form-input" placeholder="abcd@example.com" required>
               </div>
               <div class="form-group">
                 <label for="phone">Phone / WhatsApp</label>
-                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98109 XXXXX" required>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
               </div>
             </div>
 
             <div class="form-group">
-              <label for="requirement">Seed Varieties &amp; Estimated Quantity</label>
-              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Specify varieties needed (e.g. Desi Palak 100kg, Pusa Ruby Tomato 50kg, Kheera Seeds)..." required></textarea>
+              <label for="requirement">Dry Fruits; Quantity-Quality-Specifications</label>
+              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Type here..." required></textarea>
             </div>
 
             <button type="submit" class="btn-submit-inquiry" id="inquirySubmitBtn">
@@ -1087,7 +1096,7 @@ $page_title = "Dry Fruits & Nuts for Export";
 
   <!-- 🟢 WHATSAPP & BACK-TO-TOP STICKY BUTTONS -->
   <div class="floating-widgets-container">
-    <a href="https://wa.me/919876543210?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Premium%20Dry%20Fruits%20and%20Nuts!" 
+    <a href="https://wa.me/919810977161?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Premium%20Dry%20Fruits%20and%20Nuts!" 
        class="float-bubble whatsapp-bubble" 
        target="_blank" 
        rel="noopener noreferrer"

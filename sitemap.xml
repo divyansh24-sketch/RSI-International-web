@@ -1,87 +1,215 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+        http://www.google.com/schemas/sitemap-image/1.1
+        http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
 
-    <!-- Homepage -->
+    <!-- 1. Homepage / Main Botanical Export Hub -->
     <url>
-        <loc>https://rsinternational.com/index.php</loc>
-        <lastmod>2026-10-16</lastmod>
-        <changefreq>weekly</changefreq>
+        <loc>https://rsinternational.com/</loc>
+        <lastmod>2026-11-27</lastmod>
+        <changefreq>daily</changefreq>
         <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/hero.png</image:loc>
+            <image:title>R.S. International - Indian Medicinal Herbs, Spices and Botanicals Exporter</image:title>
+            <image:caption>Premium pure Indian medicinal herbs, extracts, spices, and natural products from Khari Baoli, Delhi.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/RSI.png</image:loc>
+            <image:title>R.S. International Official Seal and Logo</image:title>
+            <image:caption>R.S. International global botanical exporter emblem.</image:caption>
+        </image:image>
     </url>
 
-    <!-- About Us -->
+    <!-- 2. About Us / 50+ Years Heritage & Sourcing Network -->
     <url>
         <loc>https://rsinternational.com/about.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/ab.jpg</image:loc>
+            <image:title>About R.S. International Botanical Heritage</image:title>
+            <image:caption>Over 50 years of trusted legacy in direct agricultural sourcing and export processing in Khari Baoli, Delhi.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/a1.jpg</image:loc>
+            <image:title>Traditional Botanical Sorting and Quality Control Facility</image:title>
+            <image:caption>Meticulous manual and mechanical cleaning and sorting of raw botanicals.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Product: Medicinal Herbs -->
+    <!-- 3. Medicinal Herbs / 100+ Ayurvedic & Botanical Roots, Leaves & Barks -->
     <url>
         <loc>https://rsinternational.com/medicinal-herbs.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.95</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/herbs.jpg</image:loc>
+            <image:title>Pure Indian Medicinal Herbs Wholesale Collection</image:title>
+            <image:caption>Wholesale Indian raw medicinal herbs, roots, leaves, and barks for pharmaceuticals and nutraceuticals.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/m1.jpg</image:loc>
+            <image:title>Ashwagandha Roots (Withania Somnifera)</image:title>
+            <image:caption>Grade-A mature Nagori Ashwagandha dried roots with high natural withanolide concentration.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/m2.jpg</image:loc>
+            <image:title>Pure Tulsi Leaves (Holy Basil)</image:title>
+            <image:caption>Aromatic shade-dried Rama and Krishna Tulsi leaves for export.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/m3.jpg</image:loc>
+            <image:title>Shatavari Roots (Asparagus Racemosus)</image:title>
+            <image:caption>Peeled sun-dried Shatavari roots rich in saponins for women wellness formulations.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/m4.jpg</image:loc>
+            <image:title>Brahmi Whole Herb (Bacopa Monnieri)</image:title>
+            <image:caption>Premium dried Brahmi herb for cognitive memory support supplements.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Product: Standardized Herbal Extracts -->
+    <!-- 4. Standardized Herbal Extracts / Phyto-Pharmaceutical Actives -->
     <url>
         <loc>https://rsinternational.com/herbal-extracts.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.95</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/extract.jpg</image:loc>
+            <image:title>Standardized Herbal Extracts and Phyto Actives</image:title>
+            <image:caption>HPLC and UV-standardized botanical extracts including Curcumin 95%, Withanolides, and Boswellic acids with complete COA.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Product: Indian Spices -->
+    <!-- 5. Indian Spices / Whole & Ground Single-Origin Botanicals -->
     <url>
         <loc>https://rsinternational.com/spices.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.95</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/spices.jpg</image:loc>
+            <image:title>Authentic Indian Spices Collection for Export</image:title>
+            <image:caption>Wholesale whole Indian spices: Malabar black pepper, Alleppey turmeric, green cardamom, and cloves.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/s1.jpg</image:loc>
+            <image:title>Single-Origin Tellicherry Black Pepper</image:title>
+            <image:caption>Sun-dried bold black peppercorns with high piperine content.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/s2.jpg</image:loc>
+            <image:title>Alleppey Finger Turmeric</image:title>
+            <image:caption>Natural high-curcumin finger turmeric cured for wholesale export.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/s4.jpg</image:loc>
+            <image:title>Green Cardamom Pods (Elettaria Cardamomum)</image:title>
+            <image:caption>Extra-bold 8mm aromatic green cardamom pods from Western Ghats.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Product: Dry Fruits & Nuts -->
+    <!-- 6. Dry Fruits & Nuts / Sun-Dried Orchard Harvest -->
     <url>
         <loc>https://rsinternational.com/dry-fruits.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.90</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/dry.jpeg</image:loc>
+            <image:title>Premium Dry Fruits and Nuts Collection</image:title>
+            <image:caption>Wholesale exporter of Kashmiri walnuts, Mamra almonds, Afghan figs, and whole cashews.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/d1.jpg</image:loc>
+            <image:title>Kashmiri Snow White Walnut Kernels</image:title>
+            <image:caption>Cold-climate organically grown high-oil walnut halves and in-shell nuts.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/d2.jpg</image:loc>
+            <image:title>Traditional Mamra Almonds</image:title>
+            <image:caption>Nutrient-dense natural Mamra almonds rich in plant oils and vitamin E.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Product: Vegetable & Heirloom Seeds -->
+    <!-- 7. Vegetable Seeds / Non-GMO & Heirloom Agricultural Varieties -->
     <url>
         <loc>https://rsinternational.com/vegetable-seeds.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.90</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/vegetable.jpg</image:loc>
+            <image:title>Non-GMO Heirloom Vegetable Seeds for Export</image:title>
+            <image:caption>Open-pollinated vegetable seeds with 90%+ germination rate: Okra, Tomato, Chilli, and Cucumber.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/v1.jpg</image:loc>
+            <image:title>Heirloom Okra Vegetable Seeds</image:title>
+            <image:caption>Disease-resistant high-vigor okra seeds for commercial farming.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/v2.jpg</image:loc>
+            <image:title>Desi Pusa Ruby Tomato Seeds</image:title>
+            <image:caption>Open-pollinated high-yield tomato seeds with rich flavor profile.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Product: Herbal Gums & Resins -->
+    <!-- 8. Natural Gums & Resins / Wild-Harvested Tree Exudates -->
     <url>
-        <loc>https://rsinternational.com/essential-oils.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <loc>https://rsinternational.com/gums.php</loc>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.90</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/gum.jpg</image:loc>
+            <image:title>Natural Botanical Gums and Resins Collection</image:title>
+            <image:caption>Wild-harvested natural oleo-resins and gums: Guggal resin, Boswellia serrata, Gum Acacia, and Tragacanth.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/g1.jpg</image:loc>
+            <image:title>Pure Commiphora Mukul (Guggul Resin)</image:title>
+            <image:caption>Authentic therapeutic crude guggul tears and processed extract.</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/g3.jpg</image:loc>
+            <image:title>Boswellia Serrata (Shallaki Frankincense)</image:title>
+            <image:caption>Export grade aromatic frankincense tears with lab-tested boswellic acids.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Photo Gallery -->
+    <!-- 9. Botanical Sourcing & Product Gallery -->
     <url>
         <loc>https://rsinternational.com/gallery.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.80</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/ghero.png</image:loc>
+            <image:title>R.S. International Botanical Gallery</image:title>
+            <image:caption>High-resolution photographic tour of Indian medicinal herbs, spices, sorting floors, and exports.</image:caption>
+        </image:image>
     </url>
 
-    <!-- Contact & Global Trade Desk -->
+    <!-- 10. Contact Us & Global Trade Desk -->
     <url>
         <loc>https://rsinternational.com/contact.php</loc>
-        <lastmod>2026-10-16</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://rsinternational.com/assets/images/hero.png</image:loc>
+            <image:title>R.S. International Global Trade Desk</image:title>
+            <image:caption>Connect directly with R.S. International export desks for quotations, COA certificates, and worldwide logistics.</image:caption>
+        </image:image>
     </url>
 
 </urlset>

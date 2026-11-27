@@ -1,4 +1,10 @@
-\<?php
+<?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+
 /**
  * ==========================================================================
  * R.S. International - Master Medicinal Herbs Page (medicinal-herbs.php)
@@ -14,31 +20,44 @@ $page_title = "Medicinal Herbs Collection";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medicinal Herbs Collection | Pure Indian Botanicals Wholesale — R.S. International</title>
-    <meta name="description" content="Explore 100+ pure medicinal herbs, roots, leaves, and barks by R.S. International. Single-origin Ashwagandha, Tulsi, Shatavari, Brahmi, and Senna exported with COA.">
-    <meta name="keywords" content="medicinal herbs wholesale, bulk Ayurvedic herbs, Ashwagandha root exporter, Tulsi leaves bulk, Shatavari exporter, Indian herbal raw materials, medicinal botanical supplier">
+    <title>Indian Medicinal Herbs Wholesale Exporter &amp; Supplier | R.S. International</title>
+    <meta name="description" content="Wholesale exporter of 100+ pure Indian medicinal herbs, roots, leaves &amp; barks. Single-origin Ashwagandha, Tulsi, Shatavari, Brahmi &amp; Senna with lab COA.">
+    <meta name="keywords" content="medicinal herbs wholesale, bulk Ayurvedic herbs, Ashwagandha root exporter, Tulsi leaves bulk, Shatavari exporter, Indian herbal raw materials, medicinal botanical supplier Delhi">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="R.S. International">
     <link rel="canonical" href="https://rsinternational.com/medicinal-herbs.php">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-    <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+    <!-- Geo Tags for Local & International SEO -->
+    <meta name="geo.region" content="IN-DL">
+    <meta name="geo.placename" content="Delhi">
+    <meta name="geo.position" content="28.658472;77.222361">
+    <meta name="ICBM" content="28.658472, 77.222361">
+
+    <!-- Favicon (High-Res & Cache-Busted for Localhost) -->
+    <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/RSI.png?v=<?= time(); ?>">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png?v=<?= time(); ?>">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="R.S. International">
-    <meta property="og:title" content="Medicinal Herbs Collection | Pure Indian Botanicals Wholesale — R.S. International">
-    <meta property="og:description" content="Explore pure medicinal herbs, dried roots, and leaves by R.S. International. Single-origin Indian botanicals exported worldwide with COA certification.">
+    <meta property="og:title" content="Indian Medicinal Herbs Wholesale Exporter &amp; Supplier | R.S. International">
+    <meta property="og:description" content="Wholesale exporter of 100+ pure Indian medicinal herbs, roots, leaves &amp; barks. Single-origin Ashwagandha, Tulsi, Shatavari, Brahmi &amp; Senna with lab COA.">
     <meta property="og:url" content="https://rsinternational.com/medicinal-herbs.php">
-    <meta property="og:image" content="https://rsinternational.com/assets/images/herbs.png">
+    <meta property="og:image" content="https://rsinternational.com/assets/images/herbs.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Pure Indian Medicinal Herbs Collection - R.S. International">
+    <meta name="theme-color" content="#1e3827">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Medicinal Herbs Collection | Pure Indian Botanicals Wholesale — R.S. International">
+    <meta name="twitter:title" content="Indian Medicinal Herbs Wholesale Exporter &amp; Supplier | R.S. International">
     <meta name="twitter:description" content="Single-origin Indian medicinal herbs, roots, and leaves exported worldwide with full Certificate of Analysis (COA).">
-    <meta name="twitter:image" content="https://rsinternational.com/assets/images/herbs.png">
+    <meta name="twitter:image" content="https://rsinternational.com/assets/images/herbs.jpg">
+    <meta name="twitter:image:alt" content="Pure Indian Medicinal Herbs Collection - R.S. International">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -810,38 +829,35 @@ $page_title = "Medicinal Herbs Collection";
                         onerror="this.src='https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700&auto=format&fit=crop&q=80';"
                     >
                 </div>
-                <div class="hero-img-badge">
-                    <span>🌿</span>
-                    <span>100% Wildcrafted &amp; Pure</span>
-                </div>
+                
             </div>
 
             <!-- Right: Hero Content -->
             <div class="hero-content">
-                <div class="breadcrumb-nav">
-                    <a href="index.php">Home</a>
-        <span>/</span>
-        <span>Medicinal Herbs</span>
-    </div>
-    <div class="section-tagline">Pure &amp; Natural Botanicals • Pan-India Delivery</div>
-    <h1 class="herbs-hero-title">
-        Authentic Medicinal Herbs Collection
-    </h1>
-    <p class="herbs-hero-desc">
-        Welcome to RS International. Operating from the heart of Delhi's historic botanical hub (Fatehpuri, Gandhi Gali), we procure nature's finest medicinal herbs, roots, and leaves directly from trusted regional growers across India—delivering genuine purity, natural freshness, and rich herbal potency across the country.
-    </p>
-    <div class="hero-badge-strip">
-        <div class="hero-badge-item">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
-            <span>100% Pure &amp; Natural</span>
-        </div>
-        <div class="hero-badge-item">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-            <span>Hygienically Cleaned &amp; Sorted</span>
-        </div>
-        <div class="hero-badge-item">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            <span>Zero Chemical Adulteration</span>
+               
+                <div class="section-tagline">Pure &amp; Natural Botanicals • Pan-India Delivery</div>
+                <h1 class="herbs-hero-title">
+                    Authentic MEDICINAL HERBS Collection
+                </h1>
+                <p class="herbs-hero-desc">
+                    Welcome to <b>R.S. International</b>, operating from the Heart of Delhi,
+                    we procure Nature's finest <b>Medicinal Herbs, Roots,</b> and <b>Leaves</b>
+                    directly from the forests and Himalayan regions of 
+                    India delivering genuine purity, natural freshness, and rich 
+                    Herbal potency across the country.
+                </p>
+                <div class="hero-badge-strip">
+                    <div class="hero-badge-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                        <span>100% Pure &amp; Natural</span>
+                    </div>
+                    <div class="hero-badge-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        <span>Hygienically Cleaned &amp; Sorted</span>
+                    </div>
+                    <div class="hero-badge-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        <span>Zero Chemical Adulteration</span>
                     </div>
                 </div>
 
@@ -860,9 +876,12 @@ $page_title = "Medicinal Herbs Collection";
    <section class="overview-strip">
     <div class="overview-inner">
         <div class="section-tagline">Pure Botanicals • Ayurvedic Heritage</div>
-        <h2 class="overview-title">Authentic Indian Herbs, Sourced with Genuine Care &amp; Purity</h2>
+        <h2 class="overview-title">Authentic Indian Herbs, sourced with Genuine Care &amp; Purity</h2>
         <p class="overview-desc">
-            Rooted in India's rich Ayurvedic heritage, R.S. International brings you 100% pure and authentic medicinal herbs directly from nature. We strictly avoid artificial polishing, chemicals, and preservatives—ensuring that every root, leaf, and seed retains its natural aroma, freshness, and healing strength.
+            Rooted in India's Rich Ayurvedic Heritage, <b>R.S. International </b>brings you 100% pure 
+            and Authentic Medicinal Herbs directly from nature. We strictly avoid 
+            artificial polishing, chemicals, and preservatives ensuring that every root,
+             Leaf, and Seeds retains its natural aroma, freshness, and healing strength.
         </p>
     </div>
 </section>
@@ -992,7 +1011,7 @@ $page_title = "Medicinal Herbs Collection";
     <!-- 11. Adiantum Capillus-Veneris -->
     <tr>
         <td><strong>Maidenhair Fern</strong></td>
-        <td class="latin-col">Adiantum marmelos / venustum</td>
+        <td class="latin-col">Adiantum capillus-veneris / venustum</td>
         <td>Hansraj</td>
         <td><span class="part-pill">Whole Plant</span></td>
         <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Hansraj%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
@@ -1002,9 +1021,9 @@ $page_title = "Medicinal Herbs Collection";
     <tr>
         <td><strong>Stone Apple / Bael</strong></td>
         <td class="latin-col">Aegle marmelos</td>
-        <td>Bilawa / Bael</td>
+        <td>Bilva / Bael</td>
         <td><span class="part-pill">Pulp</span></td>
-        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bilawa%20Bael%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bilva%20Bael%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
     </tr>
 
     <!-- 13. Alpinia Galanga -->
@@ -1083,7 +1102,7 @@ $page_title = "Medicinal Herbs Collection";
     <tr>
         <td><strong>Deadly Nightshade</strong></td>
         <td class="latin-col">Atropa belladonna</td>
-        <td>Belladona</td>
+        <td>Belladonna</td>
         <td><span class="part-pill">Roots &amp; Leaves</span></td>
         <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Belladona%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
     </tr>
@@ -1137,7 +1156,7 @@ $page_title = "Medicinal Herbs Collection";
     <tr>
         <td><strong>Spreading Hogweed</strong></td>
         <td class="latin-col">Boerhavia diffusa</td>
-        <td>Punarava Mool / Punarnava</td>
+        <td>Punarnava Mool / Punarnava</td>
         <td><span class="part-pill">Roots</span></td>
         <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Punarnava%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
     </tr>
@@ -1182,7 +1201,7 @@ $page_title = "Medicinal Herbs Collection";
     <tr>
         <td><strong>Indian Senna</strong></td>
         <td class="latin-col">Cassia angustifolia</td>
-        <td>Sennas / Sanay</td>
+        <td>Senna / Sanay</td>
         <td><span class="part-pill">Leaf &amp; Pods</span></td>
         <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Senna%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
     </tr>
@@ -1226,7 +1245,7 @@ $page_title = "Medicinal Herbs Collection";
     <!-- 37. Cichorium Intybus -->
     <tr>
         <td><strong>Chicory</strong></td>
-        <td class="latin-col">Cichorium intybus / Cichorin</td>
+        <td class="latin-col">Cichorium intybus</td>
         <td>Kasni</td>
         <td><span class="part-pill">Seeds</span></td>
         <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kasni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
@@ -1322,924 +1341,924 @@ $page_title = "Medicinal Herbs Collection";
         <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Rudanti%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
     </tr>
     <tr>
-    <td><strong>Saffron</strong></td>
-    <td class="latin-col">Crocus sativus</td>
-    <td>Kesar</td>
-    <td><span class="part-pill">Flower / Stigma</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kesar%20Saffron%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 2. Croton Tiglium -->
-<tr>
-    <td><strong>Purging Croton</strong></td>
-    <td class="latin-col">Croton tiglium</td>
-    <td>Jamalgotta</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Jamalgotta%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 3. Curculigo Orchioides -->
-<tr>
-    <td><strong>Black Musale</strong></td>
-    <td class="latin-col">Curculigo orchioides</td>
-    <td>Kali Musali</td>
-    <td><span class="part-pill">Rhizome</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kali%20Musali%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 4. Curcuma Amada -->
-<tr>
-    <td><strong>Mango Ginger</strong></td>
-    <td class="latin-col">Curcuma amada</td>
-    <td>Amba Haldi</td>
-    <td><span class="part-pill">Rhizome</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Amba%20Haldi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 5. Curcuma Caesia -->
-<tr>
-    <td><strong>Black Turmeric</strong></td>
-    <td class="latin-col">Curcuma caesia</td>
-    <td>Nar Kachur / Kali Haldi</td>
-    <td><span class="part-pill">Rhizome</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nar%20Kachur%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 6. Curcuma Longa -->
-<tr>
-    <td><strong>Turmeric</strong></td>
-    <td class="latin-col">Curcuma longa</td>
-    <td>Haldi</td>
-    <td><span class="part-pill">Rhizome</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Haldi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 7. Curcuma Zedoaria -->
-<tr>
-    <td><strong>White Turmeric</strong></td>
-    <td class="latin-col">Curcuma zedoaria</td>
-    <td>Kachur</td>
-    <td><span class="part-pill">Rhizome</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kachur%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 8. Cyperus Rotundus -->
-<tr>
-    <td><strong>Nut Grass</strong></td>
-    <td class="latin-col">Cyperus rotundus</td>
-    <td>Nagar Motha</td>
-    <td><span class="part-pill">Tubers</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nagar%20Motha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 9. Datura Metel -->
-<tr>
-    <td><strong>Devil's Trumpet</strong></td>
-    <td class="latin-col">Datura metel</td>
-    <td>Datura</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Datura%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 10. Daucus Carota -->
-<tr>
-    <td><strong>Wild Carrot</strong></td>
-    <td class="latin-col">Daucus carota</td>
-    <td>Gajar Beej</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gajar%20Beej%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 11. Delphinium Denudatum -->
-<tr>
-    <td><strong>Jadwar</strong></td>
-    <td class="latin-col">Delphinium denudatum</td>
-    <td>Nirmasi / Jadwar</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nirmasi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 12. Desmodium Gangeticum -->
-<tr>
-    <td><strong>Salparni</strong></td>
-    <td class="latin-col">Desmodium gangeticum</td>
-    <td>Shalparni</td>
-    <td><span class="part-pill">Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Shalparni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 13. Didymocarpus Pedicellata -->
-<tr>
-    <td><strong>Stone Flower</strong></td>
-    <td class="latin-col">Didymocarpus pedicellata</td>
-    <td>Stone Flower / Patharphori</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Stone%20Flower%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 14. Dioscorea Deltoidea -->
-<tr>
-    <td><strong>Wild Yam</strong></td>
-    <td class="latin-col">Dioscorea deltoidea</td>
-    <td>Dioscorea</td>
-    <td><span class="part-pill">Tubers</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Dioscorea%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 15. Eclipta Alba -->
-<tr>
-    <td><strong>False Daisy</strong></td>
-    <td class="latin-col">Eclipta alba</td>
-    <td>Bhringraj</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bhringraj%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 16. Emblica Officinalis -->
-<tr>
-    <td><strong>Indian Gooseberry</strong></td>
-    <td class="latin-col">Emblica officinalis</td>
-    <td>Amla</td>
-    <td><span class="part-pill">Fruits</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Amla%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 17. Embelia Ribes -->
-<tr>
-    <td><strong>False Black Pepper</strong></td>
-    <td class="latin-col">Embelia ribes</td>
-    <td>Vivering / Vidanga</td>
-    <td><span class="part-pill">Fruits</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Vivering%20Vidanga%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 18. Eulophia Campestris -->
-<tr>
-    <td><strong>Salep Orchid</strong></td>
-    <td class="latin-col">Eulophia campestris</td>
-    <td>Salab Mishri</td>
-    <td><span class="part-pill">Tubers</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Salab%20Mishri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 19. Ferula Foetida -->
-<tr>
-    <td><strong>Asafoetida</strong></td>
-    <td class="latin-col">Ferula foetida</td>
-    <td>Hing</td>
-    <td><span class="part-pill">Gum Resin</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Hing%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 20. Fumaria Officinalis -->
-<tr>
-    <td><strong>Common Fumitory</strong></td>
-    <td class="latin-col">Fumaria officinalis</td>
-    <td>Pitpapada</td>
-    <td><span class="part-pill">Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pitpapada%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 21. Garcinia Cambogia -->
-<tr>
-    <td><strong>Malabar Tamarind</strong></td>
-    <td class="latin-col">Garcinia cambogia</td>
-    <td>Garcinia / Vrikshamla</td>
-    <td><span class="part-pill">Fruits</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Garcinia%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 22. Gardenia Gummifera -->
-<tr>
-    <td><strong>Gummy Gardenia</strong></td>
-    <td class="latin-col">Gardenia gummifera</td>
-    <td>Dhikamali</td>
-    <td><span class="part-pill">Gum</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Dhikamali%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 23. Gentiana Kurroo -->
-<tr>
-    <td><strong>Indian Gentian</strong></td>
-    <td class="latin-col">Gentiana kurroo</td>
-    <td>Kutki / Karu</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kutki%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 24. Glycyrrhiza Glabra -->
-<tr>
-    <td><strong>Licorice Root</strong></td>
-    <td class="latin-col">Glycyrrhiza glabra</td>
-    <td>Mulathi / Mulethi</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Mulathi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 25. Gymnema Sylvestre -->
-<tr>
-    <td><strong>Cowplant</strong></td>
-    <td class="latin-col">Gymnema sylvestre</td>
-    <td>Gurmar</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gurmar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 26. Hedychium Spicatum -->
-<tr>
-    <td><strong>Spiked Ginger Lily</strong></td>
-    <td class="latin-col">Hedychium spicatum</td>
-    <td>Kapoor Kachri</td>
-    <td><span class="part-pill">Rhizome</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kapoor%20Kachri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 27. Hemidesmus Indicus -->
-<tr>
-    <td><strong>Indian Sarsaparilla</strong></td>
-    <td class="latin-col">Hemidesmus indicus</td>
-    <td>Anantmool</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Anantmool%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 28. Holarrhena Antidysenterica -->
-<tr>
-    <td><strong>Kurchi Bark</strong></td>
-    <td class="latin-col">Holarrhena antidysenterica</td>
-    <td>Kutaj</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kutaj%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 29. Hyssopus Officinalis -->
-<tr>
-    <td><strong>Hyssop</strong></td>
-    <td class="latin-col">Hyssopus officinalis</td>
-    <td>Zuffa</td>
-    <td><span class="part-pill">Flowers</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Zuffa%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 30. Inula Racemosa -->
-<tr>
-    <td><strong>Elecampane</strong></td>
-    <td class="latin-col">Inula racemosa</td>
-    <td>Pushkar Mool</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pushkar%20Mool%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 31. Juniperus Communis -->
-<tr>
-    <td><strong>Juniper Berries</strong></td>
-    <td class="latin-col">Juniperus communis</td>
-    <td>Hauber</td>
-    <td><span class="part-pill">Berries</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Hauber%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 32. Lagerstroemia Speciosa -->
-<tr>
-    <td><strong>Pride of India</strong></td>
-    <td class="latin-col">Lagerstroemia speciosa</td>
-    <td>Banaba Leaves</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Banaba%20Leaves%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 33. Lavandula Stoechas -->
-<tr>
-    <td><strong>French Lavender</strong></td>
-    <td class="latin-col">Lavandula stoechas</td>
-    <td>Ustakadus / Ustukhuddus</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ustakadus%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 34. Lawsonia Alba / Inermis -->
-<tr>
-    <td><strong>Henna</strong></td>
-    <td class="latin-col">Lawsonia alba</td>
-    <td>Mehandi</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Mehandi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 35. Leptadenia Reticulata -->
-<tr>
-    <td><strong>Cork Swallow Wort</strong></td>
-    <td class="latin-col">Leptadenia reticulata</td>
-    <td>Jewanti / Jivanti</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Jewanti%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 36. Linum Usitatissimum -->
-<tr>
-    <td><strong>Flax Seeds</strong></td>
-    <td class="latin-col">Linum usitatissimum</td>
-    <td>Alsi</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Alsi%20Flax%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 37. Mallotus Philippensis -->
-<tr>
-    <td><strong>Kamala Tree</strong></td>
-    <td class="latin-col">Mallotus philippensis</td>
-    <td>Kamila / Kampillaka</td>
-    <td><span class="part-pill">Powder</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kamila%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 38. Malva Sylvestris -->
-<tr>
-    <td><strong>Common Mallow</strong></td>
-    <td class="latin-col">Malva sylvestris</td>
-    <td>Gul Khair</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gul%20Khair%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 39. Matricaria Chamomilla -->
-<tr>
-    <td><strong>German Chamomile</strong></td>
-    <td class="latin-col">Matricaria chamomilla</td>
-    <td>Chamomilla / Babuna</td>
-    <td><span class="part-pill">Flowers</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Chamomilla%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 40. Mentha Piperita -->
-<tr>
-    <td><strong>Peppermint</strong></td>
-    <td class="latin-col">Mentha piperita</td>
-    <td>Pudina</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pudina%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 41. Mesua Ferrea -->
-<tr>
-    <td><strong>Cobras Saffron</strong></td>
-    <td class="latin-col">Mesua ferrea</td>
-    <td>Nagkesar</td>
-    <td><span class="part-pill">Flowers</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nagkesar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 42. Mimusops Elengi -->
-<tr>
-    <td><strong>Spanish Cherry</strong></td>
-    <td class="latin-col">Mimusops elengi</td>
-    <td>Bakul / Maulsari</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bakul%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 43. Morinda Citrifolia -->
-<tr>
-    <td><strong>Noni Fruit</strong></td>
-    <td class="latin-col">Morinda citrifolia</td>
-    <td>Morinda / Noni</td>
-    <td><span class="part-pill">Fruits</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Morinda%20Noni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 44. Moringa Oleifera -->
-<tr>
-    <td><strong>Drumstick Tree</strong></td>
-    <td class="latin-col">Moringa oleifera</td>
-    <td>Moringa / Sahjan</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Moringa%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 45. Mucuna Pruriens -->
-<tr>
-    <td><strong>Velvet Bean</strong></td>
-    <td class="latin-col">Mucuna pruriens</td>
-    <td>Kawanch / Kaunch</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kawanch%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 46. Myrica Nagi -->
-<tr>
-    <td><strong>Box Myrtle</strong></td>
-    <td class="latin-col">Myrica nagi</td>
-    <td>Kaiphal</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kaiphal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 47. Nardostachys Jatamansi -->
-<tr>
-    <td><strong>Spikenard</strong></td>
-    <td class="latin-col">Nardostachys jatamansi</td>
-    <td>Balchar / Jatamansi</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Balchar%20Jatamansi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 48. Nepeta Elliptica -->
-<tr>
-    <td><strong>Catmint Seeds</strong></td>
-    <td class="latin-col">Nepeta elliptica</td>
-    <td>Thukmalanga</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Thukmalanga%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- 49. Nigella Sativa -->
-<tr>
-    <td><strong>Black Cumin</strong></td>
-    <td class="latin-col">Nigella sativa</td>
-    <td>Kalonji</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kalonji%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- ========================================================= -->
-<!-- 🌿 BOTANICAL PRODUCTS LIST (BATCH 3 - FROM IMAGE)         -->
-<!-- ========================================================= -->
+        <td><strong>Saffron</strong></td>
+        <td class="latin-col">Crocus sativus</td>
+        <td>Kesar</td>
+        <td><span class="part-pill">Flower / Stigma</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kesar%20Saffron%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 2. Croton Tiglium -->
+    <tr>
+        <td><strong>Purging Croton</strong></td>
+        <td class="latin-col">Croton tiglium</td>
+        <td>Jamalgotta</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Jamalgotta%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 3. Curculigo Orchioides -->
+    <tr>
+        <td><strong>Black Musale</strong></td>
+        <td class="latin-col">Curculigo orchioides</td>
+        <td>Kali Musali</td>
+        <td><span class="part-pill">Rhizome</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kali%20Musali%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 4. Curcuma Amada -->
+    <tr>
+        <td><strong>Mango Ginger</strong></td>
+        <td class="latin-col">Curcuma amada</td>
+        <td>Amba Haldi</td>
+        <td><span class="part-pill">Rhizome</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Amba%20Haldi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 5. Curcuma Caesia -->
+    <tr>
+        <td><strong>Black Turmeric</strong></td>
+        <td class="latin-col">Curcuma caesia</td>
+        <td>Nar Kachur / Kali Haldi</td>
+        <td><span class="part-pill">Rhizome</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nar%20Kachur%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 6. Curcuma Longa -->
+    <tr>
+        <td><strong>Turmeric</strong></td>
+        <td class="latin-col">Curcuma longa</td>
+        <td>Haldi</td>
+        <td><span class="part-pill">Rhizome</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Haldi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 7. Curcuma Zedoaria -->
+    <tr>
+        <td><strong>White Turmeric</strong></td>
+        <td class="latin-col">Curcuma zedoaria</td>
+        <td>Kachur</td>
+        <td><span class="part-pill">Rhizome</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kachur%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 8. Cyperus Rotundus -->
+    <tr>
+        <td><strong>Nut Grass</strong></td>
+        <td class="latin-col">Cyperus rotundus</td>
+        <td>Nagar Motha</td>
+        <td><span class="part-pill">Tubers</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nagar%20Motha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 9. Datura Metel -->
+    <tr>
+        <td><strong>Devil's Trumpet</strong></td>
+        <td class="latin-col">Datura metel</td>
+        <td>Datura</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Datura%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 10. Daucus Carota -->
+    <tr>
+        <td><strong>Wild Carrot</strong></td>
+        <td class="latin-col">Daucus carota</td>
+        <td>Gajar Beej</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gajar%20Beej%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 11. Delphinium Denudatum -->
+    <tr>
+        <td><strong>Jadwar</strong></td>
+        <td class="latin-col">Delphinium denudatum</td>
+        <td>Nirmasi / Jadwar</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nirmasi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 12. Desmodium Gangeticum -->
+    <tr>
+        <td><strong>Salparni</strong></td>
+        <td class="latin-col">Desmodium gangeticum</td>
+        <td>Shalparni</td>
+        <td><span class="part-pill">Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Shalparni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 13. Didymocarpus Pedicellata -->
+    <tr>
+        <td><strong>Stone Flower</strong></td>
+        <td class="latin-col">Didymocarpus pedicellata</td>
+        <td>Stone Flower / Patharphori</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Stone%20Flower%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 14. Dioscorea Deltoidea -->
+    <tr>
+        <td><strong>Wild Yam</strong></td>
+        <td class="latin-col">Dioscorea deltoidea</td>
+        <td>Dioscorea</td>
+        <td><span class="part-pill">Tubers</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Dioscorea%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 15. Eclipta Alba -->
+    <tr>
+        <td><strong>False Daisy</strong></td>
+        <td class="latin-col">Eclipta alba</td>
+        <td>Bhringraj</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bhringraj%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 16. Emblica Officinalis -->
+    <tr>
+        <td><strong>Indian Gooseberry</strong></td>
+        <td class="latin-col">Emblica officinalis</td>
+        <td>Amla</td>
+        <td><span class="part-pill">Fruits</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Amla%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 17. Embelia Ribes -->
+    <tr>
+        <td><strong>False Black Pepper</strong></td>
+        <td class="latin-col">Embelia ribes</td>
+        <td>Vayvidang / Vidanga</td>
+        <td><span class="part-pill">Fruits</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Vayvidang%20Vidanga%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 18. Eulophia Campestris -->
+    <tr>
+        <td><strong>Salep Orchid</strong></td>
+        <td class="latin-col">Eulophia campestris</td>
+        <td>Salab Mishri</td>
+        <td><span class="part-pill">Tubers</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Salab%20Mishri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 19. Ferula Foetida -->
+    <tr>
+        <td><strong>Asafoetida</strong></td>
+        <td class="latin-col">Ferula foetida</td>
+        <td>Hing</td>
+        <td><span class="part-pill">Gum Resin</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Hing%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 20. Fumaria Officinalis -->
+    <tr>
+        <td><strong>Common Fumitory</strong></td>
+        <td class="latin-col">Fumaria officinalis</td>
+        <td>Pitpapada</td>
+        <td><span class="part-pill">Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pitpapada%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 21. Garcinia Cambogia -->
+    <tr>
+        <td><strong>Malabar Tamarind</strong></td>
+        <td class="latin-col">Garcinia cambogia</td>
+        <td>Garcinia / Vrikshamla</td>
+        <td><span class="part-pill">Fruits</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Garcinia%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 22. Gardenia Gummifera -->
+    <tr>
+        <td><strong>Gummy Gardenia</strong></td>
+        <td class="latin-col">Gardenia gummifera</td>
+        <td>Dhikamali</td>
+        <td><span class="part-pill">Gum</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Dhikamali%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 23. Gentiana Kurroo -->
+    <tr>
+        <td><strong>Indian Gentian</strong></td>
+        <td class="latin-col">Gentiana kurroo</td>
+        <td>Kutki / Karu</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kutki%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 24. Glycyrrhiza Glabra -->
+    <tr>
+        <td><strong>Licorice Root</strong></td>
+        <td class="latin-col">Glycyrrhiza glabra</td>
+        <td>Mulathi / Mulethi</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Mulathi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 25. Gymnema Sylvestre -->
+    <tr>
+        <td><strong>Cowplant</strong></td>
+        <td class="latin-col">Gymnema sylvestre</td>
+        <td>Gurmar</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gurmar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 26. Hedychium Spicatum -->
+    <tr>
+        <td><strong>Spiked Ginger Lily</strong></td>
+        <td class="latin-col">Hedychium spicatum</td>
+        <td>Kapoor Kachri</td>
+        <td><span class="part-pill">Rhizome</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kapoor%20Kachri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 27. Hemidesmus Indicus -->
+    <tr>
+        <td><strong>Indian Sarsaparilla</strong></td>
+        <td class="latin-col">Hemidesmus indicus</td>
+        <td>Anantmool</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Anantmool%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 28. Holarrhena Antidysenterica -->
+    <tr>
+        <td><strong>Kurchi Bark</strong></td>
+        <td class="latin-col">Holarrhena antidysenterica</td>
+        <td>Kutaj</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kutaj%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 29. Hyssopus Officinalis -->
+    <tr>
+        <td><strong>Hyssop</strong></td>
+        <td class="latin-col">Hyssopus officinalis</td>
+        <td>Zuffa</td>
+        <td><span class="part-pill">Flowers</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Zuffa%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 30. Inula Racemosa -->
+    <tr>
+        <td><strong>Elecampane</strong></td>
+        <td class="latin-col">Inula racemosa</td>
+        <td>Pushkar Mool</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pushkar%20Mool%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 31. Juniperus Communis -->
+    <tr>
+        <td><strong>Juniper Berries</strong></td>
+        <td class="latin-col">Juniperus communis</td>
+        <td>Hauber</td>
+        <td><span class="part-pill">Berries</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Hauber%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 32. Lagerstroemia Speciosa -->
+    <tr>
+        <td><strong>Pride of India</strong></td>
+        <td class="latin-col">Lagerstroemia speciosa</td>
+        <td>Banaba Leaves</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Banaba%20Leaves%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 33. Lavandula Stoechas -->
+    <tr>
+        <td><strong>French Lavender</strong></td>
+        <td class="latin-col">Lavandula stoechas</td>
+        <td>Ustakadus / Ustukhuddus</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ustakadus%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 34. Lawsonia Alba / Inermis -->
+    <tr>
+        <td><strong>Henna</strong></td>
+        <td class="latin-col">Lawsonia alba</td>
+        <td>Mehandi</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Mehandi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 35. Leptadenia Reticulata -->
+    <tr>
+        <td><strong>Cork Swallow Wort</strong></td>
+        <td class="latin-col">Leptadenia reticulata</td>
+        <td>Jewanti / Jivanti</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Jewanti%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 36. Linum Usitatissimum -->
+    <tr>
+        <td><strong>Flax Seeds</strong></td>
+        <td class="latin-col">Linum usitatissimum</td>
+        <td>Alsi</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Alsi%20Flax%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 37. Mallotus Philippensis -->
+    <tr>
+        <td><strong>Kamala Tree</strong></td>
+        <td class="latin-col">Mallotus philippensis</td>
+        <td>Kamila / Kampillaka</td>
+        <td><span class="part-pill">Powder</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kamila%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 38. Malva Sylvestris -->
+    <tr>
+        <td><strong>Common Mallow</strong></td>
+        <td class="latin-col">Malva sylvestris</td>
+        <td>Gul Khair</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gul%20Khair%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 39. Matricaria Chamomilla -->
+    <tr>
+        <td><strong>German Chamomile</strong></td>
+        <td class="latin-col">Matricaria chamomilla</td>
+        <td>Chamomilla / Babuna</td>
+        <td><span class="part-pill">Flowers</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Chamomilla%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 40. Mentha Piperita -->
+    <tr>
+        <td><strong>Peppermint</strong></td>
+        <td class="latin-col">Mentha piperita</td>
+        <td>Pudina</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Pudina%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 41. Mesua Ferrea -->
+    <tr>
+        <td><strong>Cobra's Saffron</strong></td>
+        <td class="latin-col">Mesua ferrea</td>
+        <td>Nagkesar</td>
+        <td><span class="part-pill">Flowers</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nagkesar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 42. Mimusops Elengi -->
+    <tr>
+        <td><strong>Spanish Cherry</strong></td>
+        <td class="latin-col">Mimusops elengi</td>
+        <td>Bakul / Maulsari</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bakul%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 43. Morinda Citrifolia -->
+    <tr>
+        <td><strong>Noni Fruit</strong></td>
+        <td class="latin-col">Morinda citrifolia</td>
+        <td>Morinda / Noni</td>
+        <td><span class="part-pill">Fruits</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Morinda%20Noni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 44. Moringa Oleifera -->
+    <tr>
+        <td><strong>Drumstick Tree</strong></td>
+        <td class="latin-col">Moringa oleifera</td>
+        <td>Moringa / Sahjan</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Moringa%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 45. Mucuna Pruriens -->
+    <tr>
+        <td><strong>Velvet Bean</strong></td>
+        <td class="latin-col">Mucuna pruriens</td>
+        <td>Kawanch / Kaunch</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kawanch%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 46. Myrica Nagi -->
+    <tr>
+        <td><strong>Box Myrtle</strong></td>
+        <td class="latin-col">Myrica nagi</td>
+        <td>Kaiphal</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kaiphal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 47. Nardostachys Jatamansi -->
+    <tr>
+        <td><strong>Spikenard</strong></td>
+        <td class="latin-col">Nardostachys jatamansi</td>
+        <td>Balchar / Jatamansi</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Balchar%20Jatamansi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 48. Nepeta Elliptica -->
+    <tr>
+        <td><strong>Catmint Seeds</strong></td>
+        <td class="latin-col">Nepeta elliptica</td>
+        <td>Thukmalanga</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Thukmalanga%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- 49. Nigella Sativa -->
+    <tr>
+        <td><strong>Black Cumin</strong></td>
+        <td class="latin-col">Nigella sativa</td>
+        <td>Kalonji</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kalonji%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- ========================================================= -->
+    <!-- 🌿 BOTANICAL PRODUCTS LIST (BATCH 3 - FROM IMAGE)         -->
+    <!-- ========================================================= -->
 
-<!-- 1. Nyctanthes Arbortristis -->
-<tr>
-    <td><strong>Night Jasmine</strong></td>
-    <td class="latin-col">Nyctanthes arbor-tristis</td>
-    <td>Harshinghar / Parijat</td>
-    <td><span class="part-pill">Flowers</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Harshinghar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 1. Nyctanthes Arbortristis -->
+    <tr>
+        <td><strong>Night Jasmine</strong></td>
+        <td class="latin-col">Nyctanthes arbor-tristis</td>
+        <td>Harshinghar / Parijat</td>
+        <td><span class="part-pill">Flowers</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Harshinghar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 2. Ochrocarpus Longifolius -->
-<tr>
-    <td><strong>Nagkesar Buds</strong></td>
-    <td class="latin-col">Ochrocarpus longifolius</td>
-    <td>Nagkesar</td>
-    <td><span class="part-pill">Flower Buds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nagkesar%20Buds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 2. Ochrocarpus Longifolius -->
+    <tr>
+        <td><strong>Nagkesar Buds</strong></td>
+        <td class="latin-col">Ochrocarpus longifolius</td>
+        <td>Nagkesar</td>
+        <td><span class="part-pill">Flower Buds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nagkesar%20Buds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 3. Ocimum Sanctum / Basil -->
-<tr>
-    <td><strong>Holy Basil</strong></td>
-    <td class="latin-col">Ocimum sanctum / Basil</td>
-    <td>Tulsi</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Tulsi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 3. Ocimum Sanctum / Basil -->
+    <tr>
+        <td><strong>Holy Basil</strong></td>
+        <td class="latin-col">Ocimum sanctum / Basil</td>
+        <td>Tulsi</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Tulsi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 4. Onosma -->
-<tr>
-    <td><strong>Gaozaban</strong></td>
-    <td class="latin-col">Onosma bracteatum</td>
-    <td>Gazaban</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gazaban%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 4. Onosma -->
+    <tr>
+        <td><strong>Gaozaban</strong></td>
+        <td class="latin-col">Onosma bracteatum</td>
+        <td>Gazaban</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gazaban%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 5. Operculina Turpethum -->
-<tr>
-    <td><strong>Indian Jalap</strong></td>
-    <td class="latin-col">Operculina turpethum</td>
-    <td>Nishot / Trivrit</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nishot%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 5. Operculina Turpethum -->
+    <tr>
+        <td><strong>Indian Jalap</strong></td>
+        <td class="latin-col">Operculina turpethum</td>
+        <td>Nishot / Trivrit</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Nishot%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 6. Orchis Laxiflora -->
-<tr>
-    <td><strong>Salep Orchid</strong></td>
-    <td class="latin-col">Orchis laxiflora</td>
-    <td>Salab Mishri</td>
-    <td><span class="part-pill">Tuber</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Salab%20Mishri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 6. Orchis Laxiflora -->
+    <tr>
+        <td><strong>Salep Orchid</strong></td>
+        <td class="latin-col">Orchis laxiflora</td>
+        <td>Salab Mishri</td>
+        <td><span class="part-pill">Tuber</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Salab%20Mishri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 7. Oroxylum Indicum -->
-<tr>
-    <td><strong>Indian Trumpet Flower</strong></td>
-    <td class="latin-col">Oroxylum indicum</td>
-    <td>Sona / Shyonaka</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sona%20Bark%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 7. Oroxylum Indicum -->
+    <tr>
+        <td><strong>Indian Trumpet Flower</strong></td>
+        <td class="latin-col">Oroxylum indicum</td>
+        <td>Sona / Shyonaka</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sona%20Bark%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 8. Peganum Harmala -->
-<tr>
-    <td><strong>Wild Rue</strong></td>
-    <td class="latin-col">Peganum harmala</td>
-    <td>Harmal</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Harmal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 8. Peganum Harmala -->
+    <tr>
+        <td><strong>Wild Rue</strong></td>
+        <td class="latin-col">Peganum harmala</td>
+        <td>Harmal</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Harmal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 9. Phaseolus Vulgaris -->
-<tr>
-    <td><strong>Kidney Beans</strong></td>
-    <td class="latin-col">Phaseolus vulgaris</td>
-    <td>Rajma</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Rajma%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 9. Phaseolus Vulgaris -->
+    <tr>
+        <td><strong>Kidney Beans</strong></td>
+        <td class="latin-col">Phaseolus vulgaris</td>
+        <td>Rajma</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Rajma%20Seeds%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 10. Picrorhiza Kurroa -->
-<tr>
-    <td><strong>Picrorhiza Root</strong></td>
-    <td class="latin-col">Picrorhiza kurroa</td>
-    <td>Kutki</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kutki%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 10. Picrorhiza Kurroa -->
+    <tr>
+        <td><strong>Picrorhiza Root</strong></td>
+        <td class="latin-col">Picrorhiza kurroa</td>
+        <td>Kutki</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kutki%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 11. Pistacia Integerrima -->
-<tr>
-    <td><strong>Zebrawood Galls</strong></td>
-    <td class="latin-col">Pistacia integerrima</td>
-    <td>Kakkarsinghi</td>
-    <td><span class="part-pill">Fruits / Galls</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kakkarsinghi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 11. Pistacia Integerrima -->
+    <tr>
+        <td><strong>Zebrawood Galls</strong></td>
+        <td class="latin-col">Pistacia integerrima</td>
+        <td>Kakkarsinghi</td>
+        <td><span class="part-pill">Fruits / Galls</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kakkarsinghi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 12. Pistacia Lentiscus -->
-<tr>
-    <td><strong>Mastic Gum</strong></td>
-    <td class="latin-col">Pistacia lentiscus</td>
-    <td>Rumi Mastang / Mastagi</td>
-    <td><span class="part-pill">Gum Resin</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Rumi%20Mastang%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 12. Pistacia Lentiscus -->
+    <tr>
+        <td><strong>Mastic Gum</strong></td>
+        <td class="latin-col">Pistacia lentiscus</td>
+        <td>Rumi Mastang / Mastagi</td>
+        <td><span class="part-pill">Gum Resin</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Rumi%20Mastang%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 13. Plantago Ovata -->
-<tr>
-    <td><strong>Psyllium Husk</strong></td>
-    <td class="latin-col">Plantago ovata</td>
-    <td>Bhussi / Isabgol</td>
-    <td><span class="part-pill">Husks &amp; Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bhussi%20Isabgol%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 13. Plantago Ovata -->
+    <tr>
+        <td><strong>Psyllium Husk</strong></td>
+        <td class="latin-col">Plantago ovata</td>
+        <td>Bhussi / Isabgol</td>
+        <td><span class="part-pill">Husks &amp; Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bhussi%20Isabgol%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 14. Podophyllum Emodi -->
-<tr>
-    <td><strong>Himalayan Mayapple</strong></td>
-    <td class="latin-col">Podophyllum emodi</td>
-    <td>Bankakri</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bankakri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 14. Podophyllum Emodi -->
+    <tr>
+        <td><strong>Himalayan Mayapple</strong></td>
+        <td class="latin-col">Podophyllum emodi</td>
+        <td>Bankakri</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bankakri%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 15. Polygonum Viviparum -->
-<tr>
-    <td><strong>Alpine Bistort</strong></td>
-    <td class="latin-col">Polygonum viviparum</td>
-    <td>Anjbar</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Anjbar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 15. Polygonum Viviparum -->
+    <tr>
+        <td><strong>Alpine Bistort</strong></td>
+        <td class="latin-col">Polygonum viviparum</td>
+        <td>Anjbar</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Anjbar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 16. Polypodium Vulgare -->
-<tr>
-    <td><strong>Common Polypody</strong></td>
-    <td class="latin-col">Polypodium vulgare</td>
-    <td>Bisfetch / Bisfaij</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bisfetch%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 16. Polypodium Vulgare -->
+    <tr>
+        <td><strong>Common Polypody</strong></td>
+        <td class="latin-col">Polypodium vulgare</td>
+        <td>Bisfaij</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bisfaij%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 17. Pongamia Pinnata -->
-<tr>
-    <td><strong>Indian Beech</strong></td>
-    <td class="latin-col">Pongamia pinnata</td>
-    <td>Karanjwa</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Karanjwa%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 17. Pongamia Pinnata -->
+    <tr>
+        <td><strong>Indian Beech</strong></td>
+        <td class="latin-col">Pongamia pinnata</td>
+        <td>Karanjwa</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Karanjwa%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 18. Premna Integrifolia -->
-<tr>
-    <td><strong>Agnimantha</strong></td>
-    <td class="latin-col">Premna integrifolia</td>
-    <td>Arni</td>
-    <td><span class="part-pill">Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Arni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 18. Premna Integrifolia -->
+    <tr>
+        <td><strong>Agnimantha</strong></td>
+        <td class="latin-col">Premna integrifolia</td>
+        <td>Arni</td>
+        <td><span class="part-pill">Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Arni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 19. Psoralea Corylifolia -->
-<tr>
-    <td><strong>Bakuchi Seeds</strong></td>
-    <td class="latin-col">Psoralea corylifolia</td>
-    <td>Bawachi / Babchi</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bawachi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 19. Psoralea Corylifolia -->
+    <tr>
+        <td><strong>Bakuchi Seeds</strong></td>
+        <td class="latin-col">Psoralea corylifolia</td>
+        <td>Bawachi / Babchi</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bawachi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 20. Pterocarpus Marsupium -->
-<tr>
-    <td><strong>Indian Kino Tree</strong></td>
-    <td class="latin-col">Pterocarpus marsupium</td>
-    <td>Bijaysar / Vijaysar</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bijaysar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 20. Pterocarpus Marsupium -->
+    <tr>
+        <td><strong>Indian Kino Tree</strong></td>
+        <td class="latin-col">Pterocarpus marsupium</td>
+        <td>Bijaysar / Vijaysar</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bijaysar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 21. Pterocarpus Santalinus -->
-<tr>
-    <td><strong>Red Sandalwood</strong></td>
-    <td class="latin-col">Pterocarpus santalinus</td>
-    <td>Lal Chandan</td>
-    <td><span class="part-pill">Wood</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Lal%20Chandan%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 21. Pterocarpus Santalinus -->
+    <tr>
+        <td><strong>Red Sandalwood</strong></td>
+        <td class="latin-col">Pterocarpus santalinus</td>
+        <td>Lal Chandan</td>
+        <td><span class="part-pill">Wood</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Lal%20Chandan%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 22. Punica Granatum -->
-<tr>
-    <td><strong>Pomegranate</strong></td>
-    <td class="latin-col">Punica granatum</td>
-    <td>Anar</td>
-    <td><span class="part-pill">Seeds &amp; Rind</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Anar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 22. Punica Granatum -->
+    <tr>
+        <td><strong>Pomegranate</strong></td>
+        <td class="latin-col">Punica granatum</td>
+        <td>Anar</td>
+        <td><span class="part-pill">Seeds &amp; Rind</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Anar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 23. Pyrethrum Roots -->
-<tr>
-    <td><strong>Pellitory Root</strong></td>
-    <td class="latin-col">Anacyclus pyrethrum</td>
-    <td>Akarkara</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Akarkara%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 23. Pyrethrum Roots -->
+    <tr>
+        <td><strong>Pellitory Root</strong></td>
+        <td class="latin-col">Anacyclus pyrethrum</td>
+        <td>Akarkara</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Akarkara%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 24. Quercus Infectoria -->
-<tr>
-    <td><strong>Oak Gall</strong></td>
-    <td class="latin-col">Quercus infectoria / Gallnuts</td>
-    <td>Majuphal</td>
-    <td><span class="part-pill">Fruits / Galls</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Majuphal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 24. Quercus Infectoria -->
+    <tr>
+        <td><strong>Oak Gall</strong></td>
+        <td class="latin-col">Quercus infectoria / Gallnuts</td>
+        <td>Majuphal</td>
+        <td><span class="part-pill">Fruits / Galls</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Majuphal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 25. Rauwolfia Serpentina -->
-<tr>
-    <td><strong>Indian Snakeroot</strong></td>
-    <td class="latin-col">Rauwolfia serpentina</td>
-    <td>Sarapgandha</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sarapgandha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 25. Rauwolfia Serpentina -->
+    <tr>
+        <td><strong>Indian Snakeroot</strong></td>
+        <td class="latin-col">Rauwolfia serpentina</td>
+        <td>Sarpagandha</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Sarpagandha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 26. Rheum Emodi -->
-<tr>
-    <td><strong>Himalayan Rhubarb</strong></td>
-    <td class="latin-col">Rheum emodi</td>
-    <td>Ravan Chini / Revand</td>
-    <td><span class="part-pill">Rhizome</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ravan%20Chini%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 26. Rheum Emodi -->
+    <tr>
+        <td><strong>Himalayan Rhubarb</strong></td>
+        <td class="latin-col">Rheum emodi</td>
+        <td>Ravan Chini / Revand</td>
+        <td><span class="part-pill">Rhizome</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ravan%20Chini%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 27. Rosa Damascena -->
-<tr>
-    <td><strong>Damask Rose</strong></td>
-    <td class="latin-col">Rosa damascena / Rose</td>
-    <td>Gulab</td>
-    <td><span class="part-pill">Dry Petals</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gulab%20Petals%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 27. Rosa Damascena -->
+    <tr>
+        <td><strong>Damask Rose</strong></td>
+        <td class="latin-col">Rosa damascena / Rose</td>
+        <td>Gulab</td>
+        <td><span class="part-pill">Dry Petals</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gulab%20Petals%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 28. Rubia Tinctorum -->
-<tr>
-    <td><strong>Indian Madder</strong></td>
-    <td class="latin-col">Rubia tinctorum / cordifolia</td>
-    <td>Majith / Manjistha</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Majith%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 28. Rubia Tinctorum -->
+    <tr>
+        <td><strong>Indian Madder</strong></td>
+        <td class="latin-col">Rubia tinctorum / cordifolia</td>
+        <td>Majith / Manjistha</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Majith%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 29. Ruta Graveolens -->
-<tr>
-    <td><strong>Common Rue</strong></td>
-    <td class="latin-col">Ruta graveolens</td>
-    <td>Somlata / Sadab</td>
-    <td><span class="part-pill">Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Somlata%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 29. Ruta Graveolens -->
+    <tr>
+        <td><strong>Common Rue</strong></td>
+        <td class="latin-col">Ruta graveolens</td>
+        <td>Somlata / Sadab</td>
+        <td><span class="part-pill">Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Somlata%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 30. Salacia Reticulata -->
-<tr>
-    <td><strong>Saptarangi</strong></td>
-    <td class="latin-col">Salacia reticulata</td>
-    <td>Salacia</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Salacia%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 30. Salacia Reticulata -->
+    <tr>
+        <td><strong>Saptarangi</strong></td>
+        <td class="latin-col">Salacia reticulata</td>
+        <td>Salacia</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Salacia%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 31. Santalum Album -->
-<tr>
-    <td><strong>White Sandalwood</strong></td>
-    <td class="latin-col">Santalum album</td>
-    <td>White Chandan</td>
-    <td><span class="part-pill">Wood</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20White%20Chandan%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 31. Santalum Album -->
+    <tr>
+        <td><strong>White Sandalwood</strong></td>
+        <td class="latin-col">Santalum album</td>
+        <td>White Chandan</td>
+        <td><span class="part-pill">Wood</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20White%20Chandan%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 32. Sapindus Mukorossi -->
-<tr>
-    <td><strong>Soapnut</strong></td>
-    <td class="latin-col">Sapindus mukorossi</td>
-    <td>Ritha / Reetha</td>
-    <td><span class="part-pill">Fruit &amp; Shell</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ritha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 32. Sapindus Mukorossi -->
+    <tr>
+        <td><strong>Soapnut</strong></td>
+        <td class="latin-col">Sapindus mukorossi</td>
+        <td>Ritha / Reetha</td>
+        <td><span class="part-pill">Fruit &amp; Shell</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ritha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 33. Saraca Indica -->
-<tr>
-    <td><strong>Ashoka Tree</strong></td>
-    <td class="latin-col">Saraca indica / asoca</td>
-    <td>Ashok Chhal</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ashok%20Bark%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 33. Saraca Indica -->
+    <tr>
+        <td><strong>Ashoka Tree</strong></td>
+        <td class="latin-col">Saraca indica / asoca</td>
+        <td>Ashok Chhal</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ashok%20Bark%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 34. Saussurea Lappa -->
-<tr>
-    <td><strong>Costus Root</strong></td>
-    <td class="latin-col">Saussurea lappa</td>
-    <td>Kuth / Kushta</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kuth%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 34. Saussurea Lappa -->
+    <tr>
+        <td><strong>Costus Root</strong></td>
+        <td class="latin-col">Saussurea lappa</td>
+        <td>Kuth / Kushta</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kuth%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 35. Scindapsus Officinalis -->
-<tr>
-    <td><strong>Long Pepper Fruit</strong></td>
-    <td class="latin-col">Scindapsus officinalis</td>
-    <td>Gajpipal / Gajpipli</td>
-    <td><span class="part-pill">Fruits</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gajpipal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 35. Scindapsus Officinalis -->
+    <tr>
+        <td><strong>Long Pepper Fruit</strong></td>
+        <td class="latin-col">Scindapsus officinalis</td>
+        <td>Gajpipal / Gajpipli</td>
+        <td><span class="part-pill">Fruits</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gajpipal%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 36. Silybum Marianum -->
-<tr>
-    <td><strong>Milk Thistle</strong></td>
-    <td class="latin-col">Silybum marianum</td>
-    <td>Milk Thistle Seeds</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Milk%20Thistle%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 36. Silybum Marianum -->
+    <tr>
+        <td><strong>Milk Thistle</strong></td>
+        <td class="latin-col">Silybum marianum</td>
+        <td>Milk Thistle Seeds</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Milk%20Thistle%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 37. Smilax Glabra -->
-<tr>
-    <td><strong>China Root</strong></td>
-    <td class="latin-col">Smilax glabra</td>
-    <td>Chobchini</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Chobchini%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 37. Smilax Glabra -->
+    <tr>
+        <td><strong>China Root</strong></td>
+        <td class="latin-col">Smilax glabra</td>
+        <td>Chobchini</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Chobchini%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 38. Solanum Nigrum -->
-<tr>
-    <td><strong>Black Nightshade</strong></td>
-    <td class="latin-col">Solanum nigrum</td>
-    <td>Makoh / Makoi</td>
-    <td><span class="part-pill">Berries &amp; Whole</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Makoh%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 38. Solanum Nigrum -->
+    <tr>
+        <td><strong>Black Nightshade</strong></td>
+        <td class="latin-col">Solanum nigrum</td>
+        <td>Makoh / Makoi</td>
+        <td><span class="part-pill">Berries &amp; Whole</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Makoh%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 39. Strychnos Nux Vomica -->
-<tr>
-    <td><strong>Poison Nut</strong></td>
-    <td class="latin-col">Strychnos nux-vomica</td>
-    <td>Kuchla</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kuchla%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 39. Strychnos Nux Vomica -->
+    <tr>
+        <td><strong>Poison Nut</strong></td>
+        <td class="latin-col">Strychnos nux-vomica</td>
+        <td>Kuchla</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kuchla%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 40. Styrax Officinalis / Shilajit -->
-<tr>
-    <td><strong>Pure Shilajit</strong></td>
-    <td class="latin-col">Styrax officinalis / Mineral Pitch</td>
-    <td>Shilajeet</td>
-    <td><span class="part-pill">Mineral Stone</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Shilajeet%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 40. Styrax Officinalis / Shilajit -->
+    <tr>
+        <td><strong>Pure Shilajit</strong></td>
+        <td class="latin-col">Styrax officinalis / Mineral Pitch</td>
+        <td>Shilajeet</td>
+        <td><span class="part-pill">Mineral Stone</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Shilajeet%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 41. Styrax Benzoin -->
-<tr>
-    <td><strong>Benzoin Resin</strong></td>
-    <td class="latin-col">Styrax benzoin</td>
-    <td>Luban / Loban</td>
-    <td><span class="part-pill">Gum Resin</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Luban%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 41. Styrax Benzoin -->
+    <tr>
+        <td><strong>Benzoin Resin</strong></td>
+        <td class="latin-col">Styrax benzoin</td>
+        <td>Luban / Loban</td>
+        <td><span class="part-pill">Gum Resin</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Luban%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 42. Swertia Chirata -->
-<tr>
-    <td><strong>Chirata</strong></td>
-    <td class="latin-col">Swertia chirata</td>
-    <td>Karwa Chirata</td>
-    <td><span class="part-pill">Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Karwa%20Chirata%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 42. Swertia Chirata -->
+    <tr>
+        <td><strong>Chirata</strong></td>
+        <td class="latin-col">Swertia chirata</td>
+        <td>Karwa Chirata</td>
+        <td><span class="part-pill">Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Karwa%20Chirata%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 43. Symplocos Racemosa -->
-<tr>
-    <td><strong>Lodh Tree</strong></td>
-    <td class="latin-col">Symplocos racemosa</td>
-    <td>Lodhra</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Lodhra%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 43. Symplocos Racemosa -->
+    <tr>
+        <td><strong>Lodh Tree</strong></td>
+        <td class="latin-col">Symplocos racemosa</td>
+        <td>Lodhra</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Lodhra%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 44. Tamarindus Indica -->
-<tr>
-    <td><strong>Tamarind</strong></td>
-    <td class="latin-col">Tamarindus indica</td>
-    <td>Imli</td>
-    <td><span class="part-pill">Fruit</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Imli%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 44. Tamarindus Indica -->
+    <tr>
+        <td><strong>Tamarind</strong></td>
+        <td class="latin-col">Tamarindus indica</td>
+        <td>Imli</td>
+        <td><span class="part-pill">Fruit</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Imli%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 45. Taxus Baccata -->
-<tr>
-    <td><strong>Himalayan Yew</strong></td>
-    <td class="latin-col">Taxus baccata</td>
-    <td>Talispatra</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Talispatra%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 45. Taxus Baccata -->
+    <tr>
+        <td><strong>Himalayan Yew</strong></td>
+        <td class="latin-col">Taxus baccata</td>
+        <td>Talispatra</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Talispatra%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 46. Terminalia Arjuna -->
-<tr>
-    <td><strong>Arjuna Tree</strong></td>
-    <td class="latin-col">Terminalia arjuna</td>
-    <td>Arjun Chhal</td>
-    <td><span class="part-pill">Bark</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Arjun%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 46. Terminalia Arjuna -->
+    <tr>
+        <td><strong>Arjuna Tree</strong></td>
+        <td class="latin-col">Terminalia arjuna</td>
+        <td>Arjun Chhal</td>
+        <td><span class="part-pill">Bark</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Arjun%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 47. Terminalia Belerica -->
-<tr>
-    <td><strong>Belliric Myrobalan</strong></td>
-    <td class="latin-col">Terminalia belerica</td>
-    <td>Bahera</td>
-    <td><span class="part-pill">Fruit</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bahera%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 47. Terminalia Belerica -->
+    <tr>
+        <td><strong>Belliric Myrobalan</strong></td>
+        <td class="latin-col">Terminalia bellirica</td>
+        <td>Bahera</td>
+        <td><span class="part-pill">Fruit</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bahera%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 48. Terminalia Chebula -->
-<tr>
-    <td><strong>Chebulic Myrobalan</strong></td>
-    <td class="latin-col">Terminalia chebula</td>
-    <td>Haritaki / Harad</td>
-    <td><span class="part-pill">Fruit</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Haritaki%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 48. Terminalia Chebula -->
+    <tr>
+        <td><strong>Chebulic Myrobalan</strong></td>
+        <td class="latin-col">Terminalia chebula</td>
+        <td>Haritaki / Harad</td>
+        <td><span class="part-pill">Fruit</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Haritaki%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 49. Tinospora Cordifolia -->
-<tr>
-    <td><strong>Heart-leaved Moonseed</strong></td>
-    <td class="latin-col">Tinospora cordifolia</td>
-    <td>Guduchi / Giloy</td>
-    <td><span class="part-pill">Stems</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Guduchi%20Giloy%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
-<!-- ========================================================= -->
-<!-- 🌿 BOTANICAL PRODUCTS LIST (BATCH 4 - FROM IMAGE)         -->
-<!-- ========================================================= -->
+    <!-- 49. Tinospora Cordifolia -->
+    <tr>
+        <td><strong>Heart-leaved Moonseed</strong></td>
+        <td class="latin-col">Tinospora cordifolia</td>
+        <td>Guduchi / Giloy</td>
+        <td><span class="part-pill">Stems</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Guduchi%20Giloy%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
+    <!-- ========================================================= -->
+    <!-- 🌿 BOTANICAL PRODUCTS LIST (BATCH 4 - FROM IMAGE)         -->
+    <!-- ========================================================= -->
 
-<!-- 1. Toddalia Asiatica -->
-<tr>
-    <td><strong>Orange Climber</strong></td>
-    <td class="latin-col">Toddalia asiatica</td>
-    <td>Kanchan / Kanj</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kanchan%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 1. Toddalia Asiatica -->
+    <tr>
+        <td><strong>Orange Climber</strong></td>
+        <td class="latin-col">Toddalia asiatica</td>
+        <td>Kanchan / Kanj</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Kanchan%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 2. Tribulus Terrestris -->
-<tr>
-    <td><strong>Puncture Vine</strong></td>
-    <td class="latin-col">Tribulus terrestris</td>
-    <td>Gokhroo / Gokhru</td>
-    <td><span class="part-pill">Fruit &amp; Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gokhroo%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 2. Tribulus Terrestris -->
+    <tr>
+        <td><strong>Puncture Vine</strong></td>
+        <td class="latin-col">Tribulus terrestris</td>
+        <td>Gokhroo / Gokhru</td>
+        <td><span class="part-pill">Fruit &amp; Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Gokhroo%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 3. Uraria Picta -->
-<tr>
-    <td><strong>Prishniparni</strong></td>
-    <td class="latin-col">Uraria picta</td>
-    <td>Prishtparni / Dabra</td>
-    <td><span class="part-pill">Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Prishtparni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 3. Uraria Picta -->
+    <tr>
+        <td><strong>Prishniparni</strong></td>
+        <td class="latin-col">Uraria picta</td>
+        <td>Prishtparni / Dabra</td>
+        <td><span class="part-pill">Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Prishtparni%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 4. Valerian Wallichii -->
-<tr>
-    <td><strong>Indian Valerian</strong></td>
-    <td class="latin-col">Valeriana wallichii</td>
-    <td>Tagar</td>
-    <td><span class="part-pill">Root &amp; Whole Plant</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Tagar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 4. Valerian Wallichii -->
+    <tr>
+        <td><strong>Indian Valerian</strong></td>
+        <td class="latin-col">Valeriana wallichii</td>
+        <td>Tagar</td>
+        <td><span class="part-pill">Root &amp; Whole Plant</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Tagar%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 5. Vetiveria Zizanioides -->
-<tr>
-    <td><strong>Vetiver Root</strong></td>
-    <td class="latin-col">Vetiveria zizanioides</td>
-    <td>Khas / Khus</td>
-    <td><span class="part-pill">Roots</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Khas%20Khus%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 5. Vetiveria Zizanioides -->
+    <tr>
+        <td><strong>Vetiver Root</strong></td>
+        <td class="latin-col">Vetiveria zizanioides</td>
+        <td>Khas / Khus</td>
+        <td><span class="part-pill">Roots</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Khas%20Khus%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 6. Viola Odorata -->
-<tr>
-    <td><strong>Sweet Violet</strong></td>
-    <td class="latin-col">Viola odorata</td>
-    <td>Banafsha</td>
-    <td><span class="part-pill">Flower &amp; Leaf</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Banafsha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 6. Viola Odorata -->
+    <tr>
+        <td><strong>Sweet Violet</strong></td>
+        <td class="latin-col">Viola odorata</td>
+        <td>Banafsha</td>
+        <td><span class="part-pill">Flower &amp; Leaf</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Banafsha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 7. Vitex Agnus Castus -->
-<tr>
-    <td><strong>Chaste Tree</strong></td>
-    <td class="latin-col">Vitex agnus-castus / negundo</td>
-    <td>Samalu / Nirgundi</td>
-    <td><span class="part-pill">Seeds</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Samalu%20Nirgundi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 7. Vitex Agnus Castus -->
+    <tr>
+        <td><strong>Chaste Tree</strong></td>
+        <td class="latin-col">Vitex agnus-castus / negundo</td>
+        <td>Samalu / Nirgundi</td>
+        <td><span class="part-pill">Seeds</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Samalu%20Nirgundi%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 8. Wedelia Calendulacea -->
-<tr>
-    <td><strong>Yellow False Daisy</strong></td>
-    <td class="latin-col">Wedelia calendulacea</td>
-    <td>Bhangra / Pila Bhringraj</td>
-    <td><span class="part-pill">Leaves</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bhangra%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 8. Wedelia Calendulacea -->
+    <tr>
+        <td><strong>Yellow False Daisy</strong></td>
+        <td class="latin-col">Wedelia calendulacea</td>
+        <td>Bhangra / Pila Bhringraj</td>
+        <td><span class="part-pill">Leaves</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Bhangra%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 
-<!-- 9. Withania Somnifera -->
-<tr>
-    <td><strong>Winter Cherry</strong></td>
-    <td class="latin-col">Withania somnifera</td>
-    <td>Asgandh / Ashwagandha</td>
-    <td><span class="part-pill">Roots &amp; Leaf</span></td>
-    <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ashwagandha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
-</tr>
+    <!-- 9. Withania Somnifera -->
+    <tr>
+        <td><strong>Winter Cherry</strong></td>
+        <td class="latin-col">Withania somnifera</td>
+        <td>Asgandh / Ashwagandha</td>
+        <td><span class="part-pill">Roots &amp; Leaf</span></td>
+        <td><a href="https://wa.me/919810977161?text=Inquiry%20for%20Ashwagandha%20from%20RS%20International" class="action-inquire-link" target="_blank">Inquire &rarr;</a></td>
+    </tr>
 </tbody>
                 </table>
             </div>
@@ -2249,15 +2268,14 @@ $page_title = "Medicinal Herbs Collection";
     <!-- ========================================================= -->
     <!-- 🤝 5. R.S. INTERNATIONAL EXPORT STANDARDS                 -->
     <!-- ========================================================= -->
-       <!-- ========================================================= -->
-    <!-- 🌿 SIMPLE QUALITY PROMISE SECTION (DOMESTIC HERBS)         -->
-    <!-- ========================================================= -->
     <section class="export-advantage-section" id="herbs-promise">
         <div class="section-header-box">
             <div class="section-tagline">Why Choose Us</div>
-            <h2 class="section-title">Our Quality Promise</h2>
+            <h2 class="section-title">Quality &amp; Product Range</h2>
             <p class="section-subtitle">
-                Supplying clean, pure medicinal herbs and roots directly to Ayurvedic brands, pharmacies, and buyers across India.
+             We provide a Range of Medicinal Herbs, Roots and Leaves sourced from
+              different regions of India, with product options to meet different 
+              customer requirements.
             </p>
         </div>
 
@@ -2265,29 +2283,29 @@ $page_title = "Medicinal Herbs Collection";
             <!-- 01: SOURCING -->
             <div class="adv-card">
                 <div class="adv-num">01</div>
-                <h4 class="adv-title">Direct Sourcing</h4>
-                <p class="adv-desc">Collected directly from Himalayan valleys and native forest belts across India for natural strength.</p>
+                <h4 class="adv-title">Product Variety</h4>
+                <p class="adv-desc">A wide range of Medicinal Herbs, Roots and Leaves from different regions of India.</p>
             </div>
 
             <!-- 02: PURITY -->
             <div class="adv-card">
                 <div class="adv-num">02</div>
-                <h4 class="adv-title">100% Pure &amp; Natural</h4>
-                <p class="adv-desc">Naturally dried roots and leaves with zero chemical polish, artificial colors, or additives.</p>
+                <h4 class="adv-title">Product Quality</h4>
+                <p class="adv-desc">A focus on quality when selecting Medicinal Herbs, Roots and Leaves.</p>
             </div>
 
             <!-- 03: FORMATS -->
             <div class="adv-card">
                 <div class="adv-num">03</div>
-                <h4 class="adv-title">Whole, Cut &amp; Powder</h4>
-                <p class="adv-desc">Available in your required form—raw whole roots, coarse cut for decoctions (kwath), or fine churna powder.</p>
+                <h4 class="adv-title">Product Availability</h4>
+                <p class="adv-desc">Product options based on Availability and Customer Requirements.</p>
             </div>
 
             <!-- 04: DELIVERY -->
             <div class="adv-card">
                 <div class="adv-num">04</div>
-                <h4 class="adv-title">Safe Pan-India Supply</h4>
-                <p class="adv-desc">Clean moisture-proof packaging with fast, reliable dispatch directly from our central Delhi hub.</p>
+                <h4 class="adv-title">Customer Support</h4>
+                <p class="adv-desc">Clear communication to help customers with product enquiries.</p>
             </div>
         </div>
     </section>
@@ -2295,82 +2313,81 @@ $page_title = "Medicinal Herbs Collection";
     <!-- ========================================================= -->
     <!-- 📮 6. CONTACT & BULK INQUIRY FORM                         -->
     <!-- ========================================================= -->
-      <!-- ========================================================= -->
-  <!-- 📩 DOMESTIC TRADE INQUIRY & CONTACT SECTION                -->
-  <!-- ========================================================= -->
-  <section class="inquiry-section" id="inquiry">
-    <div class="inquiry-box">
-      <div class="inquiry-grid">
-        
-        <!-- Left: Trade Desk Information -->
-        <div class="inquiry-info-side">
-          <div class="section-tagline">Direct Trade Desk</div>
-          <h3 class="serif-heading">Request Pricing &amp; Inquiries</h3>
-          <p>
-            Looking for pure vegetable seeds, custom retail packing, or bulk supply? Connect directly with our central Delhi trade desk for prompt assistance and best quotes.
-          </p>
+    <section class="inquiry-section" id="inquiry">
+        <div class="inquiry-box">
+          <div class="inquiry-grid">
+            
+            <!-- Left: Trade Desk Information -->
+            <div class="inquiry-info-side">
+              <div class="section-tagline">Direct Trade Desk</div>
+              <h3 class="serif-heading">Request Pricing &amp; Inquiries</h3>
+              <p>
+                Interested in our Medicinal Herbs ? Contact us for product details, 
+                pricing and availability. Our team will be happy to assist with your 
+                requirements.
+              </p>
 
-          <div class="inquiry-badge-list">
-            <div class="inquiry-badge-item">
-              <span class="inquiry-badge-icon">📞</span>
-              <span>+91 98109 77161 &bull; 011-41023511</span>
+              <div class="inquiry-badge-list">
+                <div class="inquiry-badge-item">
+                  <span class="inquiry-badge-icon">📞</span>
+                  <span>+91 98109 77161 &bull; +91 011-41023511</span>
+                </div>
+                <div class="inquiry-badge-item">
+                  <span class="inquiry-badge-icon">✉️</span>
+                  <span>rsinternational2011@gmail.com</span>
+                </div>
+                <div class="inquiry-badge-item">
+                  <span class="inquiry-badge-icon">📍</span>
+                  <span>1071-72,II floor Gandhi Gali, Fatehpuri, Delhi - 110006, India</span>
+                </div>
+              </div>
             </div>
-            <div class="inquiry-badge-item">
-              <span class="inquiry-badge-icon">✉️</span>
-              <span>rsinternational2011@gmail.com</span>
+
+            <!-- Right: Inquiry Form -->
+            <div class="inquiry-form-side">
+              <form id="herbsInquiryForm" class="inquiry-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. name" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="company">Firm / City</label>
+                    <input type="text" id="company" name="company" class="form-input" placeholder="e.g. city" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="abcd@example.com" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="phone">Phone / WhatsApp</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="requirement">Medicinal Herbs; Quantity-Quality-Specifications</label>
+                  <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Type here..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit-inquiry" id="inquirySubmitBtn">
+                  <span>Send Inquiry &rarr;</span>
+                </button>
+              </form>
             </div>
-            <div class="inquiry-badge-item">
-              <span class="inquiry-badge-icon">📍</span>
-              <span>1071-72, Gandhi Gali, Fatehpuri, Delhi - 110006</span>
-            </div>
+
           </div>
         </div>
-
-        <!-- Right: Inquiry Form -->
-        <div class="inquiry-form-side">
-          <form id="seedsInquiryForm" class="inquiry-form">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Rajesh Kumar" required>
-              </div>
-              <div class="form-group">
-                <label for="company">Firm / City</label>
-                <input type="text" id="company" name="company" class="form-input" placeholder="e.g. Kisan Agro, Jaipur" required>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="rajesh@example.com" required>
-              </div>
-              <div class="form-group">
-                <label for="phone">Phone / WhatsApp</label>
-                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98109 XXXXX" required>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="requirement">Seed Varieties &amp; Estimated Quantity</label>
-              <textarea id="requirement" name="requirement" class="form-textarea" placeholder="Specify varieties needed (e.g. Desi Palak 100kg, Pusa Ruby Tomato 50kg, Kheera Seeds)..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn-submit-inquiry" id="inquirySubmitBtn">
-              <span>Send Inquiry &rarr;</span>
-            </button>
-          </form>
-        </div>
-
-      </div>
-    </div>
-  </section>
+    </section>
 
     <!-- ========================================================= -->
     <!-- 🟢 7. WHATSAPP & BACK-TO-TOP STICKY BUTTONS               -->
     <!-- ========================================================= -->
     <div class="floating-widgets-container">
-        <a href="https://wa.me/919876543210?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Medicinal%20Herbs!" 
+        <a href="https://wa.me/919810977161?text=Hello%20R.S.%20International,%20I%20have%20an%20inquiry%20regarding%20Medicinal%20Herbs!" 
            class="float-bubble whatsapp-bubble" 
            target="_blank" 
            rel="noopener noreferrer"

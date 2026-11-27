@@ -1,33 +1,55 @@
+<?php
+// Prevent Hostinger CDN & browser caching so latest changes load immediately
+header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
+header("Cache-Control: post-check=0, pre-check=0", false);
+header("Pragma: no-cache");
+header("Expires: 0");
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>R.S. International | Wholesale Exporter of Pure Indian Herbs, Spices &amp; Botanicals</title>
-    <meta name="description" content="R.S. International exports Indian medicinal herbs, standardized herbal extracts, authentic spices, dry fruits and botanical seeds for wholesale buyers worldwide.">
-    <meta name="keywords" content="medicinal herbs exporter, Indian botanicals wholesale, bulk herbal extracts, spices exporter India, dry fruits bulk supplier, vegetable seeds exporter, pure ayurvedic herbs, RS International">
+    <title>Wholesale Indian Medicinal Herbs, Spices &amp; Botanicals Exporter | R.S. International</title>
+    <meta name="description" content="R.S. International is a premier Indian exporter of 100% pure medicinal herbs, standardized herbal extracts, authentic spices &amp; seeds with global COA export.">
+    <meta name="keywords" content="medicinal herbs exporter, Indian botanicals wholesale, bulk herbal extracts, spices exporter India, dry fruits bulk supplier, vegetable seeds exporter, pure ayurvedic herbs, R.S. International Delhi">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="author" content="RS International">
+    <meta name="author" content="R.S. International">
     <link rel="canonical" href="https://rsinternational.com/">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="assets/images/logo1.jpeg">
-    <link rel="apple-touch-icon" href="assets/images/logo1.jpeg">
+    <!-- Geo Tags for Local & International SEO -->
+    <meta name="geo.region" content="IN-DL">
+    <meta name="geo.placename" content="Delhi">
+    <meta name="geo.position" content="28.658472;77.222361">
+    <meta name="ICBM" content="28.658472, 77.222361">
+
+    <!-- Favicon (High-Res & Retina Sizes for Maximum Visibility) -->
+    <link rel="shortcut icon" type="image/png" href="assets/images/RSI.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/RSI.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/images/RSI.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/images/RSI.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/images/RSI.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/RSI.png">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
-    <meta property="og:site_name" content="RS International">
-    <meta property="og:title" content="RS International | Wholesale Exporter of Pure Indian Herbs, Spices &amp; Botanicals">
+    <meta property="og:site_name" content="R.S. International">
+    <meta property="og:title" content="Wholesale Indian Medicinal Herbs, Spices &amp; Botanicals Exporter | R.S. International">
     <meta property="og:description" content="Leading Indian exporter of wholesale medicinal herbs, standardized herbal extracts, authentic spices, dry fruits, and botanical seeds with global COA certification.">
     <meta property="og:url" content="https://rsinternational.com/">
     <meta property="og:image" content="https://rsinternational.com/assets/images/hero.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="R.S. International - Indian Medicinal Herbs, Spices &amp; Botanicals">
+    <meta name="theme-color" content="#1e3827">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="RS International | Wholesale Exporter of Pure Indian Herbs, Spices &amp; Botanicals">
+    <meta name="twitter:title" content="Wholesale Indian Medicinal Herbs, Spices &amp; Botanicals Exporter | R.S. International">
     <meta name="twitter:description" content="Leading Indian exporter of wholesale medicinal herbs, standardized herbal extracts, authentic spices, dry fruits, and botanical seeds.">
     <meta name="twitter:image" content="https://rsinternational.com/assets/images/hero.png">
+    <meta name="twitter:image:alt" content="R.S. International - Indian Medicinal Herbs, Spices &amp; Botanicals">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -35,24 +57,39 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Organization",
+          "@type": ["Organization", "WholesaleStore"],
           "@id": "https://rsinternational.com/#organization",
-          "name": "RS International",
+          "name": "R.S. International",
           "url": "https://rsinternational.com/",
-          "logo": "https://rsinternational.com/assets/images/logo1.jpeg",
+          "logo": "https://rsinternational.com/assets/images/RSI.png",
+          "image": "https://rsinternational.com/assets/images/hero.png",
           "description": "Leading Indian exporter and bulk supplier of pure medicinal herbs, standardized herbal extracts, aromatic spices, dry fruits, and heirloom vegetable seeds.",
-          "email": "info@rsinternational.com",
-          "telephone": "+91-98765-43210",
+          "email": "rsinternational2011@gmail.com",
+          "telephone": "+91-9810977161",
           "address": {
             "@type": "PostalAddress",
-            "addressCountry": "India"
+            "streetAddress": "6032, First Floor, Gali Arya Samaj, Naya Bans, Khari Baoli",
+            "addressLocality": "Delhi",
+            "postalCode": "110006",
+            "addressCountry": "IN"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 28.658472,
+            "longitude": 77.222361
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "10:00",
+            "closes": "19:00"
           }
         },
         {
           "@type": "WebSite",
           "@id": "https://rsinternational.com/#website",
           "url": "https://rsinternational.com/",
-          "name": "RS International",
+          "name": "R.S. International",
           "publisher": {
             "@id": "https://rsinternational.com/#organization"
           }
@@ -97,6 +134,12 @@
         body, body p, body span, body li {
             font-family: 'Hind', sans-serif !important;
             font-weight: 400 !important;
+        }
+
+        .custom-navbar .brand-name,
+        .site-footer .footer-brand-title {
+            font-family: 'Playfair Display', Georgia, serif !important;
+            font-weight: 700 !important;
         }
 
         /* ------------------------------------- */
@@ -254,11 +297,11 @@
         <div class="hero-overlay"></div>
 
        <div class="hero-content">
-    <div class="tagline">TRUSTED HERB SUPPLIER &amp; EXPORTER</div>
-    <h1 class="main-heading">Pure Medicinal Herbs &amp; Natural Products</h1>
-    <p class="description">
-        Your trusted destination for authentic medicinal herbs, natural powders, spices, and edible seeds, bringing nature's purity directly to you.
-    </p>
+            <div class="tagline">TRUSTED Medicinal HERBS SUPPLIER &amp; EXPORTER</div>
+            <h1 class="main-heading">Pure Medicinal Herbs &amp; Natural Products</h1>
+            <p class="description">
+                Your trusted destination for authentic <b>MEDICINAL HERBS, NATURAL POWDERS, SPICES, and EDIBLE SEEDS,</b> bringing nature's purity directly to you.
+            </p>
 
             <div class="btn-group">
                 <a href="medicinal-herbs.php" class="btn-primary">
@@ -402,10 +445,10 @@
 
     <?php include 'includes/products1.php'; ?>
     <?php include 'includes/stats.php'; ?>
+    
     <?php include 'includes/products.php'; ?>
     
-    <?php include 'includes/contact.php'; ?>
-
+    <?php include 'includes/certifications-section.php'; ?>
     <?php include 'includes/footer.php'; ?>
 
 </body>

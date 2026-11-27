@@ -1,6 +1,35 @@
+# ==============================================================================
 # robots.txt for R.S. International (https://rsinternational.com)
+# Premium Indian Botanical Exporter | Khari Baoli, Delhi
+# ==============================================================================
+
 User-agent: *
 Allow: /
+Allow: /assets/
+Allow: /assets/images/
+Disallow: /api/
+Disallow: /*.json$
 
-# Sitemap
+# Googlebot & Google Image Search
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /assets/images/
+
+# Bingbot & Applebot
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# International Search Engines
+User-agent: Yandex
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# XML Sitemap Location
 Sitemap: https://rsinternational.com/sitemap.xml

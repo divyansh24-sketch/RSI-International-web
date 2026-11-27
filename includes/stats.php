@@ -145,7 +145,7 @@
                     <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
                 </svg>
             </div>
-            <div class="stat-number" data-target="25" data-suffix="+">0</div>
+            <div class="stat-number" data-target="50" data-suffix="+">0</div>
             <div class="stat-text">Years Experience</div>
         </div>
 
@@ -158,7 +158,7 @@
                 </svg>
             </div>
             <div class="stat-number" data-target="100" data-suffix="%">0</div>
-            <div class="stat-text">% Organic Certified</div>
+            <div class="stat-text"> Organic Certified</div>
         </div>
 
     </div>
